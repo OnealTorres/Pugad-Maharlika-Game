@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/FIGHT.mp3-c395f6a126028f5749d5f2383a5ae270.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/FIGHT.mp3"
+dest_files=[ "res://.import/FIGHT.mp3-c395f6a126028f5749d5f2383a5ae270.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,58 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/BishopUstariz.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=5]
+
+[node name="Bantay NPC" type="YSort"]
+
+[node name="Bishop Ustariz" parent="." instance=ExtResource( 3 )]
+position = Vector2( 4932, 3364 )
+
+[node name="CommonNPC" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4873, 3435 )
+type = "Nene"
+mood = "Friendly"
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 5 )]
+position = Vector2( 5021, 3429 )
+type = "Totoy"
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4374, 3773 )
+mood = "Love"
+moving_duration = 0
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 5 )]
+position = Vector2( 5804, 3365 )
+type = "Manong"
+mood = "Kid"
+moving_duration = 0
+
+[node name="CommonNPC5" parent="." instance=ExtResource( 5 )]
+position = Vector2( 6038, 3512 )
+type = "Manong"
+mood = "Impressed"
+
+[node name="CommonNPC6" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4758, 3772 )
+type = "Manang"
+mood = "Prideful"
+
+[node name="CommonNPC7" parent="." instance=ExtResource( 5 )]
+position = Vector2( 5071, 2404 )
+type = "Totoy2"
+mood = "Broken"
+
+[node name="CommonNPC8" parent="." instance=ExtResource( 5 )]
+position = Vector2( 3689, 3956 )
+type = "Totoy"
+mood = "Friendly"
+
+[node name="CommonNPC9" parent="." instance=ExtResource( 5 )]
+position = Vector2( 7276, 4560 )
+type = "Totoy2"
+mood = "Prideful"
+
+[node name="Bantay Guardia" parent="." instance=ExtResource( 2 )]
+position = Vector2( 4710, 2935 )

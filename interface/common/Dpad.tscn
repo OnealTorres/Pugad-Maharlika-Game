@@ -1,0 +1,101 @@
+[gd_scene load_steps=13 format=2]
+
+[ext_resource path="res://assets/image/controller/gdb-playstation-2.png" type="Texture" id=1]
+[ext_resource path="res://interface/common/Dpad.gd" type="Script" id=2]
+[ext_resource path="res://assets/image/controller/dpad/dpadFull_switch_B_light.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/controller/dpad/dpadFull_switch_B_dark.png" type="Texture" id=4]
+
+[sub_resource type="AtlasTexture" id=15]
+atlas = ExtResource( 1 )
+region = Rect2( 96, 312, 24, 16 )
+
+[sub_resource type="AtlasTexture" id=16]
+atlas = ExtResource( 1 )
+region = Rect2( 136, 312, 24, 16 )
+
+[sub_resource type="AtlasTexture" id=17]
+atlas = ExtResource( 1 )
+region = Rect2( 120, 288, 16, 24 )
+
+[sub_resource type="AtlasTexture" id=1]
+atlas = ExtResource( 1 )
+region = Rect2( 18, 506, 28, 28 )
+
+[sub_resource type="ConvexPolygonShape2D" id=19]
+points = PoolVector2Array( 10, 7, 6, 7, 0, 0, 15, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=20]
+points = PoolVector2Array( 10, 0, 15, 7, 1, 7, 6, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=21]
+custom_solver_bias = 1.0
+points = PoolVector2Array( 7, 9, 7, 6, 0, 0, 0, 15 )
+
+[sub_resource type="ConvexPolygonShape2D" id=22]
+points = PoolVector2Array( 7, -6, 7, 10, 0, 4, 0, 0 )
+
+[node name="Dpad" type="Node2D"]
+modulate = Color( 1, 1, 1, 0.501961 )
+scale = Vector2( 3, 3 )
+z_index = 100
+script = ExtResource( 2 )
+
+[node name="center" type="Sprite" parent="."]
+scale = Vector2( 0.09, 0.09 )
+texture = ExtResource( 3 )
+
+[node name="left" type="Sprite" parent="."]
+visible = false
+position = Vector2( -3, 0 )
+texture = SubResource( 15 )
+
+[node name="right" type="Sprite" parent="."]
+visible = false
+position = Vector2( 3, 0 )
+texture = SubResource( 16 )
+
+[node name="up" type="Sprite" parent="."]
+visible = false
+position = Vector2( 0, -3 )
+texture = SubResource( 17 )
+
+[node name="down" type="Sprite" parent="."]
+visible = false
+scale = Vector2( 0.09, 0.09 )
+texture = ExtResource( 4 )
+
+[node name="Sprite" type="Sprite" parent="."]
+visible = false
+texture = SubResource( 1 )
+
+[node name="Node2D" type="Node2D" parent="."]
+scale = Vector2( 1.5, 1.5 )
+
+[node name="Up" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( -15.3333, -14.3333 )
+shape = SubResource( 19 )
+passby_press = true
+
+[node name="Down" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( -15, 0.333333 )
+shape = SubResource( 20 )
+passby_press = true
+
+[node name="Left" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( -14, -15 )
+shape = SubResource( 21 )
+passby_press = true
+
+[node name="Right" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 0.333333, -10 )
+shape = SubResource( 22 )
+passby_press = true
+
+[connection signal="pressed" from="Node2D/Up" to="." method="_on_Up_pressed"]
+[connection signal="released" from="Node2D/Up" to="." method="_on_Up_released"]
+[connection signal="pressed" from="Node2D/Down" to="." method="_on_Down_pressed"]
+[connection signal="released" from="Node2D/Down" to="." method="_on_Down_released"]
+[connection signal="pressed" from="Node2D/Left" to="." method="_on_Left_pressed"]
+[connection signal="released" from="Node2D/Left" to="." method="_on_Left_released"]
+[connection signal="pressed" from="Node2D/Right" to="." method="_on_Right_pressed"]
+[connection signal="released" from="Node2D/Right" to="." method="_on_Right_released"]

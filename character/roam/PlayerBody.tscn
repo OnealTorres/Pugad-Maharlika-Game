@@ -1,0 +1,461 @@
+[gd_scene load_steps=38 format=2]
+
+[ext_resource path="res://character/roam/PlayerBody.gd" type="Script" id=1]
+[ext_resource path="res://assets/image/character/roam/diego.png" type="Texture" id=2]
+[ext_resource path="res://interface/common/Dpad.tscn" type="PackedScene" id=3]
+[ext_resource path="res://interface/common/Checkpoints.tscn" type="PackedScene" id=4]
+[ext_resource path="res://interface/common/Action.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/diego world/common/TownAreaPopUp.tscn" type="PackedScene" id=6]
+[ext_resource path="res://interface/Map.tscn" type="PackedScene" id=7]
+[ext_resource path="res://interface/Quest_list.tscn" type="PackedScene" id=8]
+[ext_resource path="res://interface/QuestNotification.tscn" type="PackedScene" id=9]
+[ext_resource path="res://interface/QuestCompletion.tscn" type="PackedScene" id=10]
+[ext_resource path="res://assets/image/character/roam/Diego Emotions.png" type="Texture" id=11]
+[ext_resource path="res://assets/fonts/static/Fredoka-SemiBold.ttf" type="DynamicFontData" id=12]
+[ext_resource path="res://assets/image/lib/Bars/orange/Meter_bar.png" type="Texture" id=13]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Coin.png" type="Texture" id=14]
+[ext_resource path="res://interface/Settings.tscn" type="PackedScene" id=15]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Settings.png" type="Texture" id=16]
+[ext_resource path="res://assets/image/character/roam/Gabriela Emotions.png" type="Texture" id=17]
+
+[sub_resource type="Animation" id=1]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "walk_down"
+length = 0.5
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ 3, 6 ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "walk_down_idle"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "walk_left"
+length = 0.75
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.4, 0.6 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 5, 2, 8, 2 ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "walk_left_idle"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+
+[sub_resource type="Animation" id=6]
+resource_name = "walk_right"
+
+[sub_resource type="Animation" id=7]
+resource_name = "walk_up"
+length = 0.5
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.25 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ 4, 7 ]
+}
+
+[sub_resource type="Animation" id=8]
+resource_name = "walk_up_idle"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="CapsuleShape2D" id=9]
+radius = 7.0
+height = 0.0
+
+[sub_resource type="Animation" id=10]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("CanvasUI/ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("CanvasUI/ColorRect:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ false ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Camera2D:smoothing_enabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=11]
+resource_name = "fadein"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("CanvasUI/ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 1 ), Color( 0, 0, 0, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("CanvasUI/ColorRect:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 2 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ true, false ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Camera2D:smoothing_enabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+
+[sub_resource type="AtlasTexture" id=18]
+atlas = ExtResource( 11 )
+region = Rect2( 64, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=12]
+atlas = ExtResource( 11 )
+region = Rect2( 0, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=19]
+atlas = ExtResource( 11 )
+region = Rect2( 32, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=20]
+atlas = ExtResource( 17 )
+region = Rect2( 64, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=21]
+atlas = ExtResource( 17 )
+region = Rect2( 0, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=22]
+atlas = ExtResource( 17 )
+region = Rect2( 32, 0, 32, 32 )
+
+[sub_resource type="SpriteFrames" id=15]
+animations = [ {
+"frames": [ SubResource( 18 ) ],
+"loop": true,
+"name": "diego_angry",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 12 ) ],
+"loop": true,
+"name": "diego_normal",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 19 ) ],
+"loop": true,
+"name": "diego_smile",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 20 ) ],
+"loop": true,
+"name": "gabriela_angry",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 21 ) ],
+"loop": true,
+"name": "gabriela_normal",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 22 ) ],
+"loop": true,
+"name": "gabriela_smile",
+"speed": 5.0
+} ]
+
+[sub_resource type="DynamicFont" id=16]
+size = 27
+use_filter = true
+font_data = ExtResource( 12 )
+
+[sub_resource type="DynamicFont" id=17]
+size = 20
+use_filter = true
+font_data = ExtResource( 12 )
+
+[node name="PlayerBody" type="KinematicBody2D"]
+scale = Vector2( 4, 4 )
+collision_layer = 11
+collision_mask = 15
+script = ExtResource( 1 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+current = true
+smoothing_enabled = true
+smoothing_speed = 4.0
+
+[node name="Sprite" type="Sprite" parent="."]
+texture = ExtResource( 2 )
+hframes = 3
+vframes = 3
+
+[node name="animation" type="AnimationPlayer" parent="."]
+autoplay = "walk_down_idle"
+playback_speed = 2.0
+anims/RESET = SubResource( 1 )
+anims/walk_down = SubResource( 2 )
+anims/walk_down_idle = SubResource( 3 )
+anims/walk_left = SubResource( 4 )
+anims/walk_left_idle = SubResource( 5 )
+anims/walk_right = SubResource( 6 )
+anims/walk_up = SubResource( 7 )
+anims/walk_up_idle = SubResource( 8 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2( 0, 3 )
+shape = SubResource( 9 )
+
+[node name="screen_animation" type="AnimationPlayer" parent="."]
+autoplay = "fadein"
+anims/RESET = SubResource( 10 )
+anims/fadein = SubResource( 11 )
+
+[node name="CanvasUI" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="ColorRect" type="ColorRect" parent="CanvasUI"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 1600, 720 )
+color = Color( 0, 0, 0, 1 )
+
+[node name="TownAreaPopUp" parent="CanvasUI" instance=ExtResource( 6 )]
+
+[node name="CheckpointContainer" type="Node2D" parent="CanvasUI"]
+position = Vector2( 799, 354 )
+scale = Vector2( 1.2, 1.2 )
+z_index = 99
+
+[node name="Checkpoints" parent="CanvasUI/CheckpointContainer" instance=ExtResource( 4 )]
+
+[node name="btnTP" parent="CanvasUI/CheckpointContainer/Checkpoints" index="0"]
+margin_left = 591.667
+margin_top = -1.66669
+margin_right = 641.667
+margin_bottom = 48.3333
+
+[node name="TeleportationUI" parent="CanvasUI/CheckpointContainer/Checkpoints" index="1"]
+visible = false
+
+[node name="QuestContainer" type="Node2D" parent="CanvasUI"]
+position = Vector2( 799, 354 )
+scale = Vector2( 1.2, 1.2 )
+z_index = 99
+
+[node name="QuestNotification" parent="CanvasUI/QuestContainer" instance=ExtResource( 9 )]
+
+[node name="btnquest" parent="CanvasUI/QuestContainer/QuestNotification" index="0"]
+margin_left = 591.667
+margin_top = -75.8333
+margin_right = 641.667
+margin_bottom = -25.8333
+
+[node name="NinePatchRect" parent="CanvasUI/QuestContainer/QuestNotification" index="1"]
+margin_left = 285.833
+margin_top = -105.833
+margin_right = 585.833
+margin_bottom = -15.8333
+
+[node name="lblquest_title" parent="CanvasUI/QuestContainer/QuestNotification/NinePatchRect/imgquest_title" index="0"]
+margin_top = -15.8333
+margin_bottom = 8.16667
+valign = 1
+
+[node name="Dpad" parent="CanvasUI" instance=ExtResource( 3 )]
+position = Vector2( 247, 533 )
+scale = Vector2( 12, 12 )
+
+[node name="ActionButtons" parent="CanvasUI" instance=ExtResource( 5 )]
+position = Vector2( 1152, 481 )
+scale = Vector2( 10, 10 )
+
+[node name="TownAreaPopUp" parent="CanvasUI" instance=ExtResource( 6 )]
+
+[node name="Map" parent="CanvasUI" instance=ExtResource( 7 )]
+
+[node name="Quest_list" parent="CanvasUI" instance=ExtResource( 8 )]
+visible = false
+
+[node name="QuestCompletion" parent="CanvasUI" instance=ExtResource( 10 )]
+visible = false
+
+[node name="CharacterEmotionPanel" type="Control" parent="CanvasUI"]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="CharacterEmotion" type="AnimatedSprite" parent="CanvasUI/CharacterEmotionPanel"]
+position = Vector2( 94, 93 )
+scale = Vector2( 6, 6 )
+frames = SubResource( 15 )
+animation = "diego_normal"
+
+[node name="namebanner" type="TextureRect" parent="CanvasUI/CharacterEmotionPanel"]
+margin_left = 165.0
+margin_top = 20.0
+margin_right = 465.0
+margin_bottom = 130.0
+texture = ExtResource( 13 )
+expand = true
+flip_h = true
+
+[node name="lblcharname" type="Label" parent="CanvasUI/CharacterEmotionPanel/namebanner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -99.0
+margin_top = -28.0
+margin_right = 68.0
+margin_bottom = 10.0
+custom_fonts/font = SubResource( 16 )
+text = "Deigo Silang"
+valign = 1
+
+[node name="lblgold" type="Label" parent="CanvasUI/CharacterEmotionPanel/namebanner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -101.0
+margin_top = 26.0
+margin_right = -49.0
+margin_bottom = 51.0
+custom_fonts/font = SubResource( 17 )
+text = "0"
+valign = 1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasUI/CharacterEmotionPanel/namebanner"]
+margin_left = 23.0
+margin_top = 86.0
+margin_right = 40.0
+margin_bottom = 103.0
+texture = ExtResource( 14 )
+expand = true
+
+[node name="Settings" parent="CanvasUI" instance=ExtResource( 15 )]
+
+[node name="TextureButton" parent="CanvasUI/Settings" index="1"]
+margin_left = 1489.0
+margin_top = 41.0
+margin_right = 1549.0
+margin_bottom = 101.0
+texture_normal = ExtResource( 16 )
+texture_pressed = null
+
+[connection signal="pressed" from="CanvasUI/Settings/TextureButton" to="." method="_on_Settings_pressed"]
+
+[editable path="CanvasUI/CheckpointContainer/Checkpoints"]
+[editable path="CanvasUI/QuestContainer/QuestNotification"]
+[editable path="CanvasUI/Map"]
+[editable path="CanvasUI/QuestCompletion"]
+[editable path="CanvasUI/Settings"]

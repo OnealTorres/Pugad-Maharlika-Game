@@ -1,0 +1,67 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/MiguelVicos.tscn" type="PackedScene" id=5]
+
+[node name="Santa NPC" type="YSort"]
+
+[node name="Spanish Guard" parent="." instance=ExtResource( 3 )]
+position = Vector2( 6416, 6561 )
+
+[node name="Spanish Guard2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 3906, 6414 )
+
+[node name="Miguel Vicos y Mendoza" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4679, 7502 )
+
+[node name="Filipino Elite" parent="." instance=ExtResource( 2 )]
+position = Vector2( 5032, 6755 )
+
+[node name="Filipino Elite2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 5303, 6748 )
+
+[node name="CommonNPC" parent="." instance=ExtResource( 4 )]
+position = Vector2( 4817, 5934 )
+type = "Totoy2"
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 5678, 6410 )
+type = "Manong"
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 4 )]
+position = Vector2( 5416, 7510 )
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 4 )]
+position = Vector2( 5260, 7407 )
+type = "Lola"
+
+[node name="CommonNPC5" parent="." instance=ExtResource( 4 )]
+position = Vector2( 6106, 7156 )
+type = "Nene"
+
+[node name="CommonNPC6" parent="." instance=ExtResource( 4 )]
+position = Vector2( 6274, 7444 )
+type = "Totoy"
+
+[node name="CommonNPC7" parent="." instance=ExtResource( 4 )]
+position = Vector2( 4117, 7056 )
+type = "Manang"
+mood = "Love"
+
+[node name="CommonNPC8" parent="." instance=ExtResource( 4 )]
+position = Vector2( 4052, 7297 )
+type = "Manang"
+mood = "Love"
+
+[node name="CommonNPC9" parent="." instance=ExtResource( 4 )]
+position = Vector2( 3648, 5850 )
+type = "Manong"
+mood = "Cool"
+
+[node name="CommonNPC10" parent="." instance=ExtResource( 4 )]
+position = Vector2( 1800, 5882 )
+type = "Manong"
+mood = "Broken"
+moving_duration = 0

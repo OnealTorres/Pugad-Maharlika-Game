@@ -1,0 +1,280 @@
+[gd_scene load_steps=51 format=2]
+
+[ext_resource path="res://character/Character Skins/Gabriela Silang.tres" type="SpriteFrames" id=1]
+[ext_resource path="res://character/CharacterGenScripts/FightingMech.gd" type="Script" id=2]
+[ext_resource path="res://assets/image/character/fight/589.png" type="Texture" id=13]
+[ext_resource path="res://character/Gabriela Silang/Attack.tscn" type="PackedScene" id=14]
+[ext_resource path="res://assets/image/character/fight/ult.png" type="Texture" id=15]
+
+[sub_resource type="AtlasTexture" id=782]
+atlas = ExtResource( 15 )
+region = Rect2( 0, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=783]
+atlas = ExtResource( 15 )
+region = Rect2( 225, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=784]
+atlas = ExtResource( 15 )
+region = Rect2( 450, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=785]
+atlas = ExtResource( 15 )
+region = Rect2( 675, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=786]
+atlas = ExtResource( 15 )
+region = Rect2( 900, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=787]
+atlas = ExtResource( 15 )
+region = Rect2( 1125, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=788]
+atlas = ExtResource( 15 )
+region = Rect2( 1350, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=789]
+atlas = ExtResource( 15 )
+region = Rect2( 1575, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=790]
+atlas = ExtResource( 15 )
+region = Rect2( 1800, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=791]
+atlas = ExtResource( 15 )
+region = Rect2( 2025, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=792]
+atlas = ExtResource( 15 )
+region = Rect2( 2250, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=793]
+atlas = ExtResource( 15 )
+region = Rect2( 2475, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=794]
+atlas = ExtResource( 15 )
+region = Rect2( 2700, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=795]
+atlas = ExtResource( 15 )
+region = Rect2( 2925, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=796]
+atlas = ExtResource( 15 )
+region = Rect2( 3150, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=797]
+atlas = ExtResource( 15 )
+region = Rect2( 3375, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=798]
+atlas = ExtResource( 15 )
+region = Rect2( 3600, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=799]
+atlas = ExtResource( 15 )
+region = Rect2( 3825, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=800]
+atlas = ExtResource( 15 )
+region = Rect2( 4050, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=801]
+atlas = ExtResource( 15 )
+region = Rect2( 4275, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=802]
+atlas = ExtResource( 15 )
+region = Rect2( 4500, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=803]
+atlas = ExtResource( 15 )
+region = Rect2( 4725, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=804]
+atlas = ExtResource( 15 )
+region = Rect2( 4950, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=805]
+atlas = ExtResource( 15 )
+region = Rect2( 5175, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=806]
+atlas = ExtResource( 15 )
+region = Rect2( 5400, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=807]
+atlas = ExtResource( 15 )
+region = Rect2( 5625, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=808]
+atlas = ExtResource( 15 )
+region = Rect2( 5850, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=809]
+atlas = ExtResource( 15 )
+region = Rect2( 6075, 0, 225, 200 )
+
+[sub_resource type="AtlasTexture" id=810]
+atlas = ExtResource( 15 )
+region = Rect2( 6300, 0, 225, 200 )
+
+[sub_resource type="SpriteFrames" id=811]
+animations = [ {
+"frames": [ SubResource( 782 ), SubResource( 783 ), SubResource( 784 ), SubResource( 785 ), SubResource( 786 ), SubResource( 787 ), SubResource( 788 ), SubResource( 789 ), SubResource( 790 ), SubResource( 791 ), SubResource( 792 ), SubResource( 793 ), SubResource( 794 ), SubResource( 795 ), SubResource( 796 ), SubResource( 797 ), SubResource( 798 ), SubResource( 799 ), SubResource( 800 ), SubResource( 801 ), SubResource( 802 ), SubResource( 803 ), SubResource( 804 ), SubResource( 805 ), SubResource( 806 ), SubResource( 807 ), SubResource( 808 ), SubResource( 809 ), SubResource( 810 ) ],
+"loop": false,
+"name": "ult",
+"speed": 40.0
+} ]
+
+[sub_resource type="AtlasTexture" id=765]
+atlas = ExtResource( 13 )
+region = Rect2( 0, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=766]
+atlas = ExtResource( 13 )
+region = Rect2( 64, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=767]
+atlas = ExtResource( 13 )
+region = Rect2( 128, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=768]
+atlas = ExtResource( 13 )
+region = Rect2( 192, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=769]
+atlas = ExtResource( 13 )
+region = Rect2( 256, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=770]
+atlas = ExtResource( 13 )
+region = Rect2( 320, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=771]
+atlas = ExtResource( 13 )
+region = Rect2( 384, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=772]
+atlas = ExtResource( 13 )
+region = Rect2( 448, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=773]
+atlas = ExtResource( 13 )
+region = Rect2( 512, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=774]
+atlas = ExtResource( 13 )
+region = Rect2( 576, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=775]
+atlas = ExtResource( 13 )
+region = Rect2( 640, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=776]
+atlas = ExtResource( 13 )
+region = Rect2( 704, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=777]
+atlas = ExtResource( 13 )
+region = Rect2( 768, 320, 64, 64 )
+
+[sub_resource type="AtlasTexture" id=778]
+atlas = ExtResource( 13 )
+region = Rect2( 832, 320, 64, 64 )
+
+[sub_resource type="SpriteFrames" id=779]
+animations = [ {
+"frames": [ SubResource( 765 ), SubResource( 766 ), SubResource( 767 ), SubResource( 768 ), SubResource( 769 ), SubResource( 770 ), SubResource( 771 ), SubResource( 772 ), SubResource( 773 ), SubResource( 774 ), SubResource( 775 ), SubResource( 776 ), SubResource( 777 ), SubResource( 778 ) ],
+"loop": true,
+"name": "stunned",
+"speed": 20.0
+} ]
+
+[node name="Gabriela Silang" type="KinematicBody2D" groups=["player"]]
+position = Vector2( 0, -1 )
+scale = Vector2( 1.2, 1.2 )
+collision_layer = 5
+script = ExtResource( 2 )
+
+[node name="UltEffect" type="AnimatedSprite" parent="."]
+visible = false
+position = Vector2( 0.833333, -28.3333 )
+scale = Vector2( 5.92593, 3.08333 )
+frames = SubResource( 811 )
+animation = "ult"
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+position = Vector2( 0, 124 )
+scale = Vector2( 4, 4 )
+frames = ExtResource( 1 )
+animation = "getup"
+frame = 11
+playing = true
+
+[node name="Effects" type="AnimatedSprite" parent="."]
+visible = false
+position = Vector2( -0.833338, -166.667 )
+rotation = -0.612866
+scale = Vector2( 1.5, 1.5 )
+frames = SubResource( 779 )
+animation = "stunned"
+frame = 7
+playing = true
+
+[node name="HurtBox" type="CollisionPolygon2D" parent="." groups=["player"]]
+visible = false
+position = Vector2( -1.90735e-06, 7 )
+rotation = 3.14159
+scale = Vector2( 28.635, 15.286 )
+polygon = PoolVector2Array( 0, -8, -2, -5, 0, 10, 2, -5 )
+one_way_collision = true
+one_way_collision_margin = 30.0
+
+[node name="HurtBox2" type="CollisionPolygon2D" parent="." groups=["player2"]]
+visible = false
+modulate = Color( 0, 0, 0, 1 )
+position = Vector2( 0, 7 )
+rotation = 3.14159
+scale = Vector2( 28.6347, 15.2859 )
+polygon = PoolVector2Array( 0, -8, -2, -5, 0, 10, 2, -5 )
+disabled = true
+one_way_collision = true
+one_way_collision_margin = 30.0
+
+[node name="DetectRight" type="RayCast2D" parent="."]
+position = Vector2( 0, -48.3333 )
+scale = Vector2( 2, -39.808 )
+enabled = true
+cast_to = Vector2( -101.921, 0.00440237 )
+collision_mask = 4
+
+[node name="DetectLeft" type="RayCast2D" parent="."]
+position = Vector2( 0, -48.3333 )
+rotation = 3.14159
+scale = Vector2( 2, -39.808 )
+enabled = true
+cast_to = Vector2( -101.921, 0.00440237 )
+collision_mask = 4
+
+[node name="DetectRight2" type="RayCast2D" parent="."]
+position = Vector2( 0, 122.5 )
+scale = Vector2( 19.128, 70 )
+enabled = true
+cast_to = Vector2( -101.921, 0.00440237 )
+collision_mask = 4
+
+[node name="DetectLeft2" type="RayCast2D" parent="."]
+position = Vector2( 0, 122.5 )
+scale = Vector2( 19.128, 70 )
+enabled = true
+cast_to = Vector2( 287.669, 0.00293079 )
+collision_mask = 4
+
+[node name="Position2D" type="Position2D" parent="."]
+position = Vector2( 0, -30 )
+
+[node name="Attack" parent="." instance=ExtResource( 14 )]

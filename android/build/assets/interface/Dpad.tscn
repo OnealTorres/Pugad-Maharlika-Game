@@ -1,0 +1,99 @@
+[gd_scene load_steps=16 format=2]
+
+[ext_resource path="res://assets/image/controller/gdb-playstation-2.png" type="Texture" id=1]
+[ext_resource path="res://interface/Dpad.gd" type="Script" id=2]
+
+[sub_resource type="AtlasTexture" id=1]
+atlas = ExtResource( 1 )
+region = Rect2( 18, 506, 28, 28 )
+
+[sub_resource type="AtlasTexture" id=2]
+atlas = ExtResource( 1 )
+region = Rect2( 20, 546, 8, 13 )
+
+[sub_resource type="AtlasTexture" id=3]
+atlas = ExtResource( 1 )
+region = Rect2( 36, 546, 8, 13 )
+
+[sub_resource type="CircleShape2D" id=10]
+radius = 6.0
+
+[sub_resource type="AtlasTexture" id=4]
+atlas = ExtResource( 1 )
+region = Rect2( 20, 577, 8, 13 )
+
+[sub_resource type="AtlasTexture" id=5]
+atlas = ExtResource( 1 )
+region = Rect2( 36, 577, 8, 13 )
+
+[sub_resource type="CircleShape2D" id=11]
+radius = 6.0
+
+[sub_resource type="AtlasTexture" id=6]
+atlas = ExtResource( 1 )
+region = Rect2( 18, 596, 13, 8 )
+
+[sub_resource type="AtlasTexture" id=7]
+atlas = ExtResource( 1 )
+region = Rect2( 34, 596, 13, 8 )
+
+[sub_resource type="CircleShape2D" id=12]
+radius = 6.0
+
+[sub_resource type="AtlasTexture" id=8]
+atlas = ExtResource( 1 )
+region = Rect2( 17, 564, 13, 8 )
+
+[sub_resource type="AtlasTexture" id=9]
+atlas = ExtResource( 1 )
+region = Rect2( 33, 564, 13, 8 )
+
+[sub_resource type="CircleShape2D" id=13]
+radius = 6.0
+
+[node name="Dpad" type="Node2D"]
+modulate = Color( 1, 1, 1, 0.501961 )
+scale = Vector2( 3, 3 )
+script = ExtResource( 2 )
+
+[node name="Sprite" type="Sprite" parent="."]
+texture = SubResource( 1 )
+
+[node name="Sprite" type="Sprite" parent="Sprite"]
+
+[node name="Up" type="TouchScreenButton" parent="."]
+position = Vector2( -4, -14 )
+normal = SubResource( 2 )
+pressed = SubResource( 3 )
+shape = SubResource( 10 )
+passby_press = true
+
+[node name="Down" type="TouchScreenButton" parent="."]
+position = Vector2( -4, 1 )
+normal = SubResource( 4 )
+pressed = SubResource( 5 )
+shape = SubResource( 11 )
+passby_press = true
+
+[node name="Left" type="TouchScreenButton" parent="."]
+position = Vector2( -14, -4 )
+normal = SubResource( 6 )
+pressed = SubResource( 7 )
+shape = SubResource( 12 )
+passby_press = true
+
+[node name="Right" type="TouchScreenButton" parent="."]
+position = Vector2( 1, -4 )
+normal = SubResource( 8 )
+pressed = SubResource( 9 )
+shape = SubResource( 13 )
+passby_press = true
+
+[connection signal="pressed" from="Up" to="." method="_on_Up_pressed"]
+[connection signal="released" from="Up" to="." method="_on_Up_released"]
+[connection signal="pressed" from="Down" to="." method="_on_Down_pressed"]
+[connection signal="released" from="Down" to="." method="_on_Down_released"]
+[connection signal="pressed" from="Left" to="." method="_on_Left_pressed"]
+[connection signal="released" from="Left" to="." method="_on_Left_released"]
+[connection signal="pressed" from="Right" to="." method="_on_Right_pressed"]
+[connection signal="released" from="Right" to="." method="_on_Right_released"]

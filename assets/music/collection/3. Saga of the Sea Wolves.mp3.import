@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/3. Saga of the Sea Wolves.mp3-9d85c48e67a0272d4bd874399c987c5f.mp3str"
+
+[deps]
+
+source_file="res://assets/music/collection/3. Saga of the Sea Wolves.mp3"
+dest_files=[ "res://.import/3. Saga of the Sea Wolves.mp3-9d85c48e67a0272d4bd874399c987c5f.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

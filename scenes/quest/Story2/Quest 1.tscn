@@ -1,0 +1,50 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://npc/story/Kalesa.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/TingguianWarrior.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=3]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=4]
+[ext_resource path="res://npc/story/BecbecFollower.tscn" type="PackedScene" id=5]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=6]
+
+
+[node name="Quest 1" type="YSort"]
+script = ExtResource( 4 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+position = Vector2( 5160, 3616 )
+
+[node name="BecbecFollower" parent="." instance=ExtResource( 5 )]
+position = Vector2( 3559, 3242 )
+
+[node name="BecbecFollower2" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4123, 2932 )
+
+[node name="Spanish Guards" parent="." instance=ExtResource( 3 )]
+
+[node name="Spanish Guards2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 3560, 3312 )
+
+[node name="SilangForce" parent="." instance=ExtResource( 6 )]
+position = Vector2( 4124, 2871 )
+
+[node name="SilangForce2" parent="." instance=ExtResource( 6 )]
+position = Vector2( 3649, 3242 )
+is_fight = false
+face_direction = "left"
+
+[node name="SilangForce3" parent="." instance=ExtResource( 6 )]
+position = Vector2( 3646, 3314 )
+is_fight = false
+face_direction = "left"
+
+[node name="Kalesa" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6938, 4574 )
+is_fight = false
+stage = "stage2"
+record_pos = false
+
+[node name="Tingguan Warrior" parent="." instance=ExtResource( 2 )]
+position = Vector2( 9487, 7626 )
+is_fight = false

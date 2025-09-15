@@ -1,0 +1,57 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_TextInput.png" type="Texture" id=1]
+[ext_resource path="res://assets/fonts/static/Fredoka-SemiBold.ttf" type="DynamicFontData" id=2]
+[ext_resource path="res://interface/Toast.gd" type="Script" id=3]
+
+[sub_resource type="DynamicFont" id=1]
+size = 24
+font_data = ExtResource( 2 )
+
+[node name="Toast" type="Control"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -599.5
+margin_top = -85.0
+margin_right = 599.5
+margin_bottom = -21.0
+script = ExtResource( 3 )
+
+[node name="ToastContainer" type="Control" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="ToastContainer"]
+modulate = Color( 0.141176, 0.141176, 0.141176, 0.576471 )
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -19.5
+margin_top = -20.0
+margin_right = 1179.5
+margin_bottom = 44.0
+texture = ExtResource( 1 )
+patch_margin_left = 64
+patch_margin_top = 32
+patch_margin_right = 38
+patch_margin_bottom = 32
+
+[node name="lblerror" type="Label" parent="ToastContainer"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 94.5
+margin_top = -3.0
+margin_right = 1070.5
+margin_bottom = 27.0
+custom_fonts/font = SubResource( 1 )
+text = "Invalid email or password"
+align = 1
+valign = 1
+
+[node name="Tween" type="Tween" parent="."]

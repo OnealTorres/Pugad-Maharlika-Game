@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/airhit.mp3-fe36ab7aa455acc866f7071c35440b8f.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/airhit.mp3"
+dest_files=[ "res://.import/airhit.mp3-fe36ab7aa455acc866f7071c35440b8f.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

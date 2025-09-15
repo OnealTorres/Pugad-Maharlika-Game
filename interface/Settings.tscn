@@ -1,0 +1,482 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Blank_Audio.png" type="Texture" id=2]
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=3]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Square.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Play.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_OnOffBackground.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=8]
+[ext_resource path="res://interface/Settings.gd" type="Script" id=9]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Blank_Home.png" type="Texture" id=10]
+[ext_resource path="res://interface/MenuButton.tscn" type="PackedScene" id=11]
+
+[sub_resource type="DynamicFont" id=9]
+size = 27
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 32
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 38
+outline_size = 1
+outline_color = Color( 0, 0.00784314, 0.0745098, 1 )
+use_filter = true
+extra_spacing_top = -16
+font_data = ExtResource( 1 )
+
+[sub_resource type="AtlasTexture" id=8]
+flags = 4
+atlas = ExtResource( 10 )
+region = Rect2( 0, 0, 150, 160 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 27
+use_filter = true
+font_data = ExtResource( 3 )
+
+[node name="Settings" type="Node2D"]
+position = Vector2( 18, -21 )
+z_index = 150
+script = ExtResource( 9 )
+
+[node name="Popup" type="NinePatchRect" parent="."]
+visible = false
+margin_left = -29.0
+margin_top = 60.0
+margin_right = 11.0
+margin_bottom = 100.0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Popup"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 455.0
+margin_top = 115.0
+margin_right = 1105.0
+margin_bottom = 565.0
+rect_min_size = Vector2( 650, 450 )
+texture = ExtResource( 4 )
+
+[node name="Logout" type="TextureButton" parent="Popup/NinePatchRect"]
+visible = false
+margin_left = 220.0
+margin_top = 290.0
+margin_right = 420.0
+margin_bottom = 370.0
+rect_min_size = Vector2( 200, 80 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="Popup/NinePatchRect/Logout"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -18.0
+margin_top = -15.0
+margin_right = 12.0
+margin_bottom = 15.0
+texture = ExtResource( 6 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/NinePatchRect/Logout"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -55.0
+margin_top = -19.0
+margin_right = 55.0
+margin_bottom = 52.0
+custom_fonts/font = SubResource( 9 )
+text = "Logout
+"
+align = 1
+
+[node name="StarsContainer" type="NinePatchRect" parent="Popup/NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -193.0
+margin_top = -147.0
+margin_right = 207.0
+margin_bottom = -97.0
+
+[node name="lblobjectives2" type="Label" parent="Popup/NinePatchRect"]
+margin_left = 53.0
+margin_top = 105.0
+margin_right = 212.0
+margin_bottom = 145.0
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 2 )
+text = "Sound"
+align = 1
+
+[node name="lblobjectives3" type="Label" parent="Popup/NinePatchRect"]
+margin_left = 28.0
+margin_top = 160.0
+margin_right = 239.0
+margin_bottom = 200.0
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 2 )
+text = " Effects"
+align = 1
+
+[node name="Sounds Label" type="Label" parent="Popup/NinePatchRect"]
+margin_left = 234.0
+margin_top = 41.0
+margin_right = 407.0
+margin_bottom = 81.0
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 2 )
+text = "Volume"
+align = 1
+
+[node name="Music Volume" type="Control" parent="Popup/NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 88.0
+margin_top = 1.0
+margin_right = 128.0
+margin_bottom = 41.0
+
+[node name="TextureRect2" type="TextureRect" parent="Popup/NinePatchRect/Music Volume"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -111.0
+margin_top = -144.0
+margin_right = 19.0
+margin_bottom = -99.0
+texture = ExtResource( 7 )
+expand = true
+
+[node name="MusicVol" type="Label" parent="Popup/NinePatchRect/Music Volume"]
+margin_left = -52.0
+margin_top = -121.0
+margin_right = -3.0
+margin_bottom = -81.0
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 2 )
+text = "100"
+align = 1
+
+[node name="Effects Volume" type="Control" parent="Popup/NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 88.0
+margin_top = 56.0
+margin_right = 128.0
+margin_bottom = 96.0
+
+[node name="TextureRect2" type="TextureRect" parent="Popup/NinePatchRect/Effects Volume"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -111.0
+margin_top = -144.0
+margin_right = 19.0
+margin_bottom = -99.0
+texture = ExtResource( 7 )
+expand = true
+
+[node name="EffectVol" type="Label" parent="Popup/NinePatchRect/Effects Volume"]
+margin_left = -52.0
+margin_top = -121.0
+margin_right = -3.0
+margin_bottom = -81.0
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 2 )
+text = "100"
+align = 1
+
+[node name="banner" type="TextureRect" parent="Popup"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = 618.0
+margin_top = 84.0
+margin_right = 948.0
+margin_bottom = 204.0
+rect_min_size = Vector2( 0, 120 )
+texture = ExtResource( 5 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/banner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -129.0
+margin_top = -55.5
+margin_right = 129.0
+margin_bottom = 35.5
+rect_scale = Vector2( 1, 0.961541 )
+custom_fonts/font = SubResource( 4 )
+text = "Settings"
+align = 1
+valign = 1
+
+[node name="Main Menu" type="TextureButton" parent="Popup"]
+margin_left = 841.0
+margin_top = 471.0
+margin_right = 1074.0
+margin_bottom = 551.0
+rect_min_size = Vector2( 200, 80 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Main Menu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -92.5
+margin_top = -27.0
+margin_right = -41.5
+margin_bottom = 23.0
+rect_min_size = Vector2( 20, 30 )
+texture = SubResource( 8 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Main Menu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -35.5
+margin_top = -17.0
+margin_right = 96.5
+margin_bottom = 17.0
+custom_fonts/font = SubResource( 5 )
+text = "Main Menu"
+align = 1
+
+[node name="Continue" type="TextureButton" parent="Popup"]
+margin_left = 531.0
+margin_top = 470.0
+margin_right = 731.0
+margin_bottom = 550.0
+rect_min_size = Vector2( 200, 80 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Continue"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -18.0
+margin_top = -15.0
+margin_right = 12.0
+margin_bottom = 15.0
+texture = ExtResource( 6 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Continue"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -38.0
+margin_top = -19.0
+margin_right = 72.0
+margin_bottom = 15.0
+custom_fonts/font = SubResource( 5 )
+text = "Continue"
+align = 1
+
+[node name="Music Down" type="TextureButton" parent="Popup"]
+margin_left = 705.0
+margin_top = 239.0
+margin_right = 782.0
+margin_bottom = 280.0
+rect_min_size = Vector2( 2, 20 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Music Down"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -38.5
+margin_top = -21.5
+margin_right = 71.5
+margin_bottom = 12.5
+custom_fonts/font = SubResource( 5 )
+text = "-"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Music Down"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -27.5
+margin_top = -15.5
+margin_right = 2.5
+margin_bottom = 14.5
+texture = ExtResource( 2 )
+expand = true
+
+[node name="Effects Down" type="TextureButton" parent="Popup"]
+margin_left = 706.0
+margin_top = 296.0
+margin_right = 783.0
+margin_bottom = 337.0
+rect_min_size = Vector2( 2, 20 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Effects Down"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -38.5
+margin_top = -21.5
+margin_right = 71.5
+margin_bottom = 12.5
+custom_fonts/font = SubResource( 5 )
+text = "-"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Effects Down"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -27.5
+margin_top = -15.5
+margin_right = 2.5
+margin_bottom = 14.5
+texture = ExtResource( 2 )
+expand = true
+
+[node name="Music Up" type="TextureButton" parent="Popup"]
+margin_left = 943.0
+margin_top = 237.0
+margin_right = 1020.0
+margin_bottom = 278.0
+rect_min_size = Vector2( 2, 20 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Music Up"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -38.5
+margin_top = -21.5
+margin_right = 71.5
+margin_bottom = 12.5
+custom_fonts/font = SubResource( 5 )
+text = "+
+"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Music Up"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -27.5
+margin_top = -15.5
+margin_right = 2.5
+margin_bottom = 14.5
+texture = ExtResource( 2 )
+expand = true
+
+[node name="Effects Up" type="TextureButton" parent="Popup"]
+margin_left = 943.0
+margin_top = 293.0
+margin_right = 1020.0
+margin_bottom = 334.0
+rect_min_size = Vector2( 2, 20 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 7 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Effects Up"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -38.5
+margin_top = -21.5
+margin_right = 71.5
+margin_bottom = 12.5
+custom_fonts/font = SubResource( 5 )
+text = "+
+"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Effects Up"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -27.5
+margin_top = -15.5
+margin_right = 2.5
+margin_bottom = 14.5
+texture = ExtResource( 2 )
+expand = true
+
+[node name="TextureButton" parent="." instance=ExtResource( 11 )]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 750.0
+margin_top = 39.0
+margin_right = 810.0
+margin_bottom = 99.0
+
+[connection signal="pressed" from="Popup/NinePatchRect/Logout" to="." method="_on_Logout_pressed"]
+[connection signal="pressed" from="Popup/Main Menu" to="." method="_on_Main_Menu_pressed"]
+[connection signal="pressed" from="Popup/Continue" to="." method="_on_Continue_pressed"]
+[connection signal="pressed" from="Popup/Music Down" to="." method="_on_Music_Down_pressed"]
+[connection signal="pressed" from="Popup/Effects Down" to="." method="_on_Effects_Down_pressed"]
+[connection signal="pressed" from="Popup/Music Up" to="." method="_on_Music_Up_pressed"]
+[connection signal="pressed" from="Popup/Effects Up" to="." method="_on_Effects_Up_pressed"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_TextureButton_pressed"]

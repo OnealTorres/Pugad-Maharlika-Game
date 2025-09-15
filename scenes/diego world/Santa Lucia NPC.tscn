@@ -1,0 +1,58 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/SpanishPriest.tscn" type="PackedScene" id=5]
+
+[node name="Santa Lucia NPC" type="YSort"]
+position = Vector2( 144, 48 )
+
+[node name="CommonNPC" parent="." instance=ExtResource( 4 )]
+position = Vector2( 9556, 10565 )
+type = "Tinguan Tribemen"
+mood = "Cool"
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 9463, 9386 )
+type = "Manang"
+mood = "Impressed"
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 4 )]
+position = Vector2( 10960, 9105 )
+type = "Totoy"
+mood = "Kid"
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 4 )]
+position = Vector2( 10461, 9846 )
+type = "Nene"
+mood = "Kid"
+
+[node name="CommonNPC5" parent="." instance=ExtResource( 4 )]
+position = Vector2( 8750, 10505 )
+type = "Manong"
+mood = "Cool"
+
+[node name="CommonNPC6" parent="." instance=ExtResource( 4 )]
+position = Vector2( 10974, 10601 )
+mood = "Cool"
+
+[node name="CommonNPC7" parent="." instance=ExtResource( 4 )]
+position = Vector2( 9033, 9813 )
+type = "Totoy2"
+mood = "Friendly"
+
+[node name="Spanish Guard" parent="." instance=ExtResource( 3 )]
+position = Vector2( 9368, 10677 )
+
+[node name="Spanish Guard2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 8685, 8959 )
+
+[node name="Filipino Elite" parent="." instance=ExtResource( 2 )]
+position = Vector2( 10716, 9812 )
+
+[node name="Filipino Elite2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 9233, 10071 )
+
+[node name="Spanish Priest" parent="." instance=ExtResource( 5 )]
+position = Vector2( 10104, 9963 )

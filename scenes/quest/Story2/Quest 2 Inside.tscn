@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/NicolasCariño.tscn" type="PackedScene" id=2]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=3]
+
+
+[node name="Quest 2 Inside" type="YSort"]
+script = ExtResource( 3 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+
+[node name="Nicolas Cariño" parent="." instance=ExtResource( 2 )]
+position = Vector2( 307, 623 )
+is_fight = false
+face_direction = "up"
+
+[node name="Ally" parent="." instance=ExtResource( 1 )]
+position = Vector2( 407, 632 )
+is_fight = false
+
+[node name="Ally2" parent="." instance=ExtResource( 1 )]
+position = Vector2( 411, 761 )
+is_fight = false

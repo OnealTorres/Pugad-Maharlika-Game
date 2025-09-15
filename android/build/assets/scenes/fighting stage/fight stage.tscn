@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://character/Diego Silang/Diego Silang.tscn" type="PackedScene" id=1]
+[ext_resource path="res://scenes/fighting stage/fight stage.gd" type="Script" id=2]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 801.625, 19.75 )
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 17.5, 339.5 )
+
+[node name="Stage" type="Node2D"]
+script = ExtResource( 2 )
+
+[node name="KinematicBody2D" parent="." instance=ExtResource( 1 )]
+position = Vector2( -499, -27 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( 800, 362 )
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2( 630, 513 )
+
+[node name="Ground" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2( 170.375, 189 )
+shape = SubResource( 1 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Left Wall" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2( 15.5, 343 )
+shape = SubResource( 2 )
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="."]
+
+[node name="Right Wall" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2( 1582, 342 )
+shape = SubResource( 2 )

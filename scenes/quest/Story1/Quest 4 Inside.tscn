@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/FatherMillan.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/SpanishPriest.tscn" type="PackedScene" id=4]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=5]
+
+
+[node name="Quest 4 Inside" type="YSort"]
+script = ExtResource( 5 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+
+[node name="Priest" parent="." instance=ExtResource( 4 )]
+position = Vector2( 436, 216 )
+
+[node name="Priest2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 433, 286 )
+
+[node name="Sprite" parent="Priest2" index="0"]
+frame = 1
+
+[node name="Silang Force" parent="." instance=ExtResource( 2 )]
+position = Vector2( 456, 723 )
+is_fight = false
+
+[node name="DialogueBox" parent="Silang Force" instance=ExtResource( 1 )]
+character_name = "Silang Force"
+mood = "Custom"
+custom_message_list = [ "We have Captured their Fort!", "We must Call this a Celebration!", "Our soldiers gave supplies to the clergy", "We make sure they are comfortable" ]
+
+[node name="Fathermilan" parent="." instance=ExtResource( 3 )]
+position = Vector2( 344, 249 )
+
+[node name="Sprite" parent="Fathermilan" index="0"]
+frame = 2
+
+[editable path="Priest2"]
+[editable path="Fathermilan"]

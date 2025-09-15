@@ -1,0 +1,57 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/SpanishPriest.tscn" type="PackedScene" id=4]
+
+[node name="San Esteban NPC" type="YSort"]
+
+[node name="Spanish Priest" parent="." instance=ExtResource( 4 )]
+position = Vector2( 9066, 6984 )
+
+[node name="Spanish Guard" parent="." instance=ExtResource( 2 )]
+position = Vector2( 9664, 7529 )
+
+[node name="Spanish Guard2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 8348, 7829 )
+
+[node name="CommonNPC" parent="." instance=ExtResource( 3 )]
+position = Vector2( 8148, 6360 )
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 8503, 5671 )
+type = "Nene"
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 3 )]
+position = Vector2( 8243, 5742 )
+type = "Manong"
+mood = "Love"
+moving_duration = 0
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 3 )]
+position = Vector2( 9166, 5647 )
+type = "Manang"
+
+[node name="CommonNPC5" parent="." instance=ExtResource( 3 )]
+position = Vector2( 10216, 7642 )
+mood = "Cold"
+
+[node name="CommonNPC6" parent="." instance=ExtResource( 3 )]
+position = Vector2( 9399, 7748 )
+type = "Lola"
+mood = "Cool"
+
+[node name="CommonNPC7" parent="." instance=ExtResource( 3 )]
+position = Vector2( 9013, 7177 )
+type = "Nene"
+mood = "Impressed"
+
+[node name="CommonNPC8" parent="." instance=ExtResource( 3 )]
+position = Vector2( 10532, 6330 )
+type = "Totoy"
+mood = "Friendly"
+
+[node name="CommonNPC9" parent="." instance=ExtResource( 3 )]
+position = Vector2( 10243, 6438 )
+type = "Totoy"
+mood = "Prideful"

@@ -1,0 +1,238 @@
+[gd_scene load_steps=22 format=2]
+
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/10.png" type="Texture" id=1]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/7.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/Map/World Map/Ilocos Sur.jpg" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/8.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/1.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/0.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/5.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/6.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/9.png" type="Texture" id=9]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/2.png" type="Texture" id=10]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/4.png" type="Texture" id=11]
+[ext_resource path="res://assets/image/lib/Map/World Map/Appear/3.png" type="Texture" id=12]
+[ext_resource path="res://interface/common/MapTown.tscn" type="PackedScene" id=13]
+[ext_resource path="res://assets/image/lib/Map/World Map/Sprites/Compass/1.png" type="Texture" id=14]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Globe.png" type="Texture" id=15]
+[ext_resource path="res://interface/Map.gd" type="Script" id=16]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Pin.png" type="Texture" id=18]
+[ext_resource path="res://assets/image/lib/Map/World Map/Sprites/Compass/2.png" type="Texture" id=19]
+
+[sub_resource type="SpriteFrames" id=1]
+animations = [ {
+"frames": [ ExtResource( 6 ), ExtResource( 5 ), ExtResource( 10 ), ExtResource( 12 ), ExtResource( 11 ), ExtResource( 7 ), ExtResource( 8 ), ExtResource( 2 ), ExtResource( 4 ), ExtResource( 9 ), ExtResource( 1 ) ],
+"loop": true,
+"name": "open",
+"speed": 5.0
+} ]
+
+[sub_resource type="Animation" id=3]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("MapContainer/MapParts:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("MapContainer/AnimatedSprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("MapContainer:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("MapContainer/MapParts:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "open"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("MapContainer/AnimatedSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("MapContainer/MapParts:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 1.1, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("MapContainer/MapParts:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 1, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+
+[node name="Map" type="Node2D"]
+script = ExtResource( 16 )
+
+[node name="MapContainer" type="Node2D" parent="."]
+visible = false
+scale = Vector2( 1.2, 1.2 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="MapContainer"]
+position = Vector2( 668.333, 270 )
+scale = Vector2( 1.62372, 1.58212 )
+frames = SubResource( 1 )
+animation = "open"
+
+[node name="MapParts" type="Node2D" parent="MapContainer"]
+modulate = Color( 1, 1, 1, 0 )
+
+[node name="TextureRect" type="TextureRect" parent="MapContainer/MapParts"]
+margin_left = 343.333
+margin_top = 68.3333
+margin_right = 991.333
+margin_bottom = 537.333
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 7
+
+[node name="MapTown" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 422.333, 171.333 )
+town_name = "Laoag"
+
+[node name="MapTown2" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 467.333, 267.333 )
+town_name = "Santo Domingo"
+
+[node name="MapTown3" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 537.333, 238.333 )
+town_name = "Cabugao"
+
+[node name="MapTown4" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 503.333, 315.333 )
+town_name = "Vigan"
+
+[node name="MapTown5" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 607.333, 281.333 )
+town_name = "Bantay"
+
+[node name="MapTown6" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 532.333, 389.333 )
+town_name = "Santa"
+
+[node name="MapTown7" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 600.333, 476.333 )
+town_name = "San Esteban"
+
+[node name="MapTown8" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 703.333, 336.333 )
+town_name = "Tinguian Mountains"
+
+[node name="MapTown9" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 742.333, 434.333 )
+town_name = "Santa Lucia"
+
+[node name="MapTown10" parent="MapContainer/MapParts" instance=ExtResource( 13 )]
+position = Vector2( 674.333, 378.333 )
+town_name = "Pidigan"
+
+[node name="pin" type="TextureRect" parent="MapContainer/MapParts"]
+margin_left = 360.333
+margin_top = 508.333
+margin_right = 370.333
+margin_bottom = 528.333
+texture = ExtResource( 18 )
+expand = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="MapContainer"]
+root_node = NodePath("../..")
+anims/RESET = SubResource( 3 )
+anims/open = SubResource( 4 )
+
+[node name="btnmap" type="TextureButton" parent="."]
+margin_left = 1500.0
+margin_top = 150.0
+margin_right = 1540.0
+margin_bottom = 190.0
+rect_scale = Vector2( 2, 2 )
+texture_normal = ExtResource( 15 )
+expand = true
+stretch_mode = 5
+
+[node name="TextureRect" type="TextureRect" parent="btnmap"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 15.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 30, 30 )
+texture = ExtResource( 14 )
+expand = true
+
+[node name="TextureRect2" type="TextureRect" parent="btnmap"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 15.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 30, 30 )
+texture = ExtResource( 19 )
+expand = true
+
+[connection signal="animation_finished" from="MapContainer/AnimationPlayer" to="." method="_on_AnimationPlayer_animation_finished"]
+[connection signal="pressed" from="btnmap" to="." method="_on_btnmap_pressed"]

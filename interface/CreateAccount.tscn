@@ -1,0 +1,276 @@
+[gd_scene load_steps=19 format=2]
+
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=2]
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=3]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Round.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Rounded.png" type="Texture" id=6]
+[ext_resource path="res://assets/fonts/static/Fredoka-SemiBold.ttf" type="DynamicFontData" id=7]
+[ext_resource path="res://interface/CreateAccount.gd" type="Script" id=8]
+[ext_resource path="res://interface/BackgroundUI.tscn" type="PackedScene" id=9]
+[ext_resource path="res://interface/Verify.tscn" type="PackedScene" id=10]
+[ext_resource path="res://assets/image/lib/ButtonsIcons/IconButton_Large_Red_Circle.png" type="Texture" id=11]
+[ext_resource path="res://interface/Toast.tscn" type="PackedScene" id=12]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_X.png" type="Texture" id=13]
+[ext_resource path="res://assets/image/lib/ButtonsIcons/IconButton_Large_Background_Circle.png" type="Texture" id=14]
+
+[sub_resource type="DynamicFont" id=1]
+size = 25
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=2]
+use_filter = true
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 20
+use_filter = true
+font_data = ExtResource( 7 )
+
+[sub_resource type="DynamicFont" id=3]
+use_filter = true
+font_data = ExtResource( 7 )
+
+[node name="CreateAccount" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 8 )
+
+[node name="BackgroundUI" parent="." instance=ExtResource( 9 )]
+layers = {
+"cloud": true,
+"darkcloud": true,
+"ground": false,
+"sky": true,
+"tree": true
+}
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.0
+margin_top = -220.5
+margin_right = 202.0
+margin_bottom = 220.5
+rect_min_size = Vector2( 404, 460 )
+texture = ExtResource( 6 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -125.0
+margin_top = -30.0
+margin_right = 125.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 250, 60 )
+texture = ExtResource( 2 )
+expand = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.0
+margin_top = -220.5
+margin_right = 202.0
+margin_bottom = 220.5
+rect_min_size = Vector2( 404, 0 )
+rect_pivot_offset = Vector2( -488, 45.5 )
+
+[node name="lbltitle" type="Label" parent="NinePatchRect/NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -95.0
+margin_top = -22.5
+margin_right = 96.0
+margin_bottom = 8.5
+size_flags_horizontal = 4
+custom_fonts/font = SubResource( 1 )
+text = "Pugad Maharlika"
+align = 1
+valign = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/NinePatchRect"]
+margin_left = -14.0
+margin_top = 34.5
+margin_right = 310.0
+margin_bottom = 94.5
+rect_min_size = Vector2( 0, 60 )
+
+[node name="lblemail" type="Label" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 47.5
+margin_right = 364.0
+margin_bottom = 77.5
+theme = ExtResource( 3 )
+text = "Email"
+
+[node name="txtemail" type="LineEdit" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 81.5
+margin_right = 364.0
+margin_bottom = 111.5
+rect_min_size = Vector2( 324, 30 )
+theme = ExtResource( 3 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+
+[node name="lblusername" type="Label" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 118.5
+margin_right = 364.0
+margin_bottom = 148.5
+theme = ExtResource( 3 )
+text = "Username"
+
+[node name="txtusername" type="LineEdit" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 152.5
+margin_right = 364.0
+margin_bottom = 182.5
+rect_min_size = Vector2( 324, 30 )
+theme = ExtResource( 3 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+
+[node name="lblpassword" type="Label" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 186.5
+margin_right = 364.0
+margin_bottom = 216.5
+theme = ExtResource( 3 )
+text = "Password"
+
+[node name="txtpassword" type="LineEdit" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 220.5
+margin_right = 364.0
+margin_bottom = 250.5
+rect_min_size = Vector2( 324, 30 )
+theme = ExtResource( 3 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+secret = true
+
+[node name="lblconfirmpassword" type="Label" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 250.5
+margin_right = 364.0
+margin_bottom = 280.5
+theme = ExtResource( 3 )
+text = "Confirm Password"
+
+[node name="txtconfirmpassword" type="LineEdit" parent="NinePatchRect/NinePatchRect"]
+margin_left = 40.0
+margin_top = 284.5
+margin_right = 364.0
+margin_bottom = 314.5
+rect_min_size = Vector2( 324, 30 )
+theme = ExtResource( 3 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+secret = true
+
+[node name="lblaccount" type="Label" parent="NinePatchRect/NinePatchRect"]
+margin_left = 46.0
+margin_top = 320.5
+margin_right = 370.0
+margin_bottom = 350.5
+custom_fonts/font = SubResource( 2 )
+text = "Already Have account?"
+
+[node name="btncreateaccount" type="TextureButton" parent="NinePatchRect/NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -100.0
+margin_top = -77.0
+margin_right = 100.0
+margin_bottom = -22.0
+rect_min_size = Vector2( 200, 55 )
+size_flags_horizontal = 4
+texture_normal = ExtResource( 5 )
+texture_pressed = ExtResource( 4 )
+expand = true
+
+[node name="txtcreateaccount" type="Label" parent="NinePatchRect/NinePatchRect/btncreateaccount"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -84.0
+margin_top = -15.5
+margin_right = 86.0
+margin_bottom = 14.5
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+custom_fonts/font = SubResource( 4 )
+text = "Create Account"
+align = 1
+valign = 1
+
+[node name="btnlogin" type="TextureButton" parent="NinePatchRect/NinePatchRect"]
+margin_left = 215.0
+margin_top = 323.5
+margin_right = 265.0
+margin_bottom = 338.5
+rect_min_size = Vector2( 50, 15 )
+size_flags_horizontal = 4
+expand = true
+
+[node name="txtcreateaccount" type="Label" parent="NinePatchRect/NinePatchRect/btnlogin"]
+modulate = Color( 0.490196, 0.313726, 0.054902, 1 )
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -18.5
+margin_top = -10.0
+margin_right = 28.5
+margin_bottom = 10.0
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+theme = ExtResource( 3 )
+custom_fonts/font = SubResource( 3 )
+text = "Login"
+align = 1
+valign = 1
+__meta__ = {
+"_editor_description_": "i"
+}
+
+[node name="btnclose" type="TextureButton" parent="NinePatchRect"]
+anchor_left = 1.0
+anchor_right = 1.0
+margin_left = -47.0
+margin_top = -5.0
+margin_right = 3.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 50, 50 )
+texture_normal = ExtResource( 11 )
+texture_pressed = ExtResource( 14 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/btnclose"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 15.0
+margin_bottom = 15.0
+texture = ExtResource( 13 )
+expand = true
+
+[node name="Verify" parent="." instance=ExtResource( 10 )]
+visible = false
+
+[node name="Toast" parent="." instance=ExtResource( 12 )]
+
+[connection signal="pressed" from="NinePatchRect/NinePatchRect/btncreateaccount" to="." method="_on_btncreateaccount_pressed"]
+[connection signal="pressed" from="NinePatchRect/NinePatchRect/btnlogin" to="." method="_on_btnlogin_pressed"]
+[connection signal="pressed" from="NinePatchRect/btnclose" to="." method="_on_btnclose_pressed"]

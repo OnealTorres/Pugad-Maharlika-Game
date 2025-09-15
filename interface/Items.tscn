@@ -1,0 +1,202 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://interface/BackgroundUI.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=2]
+[ext_resource path="res://assets/image/lib/Bars/orange/Meter_bar_1.png" type="Texture" id=3]
+[ext_resource path="res://interface/Skin.tscn" type="PackedScene" id=4]
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=5]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Blank_Arrow.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/Perlas.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=8]
+[ext_resource path="res://assets/fonts/static/Fredoka-SemiBold.ttf" type="DynamicFontData" id=9]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Large_HeartFull.png" type="Texture" id=10]
+[ext_resource path="res://interface/Items.gd" type="Script" id=12]
+
+[sub_resource type="DynamicFont" id=1]
+size = 35
+font_data = ExtResource( 5 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 35
+font_data = ExtResource( 5 )
+
+[sub_resource type="DynamicFont" id=3]
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 9 )
+
+[node name="Items" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 12 )
+
+[node name="BackgroundUI" parent="." instance=ExtResource( 1 )]
+theme_name = "Forest"
+layers = {
+"cloud": true,
+"darkcloud": false,
+"ground": true,
+"sky": true,
+"tree": false
+}
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_top = 20.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -800.0
+margin_top = -350.0
+margin_right = 800.0
+margin_bottom = 350.0
+rect_pivot_offset = Vector2( 1370, 623 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/VBoxContainer"]
+margin_right = 1600.0
+margin_bottom = 100.0
+alignment = 2
+
+[node name="containerselectskin" type="Control" parent="NinePatchRect/VBoxContainer/HBoxContainer"]
+margin_left = 552.0
+margin_right = 1052.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 500, 100 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/containerselectskin"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -150.0
+margin_top = -35.0
+margin_right = 150.0
+margin_bottom = 35.0
+rect_min_size = Vector2( 300, 70 )
+texture = ExtResource( 8 )
+expand = true
+
+[node name="lblselectskin" type="Label" parent="NinePatchRect/VBoxContainer/HBoxContainer/containerselectskin/TextureRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -90.0
+margin_top = -26.0
+margin_right = 149.0
+margin_bottom = 44.0
+rect_min_size = Vector2( 0, 70 )
+rect_scale = Vector2( 0.8, 0.8 )
+custom_fonts/font = SubResource( 1 )
+text = "ITEM SHOP"
+align = 1
+
+[node name="MarginContainer2" type="MarginContainer" parent="NinePatchRect/VBoxContainer/HBoxContainer"]
+margin_left = 1056.0
+margin_right = 1296.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 240, 0 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer"]
+margin_left = 1300.0
+margin_right = 1600.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 300, 100 )
+texture = ExtResource( 3 )
+expand = true
+
+[node name="lblperlas" type="Label" parent="NinePatchRect/VBoxContainer/HBoxContainer/TextureRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -57.0
+margin_top = -32.5
+margin_right = 57.0
+margin_bottom = 32.5
+rect_min_size = Vector2( 0, 65 )
+theme = ExtResource( 2 )
+custom_fonts/font = SubResource( 2 )
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/TextureRect"]
+margin_left = 35.0
+margin_top = 26.0
+margin_right = 30.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 30, 30 )
+size_flags_horizontal = 2
+size_flags_vertical = 2
+texture = ExtResource( 7 )
+expand = true
+
+[node name="HBoxGabriela" type="HBoxContainer" parent="NinePatchRect/VBoxContainer"]
+margin_top = 104.0
+margin_right = 1600.0
+margin_bottom = 674.0
+rect_min_size = Vector2( 1600, 570 )
+alignment = 1
+
+[node name="Default" parent="NinePatchRect/VBoxContainer/HBoxGabriela" instance=ExtResource( 4 )]
+margin_left = 398.0
+margin_right = 798.0
+margin_bottom = 570.0
+
+[node name="Premium" parent="NinePatchRect/VBoxContainer/HBoxGabriela" instance=ExtResource( 4 )]
+margin_left = 802.0
+margin_right = 1202.0
+margin_bottom = 570.0
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxGabriela/Premium"]
+margin_left = 265.0
+margin_top = 98.0
+margin_right = 305.0
+margin_bottom = 138.0
+texture = ExtResource( 10 )
+expand = true
+
+[node name="Label" type="Label" parent="NinePatchRect/VBoxContainer/HBoxGabriela/Premium/TextureRect"]
+margin_left = 1.0
+margin_top = 9.0
+margin_right = 39.0
+margin_bottom = 34.0
+custom_fonts/font = SubResource( 3 )
+text = "+25%"
+
+[node name="lblitemstatus" type="Label" parent="NinePatchRect/VBoxContainer/HBoxGabriela/Premium"]
+margin_left = 317.0
+margin_top = 95.0
+margin_right = 452.0
+margin_bottom = 138.0
+custom_fonts/font = SubResource( 3 )
+text = "Perks:
+Additional 25% HP"
+
+[node name="btnback" type="Button" parent="NinePatchRect"]
+margin_left = 11.0
+margin_top = -7.0
+margin_right = 81.0
+margin_bottom = 53.0
+rect_min_size = Vector2( 70, 60 )
+theme = ExtResource( 2 )
+icon_align = 1
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/btnback"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 15.0
+margin_bottom = 15.0
+texture = ExtResource( 6 )
+expand = true
+flip_h = true
+
+[connection signal="pressed" from="NinePatchRect/btnback" to="." method="_on_btnback_pressed"]

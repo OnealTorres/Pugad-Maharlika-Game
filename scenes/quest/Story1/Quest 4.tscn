@@ -1,0 +1,91 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/GabrielaSilang.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/MiguelVicos.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/PedroBecbec.tscn" type="PackedScene" id=5]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=6]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=7]
+
+
+[node name="Quest 4" type="YSort"]
+position = Vector2( 4713, 3175 )
+script = ExtResource( 7 )
+stage = "stage5"
+is_endable = false
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( -459, -123 )
+
+[node name="Spaniards" parent="." instance=ExtResource( 6 )]
+position = Vector2( -579, -326 )
+stage = "stage5"
+
+[node name="DialogueBox" parent="Spaniards" index="0"]
+mood = "Custom"
+custom_message_list = [ "You have to defeat me First!", "Thou shall not pass!", "Stay right there" ]
+
+[node name="Spaniards2" parent="." instance=ExtResource( 6 )]
+position = Vector2( 1078, -533 )
+face_direction = "left"
+stage = "stage5"
+
+[node name="Filipino Elites" parent="." instance=ExtResource( 1 )]
+position = Vector2( -578, -3 )
+stage = "stage5"
+
+[node name="DialogueBox" parent="Filipino Elites" instance=ExtResource( 4 )]
+mood = "Custom"
+custom_message_list = [ "You have to get to me first!", "You cannot get the church!" ]
+
+[node name="Pedro" parent="." instance=ExtResource( 5 )]
+position = Vector2( -4, -207 )
+face_direction = "up"
+
+[node name="Sprite" parent="Pedro" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Pedro" instance=ExtResource( 4 )]
+mood = "Custom"
+custom_message_list = [ "Defeat the Other Enemy! I got this", "Enemy Up ahead", "Save your strength, Friend" ]
+
+[node name="Miguel Vicos y Mendoza" parent="." instance=ExtResource( 3 )]
+position = Vector2( 483, 311 )
+face_direction = "right"
+
+[node name="Sprite" parent="Miguel Vicos y Mendoza" index="0"]
+frame = 2
+
+[node name="Gabriela" parent="." instance=ExtResource( 2 )]
+position = Vector2( -1053, 10 )
+face_direction = "up"
+
+[node name="Sprite" parent="Gabriela" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Gabriela" instance=ExtResource( 4 )]
+mood = "Custom"
+custom_message_list = [ "You can Go on ahead first", "Ill Take Care of this" ]
+
+[node name="Spaniard Guard" parent="." instance=ExtResource( 6 )]
+position = Vector2( -1051, -68 )
+
+[node name="DialogueBox" parent="Spaniard Guard" index="0"]
+custom_message_list = [ "You cant defeat me!", "..." ]
+
+[node name="Spaniard Guard2" parent="." instance=ExtResource( 6 )]
+position = Vector2( 566, 311 )
+
+[node name="Sprite" parent="Spaniard Guard2" index="1"]
+flip_h = false
+frame = 2
+
+[editable path="Spaniards"]
+[editable path="Spaniards2"]
+[editable path="Filipino Elites"]
+[editable path="Pedro"]
+[editable path="Miguel Vicos y Mendoza"]
+[editable path="Gabriela"]
+[editable path="Spaniard Guard"]
+[editable path="Spaniard Guard2"]

@@ -1,0 +1,553 @@
+[gd_scene load_steps=28 format=2]
+
+[ext_resource path="res://npc/story/FilipinoArcher.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/TingguianWarrior.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/NicolasCariño.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=6]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=7]
+
+
+[sub_resource type="Animation" id=1]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="Animation" id=6]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=7]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=8]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=9]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=10]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="Animation" id=16]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=17]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=18]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=19]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=20]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="Animation" id=11]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=12]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=13]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=14]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=15]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[node name="Quest 3" type="YSort"]
+script = ExtResource( 6 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( 3917, 344 )
+
+[node name="Spaniards" parent="." instance=ExtResource( 5 )]
+position = Vector2( 2783, 318 )
+
+[node name="Spaniards2" parent="." instance=ExtResource( 5 )]
+position = Vector2( 2780, 396 )
+
+[node name="Spaniards3" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4138, 346 )
+
+[node name="Spaniards4" parent="." instance=ExtResource( 5 )]
+position = Vector2( 4265, 945 )
+
+[node name="Spaniards5" parent="." instance=ExtResource( 5 )]
+position = Vector2( 3670, 1058 )
+
+[node name="Spaniard Soldier" parent="." instance=ExtResource( 5 )]
+position = Vector2( 2659, 320 )
+
+[node name="DialogueBox" parent="Spaniard Soldier" index="0"]
+mood = "Custom"
+custom_message_list = [ "You wont get away from us", "Stop right there!", "Don't Move!" ]
+
+[node name="AnimationPlayer" parent="Spaniard Soldier" index="4"]
+anims/down = SubResource( 1 )
+anims/left = SubResource( 2 )
+anims/right = SubResource( 3 )
+anims/storyfade_in = SubResource( 4 )
+anims/up = SubResource( 5 )
+
+[node name="Silang Force" parent="." instance=ExtResource( 4 )]
+position = Vector2( 4065, 875 )
+is_fight = false
+
+[node name="DialogueBox" parent="Silang Force" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Let's Escape", "Gabriela Get everyone!" ]
+
+[node name="Silang Force2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 5082, 366 )
+is_fight = false
+
+[node name="AnimationPlayer" parent="Silang Force2" index="3"]
+anims/down = SubResource( 6 )
+anims/left = SubResource( 7 )
+anims/right = SubResource( 8 )
+anims/storyfade_in = SubResource( 9 )
+anims/up = SubResource( 10 )
+
+[node name="DialogueBox" parent="Silang Force2" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Tell Cariño Spaniards are Coming!", "They are at the Gate" ]
+
+[node name="Nicolas Cariño" parent="." instance=ExtResource( 3 )]
+position = Vector2( 4440, -371 )
+is_fight = false
+
+[node name="DialogueBox" parent="Nicolas Cariño" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "We should push Through!!", "Defend Cabugao", "Help the Tinguans" ]
+
+[node name="Cariño Force" parent="." instance=ExtResource( 4 )]
+position = Vector2( 4542, -198 )
+is_fight = false
+
+[node name="AnimationPlayer" parent="Cariño Force" index="3"]
+anims/down = SubResource( 16 )
+anims/left = SubResource( 17 )
+anims/right = SubResource( 18 )
+anims/storyfade_in = SubResource( 19 )
+anims/up = SubResource( 20 )
+
+[node name="DialogueBox" parent="Cariño Force" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Defend Cabugao", "Gather the Troops" ]
+
+[node name="Cariño Force2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 3855, -243 )
+is_fight = false
+
+[node name="TingguanWarrior" parent="." instance=ExtResource( 2 )]
+position = Vector2( 3310, 1030 )
+is_fight = false
+
+[node name="DialogueBox" parent="TingguanWarrior" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "AAAHHHH!", "Musket fire is loud... I am Afraid" ]
+
+[node name="TingguanWarrior2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 4326, 511 )
+is_fight = false
+
+[node name="TingguanWarrior3" parent="." instance=ExtResource( 2 )]
+position = Vector2( 3473, 322 )
+is_fight = false
+
+[node name="DialogueBox" parent="TingguanWarrior3" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Alert Everyone!", "We can't keep up" ]
+
+[node name="FilipinoArcher" parent="." instance=ExtResource( 1 )]
+position = Vector2( 3450, 1108 )
+is_fight = false
+
+[node name="DialogueBox" parent="FilipinoArcher" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "AAAHHHH!", "They are everywhere!", "Hold the ground!" ]
+
+[node name="FilipinoArcher2" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4173, 715 )
+is_fight = false
+
+[node name="DialogueBox" parent="FilipinoArcher2" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Hold the ground!", "Don't Falter ", "Defeat them" ]
+
+[node name="FilipinoArcher3" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5097, 1037 )
+is_fight = false
+
+[node name="AnimationPlayer" parent="FilipinoArcher3" index="3"]
+anims/down = SubResource( 11 )
+anims/left = SubResource( 12 )
+anims/right = SubResource( 13 )
+anims/storyfade_in = SubResource( 14 )
+anims/up = SubResource( 15 )
+
+[node name="DialogueBox" parent="FilipinoArcher3" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "AAAHHHH!", "They are everywhere!", "Hold the ground!" ]
+
+[editable path="Spaniard Soldier"]
+[editable path="Silang Force"]
+[editable path="Silang Force2"]
+[editable path="Nicolas Cariño"]
+[editable path="Cariño Force"]
+[editable path="TingguanWarrior"]
+[editable path="TingguanWarrior3"]
+[editable path="FilipinoArcher"]
+[editable path="FilipinoArcher2"]
+[editable path="FilipinoArcher3"]

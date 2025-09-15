@@ -1,0 +1,272 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://npc/story/CaptainBrereton.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/PedroBecbec.tscn" type="PackedScene" id=5]
+[ext_resource path="res://npc/story/MiguelVicos.tscn" type="PackedScene" id=6]
+[ext_resource path="res://npc/story/GabrielaSilang.tscn" type="PackedScene" id=7]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=8]
+[ext_resource path="res://npc/story/BishopUstariz.tscn" type="PackedScene" id=9]
+[ext_resource path="res://npc/story/SpanishPriest.tscn" type="PackedScene" id=10]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=11]
+[ext_resource path="res://npc/story/LtFlores.tscn" type="PackedScene" id=12]
+
+
+[sub_resource type="Animation" id=1]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[node name="Quest 3" type="YSort"]
+position = Vector2( -7, 1687 )
+script = ExtResource( 11 )
+stage = "stage3"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+position = Vector2( 290, 450 )
+
+[node name="Captain Brereton" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1178, -702 )
+collision_layer = 4
+is_fight = false
+
+[node name="DialogueBox" parent="Captain Brereton" instance=ExtResource( 8 )]
+mood = "Custom"
+custom_message_list = [ "You'll Become a great leader", "You must fulfill our agreement!" ]
+
+[node name="Filipino Elites" parent="." instance=ExtResource( 2 )]
+position = Vector2( 1943, 1629 )
+collision_layer = 4
+stage = "stage3"
+
+[node name="Sprite" parent="Filipino Elites" index="0"]
+flip_h = false
+frame = 2
+
+[node name="Filipino Elites2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 690, 590 )
+collision_layer = 4
+stage = "stage3"
+
+[node name="Filipino Elites3" parent="." instance=ExtResource( 2 )]
+position = Vector2( 289, 2597 )
+collision_layer = 4
+face_direction = "left"
+stage = "stage3"
+
+[node name="Silang Force" parent="." instance=ExtResource( 3 )]
+position = Vector2( 273, 425 )
+collision_layer = 4
+is_fight = false
+
+[node name="Sprite" parent="Silang Force" index="0"]
+frame = 2
+
+[node name="DialogueBox" parent="Silang Force" instance=ExtResource( 8 )]
+mood = "Custom"
+custom_message_list = [ "Your Encouragement give me Strength!", "We will not falter no more!" ]
+
+[node name="Silang Force2" parent="." instance=ExtResource( 3 )]
+position = Vector2( -42, 363 )
+collision_layer = 4
+is_fight = false
+
+[node name="DialogueBox" parent="Silang Force2" instance=ExtResource( 8 )]
+mood = "Custom"
+custom_message_list = [ "Your Encouragement give me Strength!", "We will not falter no more!" ]
+
+[node name="Silang Force3" parent="." instance=ExtResource( 3 )]
+position = Vector2( 279, 580 )
+collision_layer = 4
+is_fight = false
+
+[node name="Sprite" parent="Silang Force3" index="0"]
+frame = 2
+
+[node name="DialogueBox" parent="Silang Force3" instance=ExtResource( 8 )]
+mood = "Custom"
+custom_message_list = [ "Your Encouragement give me Strength!", "We will not falter no more!", "We'll press on!" ]
+
+[node name="Allied Force" parent="." instance=ExtResource( 3 )]
+position = Vector2( 99, 191 )
+collision_layer = 4
+is_fight = false
+
+[node name="DialogueBox" parent="Allied Force" instance=ExtResource( 8 )]
+mood = "Custom"
+custom_message_list = [ "Captain Brereton is A naval Governon from Cavite ", "He is in Santo Domingo.", "He expect the supply to be used." ]
+
+[node name="Spaniards" parent="." instance=ExtResource( 4 )]
+position = Vector2( 681, 1076 )
+collision_layer = 4
+stage = "stage3"
+
+[node name="Spaniards2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 1355, 2351 )
+collision_layer = 4
+stage = "stage3"
+
+[node name="Pedro" parent="." instance=ExtResource( 5 )]
+position = Vector2( -40, 299 )
+collision_layer = 4
+is_fight = false
+
+[node name="Miguel y Mendoza" parent="." instance=ExtResource( 6 )]
+position = Vector2( 108, 305 )
+collision_layer = 4
+is_fight = false
+
+[node name="DialogueBox" parent="Miguel y Mendoza" instance=ExtResource( 8 )]
+mood = "Custom"
+custom_message_list = [ "There are alot of Enemies ahead", "We need to talk to our Force", "Get near to Encourage our Forces" ]
+
+[node name="Gabriela Silang" parent="." instance=ExtResource( 7 )]
+position = Vector2( -7, 27 )
+is_fight = false
+
+[node name="DialogueBox" parent="Gabriela Silang" instance=ExtResource( 8 )]
+character_name = "GabrielaSilang"
+mood = "Custom"
+custom_message_list = [ "We need to encourage our troops", "My love what should we do?", "Should we Press on?" ]
+
+[node name="Bishop Ustariz" parent="." instance=ExtResource( 9 )]
+position = Vector2( 967, 2177 )
+is_fight = false
+
+[node name="Sprite" parent="Bishop Ustariz" index="0"]
+frame = 2
+
+[node name="Priest" parent="." instance=ExtResource( 10 )]
+position = Vector2( 857, 2177 )
+is_fight = false
+
+[node name="Sprite" parent="Priest" index="0"]
+frame = 2
+
+[node name="Priest2" parent="." instance=ExtResource( 10 )]
+position = Vector2( 748, 2175 )
+is_fight = false
+
+[node name="Sprite" parent="Priest2" index="0"]
+frame = 2
+
+[node name="AnimationPlayer" parent="Priest2" index="3"]
+anims/down = SubResource( 1 )
+anims/left = SubResource( 2 )
+anims/right = SubResource( 3 )
+anims/up = SubResource( 4 )
+
+[node name="Lieutenant Flores" parent="." instance=ExtResource( 12 )]
+position = Vector2( 1292, 2933 )
+
+[node name="Flores Force" parent="." instance=ExtResource( 3 )]
+position = Vector2( 2144, 2933 )
+face_direction = "left"
+
+[node name="Flores Force3" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1169, 2953 )
+face_direction = "left"
+
+[node name="Flores Force4" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1399, 2948 )
+face_direction = "left"
+
+[node name="Flores Force2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 2251, 2931 )
+face_direction = "left"
+
+[editable path="Captain Brereton"]
+[editable path="Filipino Elites"]
+[editable path="Filipino Elites2"]
+[editable path="Filipino Elites3"]
+[editable path="Silang Force"]
+[editable path="Silang Force2"]
+[editable path="Silang Force3"]
+[editable path="Allied Force"]
+[editable path="Miguel y Mendoza"]
+[editable path="Gabriela Silang"]
+[editable path="Bishop Ustariz"]
+[editable path="Priest"]
+[editable path="Priest2"]

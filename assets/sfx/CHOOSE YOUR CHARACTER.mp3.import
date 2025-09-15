@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/CHOOSE YOUR CHARACTER.mp3-764123b2beebebedf7b52afe210bd821.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/CHOOSE YOUR CHARACTER.mp3"
+dest_files=[ "res://.import/CHOOSE YOUR CHARACTER.mp3-764123b2beebebedf7b52afe210bd821.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

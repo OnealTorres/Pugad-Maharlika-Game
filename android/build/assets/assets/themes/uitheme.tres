@@ -1,0 +1,88 @@
+[gd_resource type="Theme" load_steps=22 format=2]
+
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Orange_TextInput.png" type="Texture" id=1]
+[ext_resource path="res://assets/fonts/labelfonts.tres" type="DynamicFont" id=2]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Round.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Round.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Square.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Square_1.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/Sliders/SlimSlider_Frame.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Square.png" type="Texture" id=9]
+
+[sub_resource type="StyleBoxTexture" id=2]
+texture = ExtResource( 3 )
+region_rect = Rect2( 0, 0, 1159, 358 )
+
+[sub_resource type="StyleBoxTexture" id=8]
+texture = ExtResource( 4 )
+region_rect = Rect2( 0, 0, 1159, 358 )
+
+[sub_resource type="StyleBoxTexture" id=3]
+texture = ExtResource( 4 )
+region_rect = Rect2( 0, 0, 1159, 358 )
+
+[sub_resource type="StyleBoxTexture" id=7]
+texture = ExtResource( 5 )
+region_rect = Rect2( 0, 0, 1141, 345 )
+
+[sub_resource type="StyleBoxTexture" id=1]
+content_margin_left = 20.0
+content_margin_right = 20.0
+texture = ExtResource( 1 )
+region_rect = Rect2( 0, 0, 1158, 131 )
+
+[sub_resource type="StyleBoxTexture" id=13]
+texture = ExtResource( 1 )
+region_rect = Rect2( 0, 0, 1158, 131 )
+margin_left = 20.0
+margin_right = 20.0
+
+[sub_resource type="StyleBoxTexture" id=15]
+texture = ExtResource( 9 )
+region_rect = Rect2( 0, 0, 1162, 374 )
+margin_left = 20.0
+margin_right = 20.0
+
+[sub_resource type="StyleBoxTexture" id=14]
+texture = ExtResource( 9 )
+region_rect = Rect2( 0, 0, 1162, 374 )
+margin_left = 20.0
+margin_right = 20.0
+
+[sub_resource type="StyleBoxTexture" id=16]
+texture = ExtResource( 7 )
+region_rect = Rect2( 0, 0, 536, 229 )
+margin_left = 20.0
+margin_right = 20.0
+
+[sub_resource type="StyleBoxTexture" id=9]
+texture = ExtResource( 8 )
+region_rect = Rect2( 0, 0, 1467, 213 )
+
+[sub_resource type="StyleBoxTexture" id=11]
+texture = ExtResource( 6 )
+region_rect = Rect2( 0, 0, 1523, 1522 )
+margin_left = 20.0
+margin_right = 20.0
+margin_top = 10.0
+
+[sub_resource type="StyleBoxTexture" id=12]
+normal_map = ExtResource( 6 )
+
+[resource]
+default_font = ExtResource( 2 )
+Button/styles/disabled = SubResource( 2 )
+Button/styles/hover = SubResource( 8 )
+Button/styles/normal = SubResource( 3 )
+Button/styles/pressed = SubResource( 7 )
+LineEdit/fonts/font = ExtResource( 2 )
+LineEdit/styles/normal = SubResource( 1 )
+LineEdit/styles/read_only = SubResource( 13 )
+OptionButton/styles/hover = SubResource( 15 )
+OptionButton/styles/normal = SubResource( 14 )
+OptionButton/styles/pressed = SubResource( 16 )
+ProgressBar/fonts/font = ExtResource( 2 )
+ProgressBar/styles/bg = SubResource( 9 )
+TextEdit/styles/normal = SubResource( 11 )
+TextEdit/styles/read_only = SubResource( 12 )

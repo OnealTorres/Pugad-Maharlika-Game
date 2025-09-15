@@ -1,0 +1,118 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Play.png" type="Texture" id=1]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Blank_Home.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Square.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_OnOffBackground.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=7]
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=9]
+[ext_resource path="res://interface/Retry.gd" type="Script" id=10]
+
+[sub_resource type="AtlasTexture" id=3]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 0, 0, 150, 160 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 27
+use_filter = true
+font_data = ExtResource( 9 )
+
+[node name="Retry" type="Node2D"]
+script = ExtResource( 10 )
+
+[node name="Popup" type="NinePatchRect" parent="."]
+margin_left = -29.0
+margin_top = 60.0
+margin_right = 11.0
+margin_bottom = 100.0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Popup"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 455.0
+margin_top = 115.0
+margin_right = 1105.0
+margin_bottom = 565.0
+rect_min_size = Vector2( 650, 450 )
+texture = ExtResource( 4 )
+
+[node name="Main Menu" type="TextureButton" parent="Popup"]
+margin_left = 672.0
+margin_top = 261.0
+margin_right = 931.0
+margin_bottom = 363.0
+rect_min_size = Vector2( 200, 80 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 5 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Main Menu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -92.5
+margin_top = -27.0
+margin_right = -41.5
+margin_bottom = 23.0
+rect_min_size = Vector2( 20, 30 )
+texture = SubResource( 3 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Main Menu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -35.5
+margin_top = -17.0
+margin_right = 96.5
+margin_bottom = 17.0
+custom_fonts/font = SubResource( 4 )
+text = "Main Menu"
+align = 1
+
+[node name="Continue" type="TextureButton" parent="Popup"]
+margin_left = 679.0
+margin_top = 412.0
+margin_right = 928.0
+margin_bottom = 508.0
+rect_min_size = Vector2( 200, 80 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource( 7 )
+texture_pressed = ExtResource( 5 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="Popup/Continue"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -81.5
+margin_top = -16.0
+margin_right = -49.5
+margin_bottom = 14.0
+texture = ExtResource( 1 )
+expand = true
+
+[node name="Label" type="Label" parent="Popup/Continue"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -33.5
+margin_top = -20.0
+margin_right = 76.5
+margin_bottom = 14.0
+custom_fonts/font = SubResource( 4 )
+text = "Continue"
+align = 1
+
+[connection signal="pressed" from="Popup/Main Menu" to="." method="_on_Main_Menu_pressed"]
+[connection signal="pressed" from="Popup/Continue" to="." method="_on_Continue_pressed"]

@@ -1,0 +1,163 @@
+[gd_scene load_steps=23 format=2]
+
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Exclamation.png" type="Texture" id=2]
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=3]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Square.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_SpeechBubble.png" type="Texture" id=5]
+[ext_resource path="res://interface/QuestNotification.gd" type="Script" id=7]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=8]
+[ext_resource path="res://assets/fonts/roboto/Roboto-Bold.ttf" type="DynamicFontData" id=10]
+
+[sub_resource type="DynamicFont" id=2]
+size = 19
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 3 )
+
+[sub_resource type="StyleBoxEmpty" id=6]
+
+[sub_resource type="StyleBoxEmpty" id=7]
+
+[sub_resource type="StyleBoxEmpty" id=8]
+
+[sub_resource type="StyleBoxEmpty" id=9]
+
+[sub_resource type="StyleBoxEmpty" id=10]
+
+[sub_resource type="StyleBoxEmpty" id=12]
+
+[sub_resource type="StyleBoxEmpty" id=13]
+
+[sub_resource type="StyleBoxEmpty" id=14]
+
+[sub_resource type="StyleBoxEmpty" id=15]
+
+[sub_resource type="StyleBoxEmpty" id=16]
+
+[sub_resource type="Theme" id=11]
+HScrollBar/styles/grabber = SubResource( 6 )
+HScrollBar/styles/grabber_highlight = SubResource( 7 )
+HScrollBar/styles/grabber_pressed = SubResource( 8 )
+HScrollBar/styles/scroll = SubResource( 9 )
+HScrollBar/styles/scroll_focus = SubResource( 10 )
+VScrollBar/styles/grabber = SubResource( 12 )
+VScrollBar/styles/grabber_highlight = SubResource( 13 )
+VScrollBar/styles/grabber_pressed = SubResource( 14 )
+VScrollBar/styles/scroll = SubResource( 15 )
+VScrollBar/styles/scroll_focus = SubResource( 16 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 13
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 21
+use_filter = true
+font_data = ExtResource( 10 )
+
+[node name="QuestNotification" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( 856, 210 )
+script = ExtResource( 7 )
+
+[node name="btnquest" type="TextureButton" parent="."]
+anchor_left = 1.0
+anchor_right = 1.0
+margin_left = -132.0
+margin_top = 327.0
+margin_right = -92.0
+margin_bottom = 367.0
+toggle_mode = true
+texture_normal = ExtResource( 5 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="btnquest"]
+modulate = Color( 0.431373, 0.0901961, 0.0901961, 0.827451 )
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -3.5
+margin_top = -9.5
+margin_right = 3.5
+margin_bottom = 5.5
+texture = ExtResource( 2 )
+expand = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = 338.0
+margin_top = -44.0
+margin_right = 638.0
+margin_bottom = 46.0
+rect_min_size = Vector2( 300, 90 )
+texture = ExtResource( 4 )
+
+[node name="imgquest_title" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -120.0
+margin_top = -66.0
+margin_right = 120.0
+margin_bottom = -26.0
+rect_min_size = Vector2( 240, 40 )
+texture = ExtResource( 8 )
+expand = true
+
+[node name="lblquest_title" type="Label" parent="NinePatchRect/imgquest_title"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -14.0
+margin_right = 100.0
+margin_bottom = 10.0
+rect_min_size = Vector2( 200, 0 )
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 2 )
+text = "Title"
+align = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="NinePatchRect"]
+margin_left = 18.0
+margin_top = 23.0
+margin_right = 288.0
+margin_bottom = 83.0
+rect_min_size = Vector2( 270, 60 )
+theme = SubResource( 11 )
+
+[node name="lbllist_objectives" type="Label" parent="NinePatchRect/ScrollContainer"]
+margin_right = 270.0
+margin_bottom = 50.0
+rect_min_size = Vector2( 270, 50 )
+rect_pivot_offset = Vector2( -311, -65 )
+custom_fonts/font = SubResource( 3 )
+text = "(List of Objectives)"
+autowrap = true
+
+[node name="lblno_quest" type="Label" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -105.0
+margin_top = -6.0
+margin_right = 103.0
+margin_bottom = 20.0
+custom_fonts/font = SubResource( 5 )
+text = "NO QUEST SELECTED"
+
+[connection signal="toggled" from="btnquest" to="." method="_on_btnquest_toggled"]

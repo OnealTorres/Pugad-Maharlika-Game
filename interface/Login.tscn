@@ -1,0 +1,234 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Rounded.png" type="Texture" id=1]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Round.png" type="Texture" id=4]
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=5]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=6]
+[ext_resource path="res://interface/Toast.tscn" type="PackedScene" id=8]
+[ext_resource path="res://interface/Login.gd" type="Script" id=9]
+[ext_resource path="res://assets/fonts/static/Fredoka-SemiBold.ttf" type="DynamicFontData" id=10]
+[ext_resource path="res://interface/BackgroundUI.tscn" type="PackedScene" id=11]
+
+[sub_resource type="DynamicFont" id=1]
+size = 25
+outline_color = Color( 0, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 6 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 25
+font_data = ExtResource( 10 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 25
+font_data = ExtResource( 10 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 25
+use_filter = true
+font_data = ExtResource( 10 )
+
+[node name="LoginScreen" type="Control"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -800.0
+margin_top = -360.0
+margin_right = 800.0
+margin_bottom = 360.0
+script = ExtResource( 9 )
+
+[node name="BackgroundUI" parent="." instance=ExtResource( 11 )]
+layers = {
+"cloud": true,
+"darkcloud": true,
+"ground": false,
+"sky": true,
+"tree": true
+}
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.0
+margin_top = -220.5
+margin_right = 202.0
+margin_bottom = 220.5
+rect_min_size = Vector2( 404, 441 )
+texture = ExtResource( 1 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -125.0
+margin_top = -30.0
+margin_right = 125.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 250, 60 )
+texture = ExtResource( 2 )
+expand = true
+
+[node name="NinePatchRect2" type="NinePatchRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.0
+margin_top = -220.5
+margin_right = 202.0
+margin_bottom = 220.5
+rect_pivot_offset = Vector2( -39, 213 )
+
+[node name="lbltitle" type="Label" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 106.0
+margin_top = -12.5
+margin_right = 297.0
+margin_bottom = 18.5
+size_flags_horizontal = 4
+custom_fonts/font = SubResource( 1 )
+text = "Pugad Maharlika"
+align = 1
+valign = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 36.0
+margin_top = 21.5
+margin_right = 360.0
+margin_bottom = 81.5
+rect_min_size = Vector2( 0, 60 )
+
+[node name="lblemail" type="Label" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 36.0
+margin_top = 85.5
+margin_right = 360.0
+margin_bottom = 115.5
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 4 )
+text = "Email"
+
+[node name="txtemail" type="LineEdit" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 36.0
+margin_top = 119.5
+margin_right = 360.0
+margin_bottom = 149.5
+rect_min_size = Vector2( 324, 40 )
+theme = ExtResource( 5 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+
+[node name="lblpassword" type="Label" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 35.0
+margin_top = 157.5
+margin_right = 359.0
+margin_bottom = 188.5
+theme = ExtResource( 5 )
+custom_fonts/font = SubResource( 5 )
+text = "Password"
+
+[node name="txtpassword" type="LineEdit" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 36.0
+margin_top = 187.5
+margin_right = 360.0
+margin_bottom = 217.5
+rect_min_size = Vector2( 324, 40 )
+theme = ExtResource( 5 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+secret = true
+
+[node name="btnforgotpassword" type="TextureButton" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 221.0
+margin_top = 236.5
+margin_right = 346.0
+margin_bottom = 266.5
+rect_min_size = Vector2( 125, 30 )
+expand = true
+
+[node name="lblforgotpassword" type="Label" parent="NinePatchRect/NinePatchRect2/btnforgotpassword"]
+modulate = Color( 0.490196, 0.313726, 0.054902, 1 )
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -53.5
+margin_top = -18.0
+margin_right = 168.5
+margin_bottom = 13.0
+rect_min_size = Vector2( 100, 10 )
+rect_scale = Vector2( 0.6, 0.6 )
+custom_fonts/font = SubResource( 2 )
+text = "Forgot Password?"
+
+[node name="MarginContainer2" type="MarginContainer" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 36.0
+margin_top = 265.5
+margin_right = 360.0
+margin_bottom = 285.5
+rect_min_size = Vector2( 0, 20 )
+
+[node name="btnlogin" type="TextureButton" parent="NinePatchRect/NinePatchRect2"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -112.0
+margin_top = -150.5
+margin_right = 113.0
+margin_bottom = -95.5
+rect_min_size = Vector2( 225, 55 )
+size_flags_horizontal = 4
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 4 )
+expand = true
+
+[node name="txtlogin" type="Label" parent="NinePatchRect/NinePatchRect2/btnlogin"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -29.0
+margin_top = -15.0
+margin_right = 29.0
+margin_bottom = 15.0
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+theme = ExtResource( 5 )
+text = "Login"
+align = 1
+valign = 1
+
+[node name="btncreateaccount" type="TextureButton" parent="NinePatchRect/NinePatchRect2"]
+margin_left = 91.0
+margin_top = 347.5
+margin_right = 316.0
+margin_bottom = 403.5
+rect_min_size = Vector2( 225, 56 )
+size_flags_horizontal = 4
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 4 )
+expand = true
+
+[node name="txtcreateaccount" type="Label" parent="NinePatchRect/NinePatchRect2/btncreateaccount"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -84.0
+margin_top = -15.0
+margin_right = 86.0
+margin_bottom = 15.0
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+theme = ExtResource( 5 )
+text = "Create Account"
+align = 1
+valign = 1
+
+[node name="Toast" parent="." instance=ExtResource( 8 )]
+
+[connection signal="pressed" from="NinePatchRect/NinePatchRect2/btnforgotpassword" to="." method="_on_btnforgotpassword_pressed"]
+[connection signal="pressed" from="NinePatchRect/NinePatchRect2/btnlogin" to="." method="_on_btnlogin_pressed"]
+[connection signal="pressed" from="NinePatchRect/NinePatchRect2/btncreateaccount" to="." method="_on_btncreateaccount_pressed"]

@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/1. Echoes of Valhalla.mp3-43dc6dc97c58b7926ee1cb4149b8ef44.mp3str"
+
+[deps]
+
+source_file="res://assets/music/collection/1. Echoes of Valhalla.mp3"
+dest_files=[ "res://.import/1. Echoes of Valhalla.mp3-43dc6dc97c58b7926ee1cb4149b8ef44.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

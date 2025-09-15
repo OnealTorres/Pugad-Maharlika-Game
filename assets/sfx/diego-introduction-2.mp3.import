@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/diego-introduction-2.mp3-b96ab936f5465d81aadcfc834e92fbde.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/diego-introduction-2.mp3"
+dest_files=[ "res://.import/diego-introduction-2.mp3-b96ab936f5465d81aadcfc834e92fbde.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

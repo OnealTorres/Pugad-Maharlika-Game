@@ -1,0 +1,185 @@
+[gd_scene load_steps=13 format=2]
+
+[ext_resource path="res://npc/story/TingguianWarrior.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/FilipinoArcher.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/BecbecFollower.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/PedroBecbec.tscn" type="PackedScene" id=5]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=6]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=7]
+
+
+[sub_resource type="Animation" id=1]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[node name="Quest 2" type="YSort"]
+script = ExtResource( 7 )
+stage = "stage11"
+is_endable = false
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+position = Vector2( 12393, 6754 )
+
+[node name="Tingguan Warrior" parent="." instance=ExtResource( 1 )]
+position = Vector2( 12164, 6819 )
+is_fight = false
+
+[node name="Filipino Archer" parent="." instance=ExtResource( 2 )]
+position = Vector2( 12167, 7084 )
+is_fight = false
+
+[node name="Filipino Archer2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 12546, 6676 )
+is_fight = false
+
+[node name="Silang Force" parent="." instance=ExtResource( 3 )]
+position = Vector2( 12453, 6473 )
+is_fight = false
+
+[node name="DialogueBox" parent="Silang Force" instance=ExtResource( 6 )]
+mood = "Custom"
+custom_message_list = [ "Lets wait for few people", "Becbec is in Cabugao" ]
+
+[node name="Silang Force2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 12546, 6886 )
+is_fight = false
+
+[node name="DialogueBox" parent="Silang Force2" instance=ExtResource( 6 )]
+mood = "Custom"
+custom_message_list = [ "We are almost done with the work", "Lets wait for few people", "They are okay helping us" ]
+
+[node name="Pedro" parent="." instance=ExtResource( 5 )]
+position = Vector2( 6713, 6533 )
+is_fight = false
+
+[node name="Becbec Follower" parent="." instance=ExtResource( 4 )]
+position = Vector2( 6873, 6483 )
+face_direction = "right"
+
+[node name="Becbec Follower2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 6871, 6576 )
+
+[node name="Becbec Follower3" parent="." instance=ExtResource( 4 )]
+position = Vector2( 7149, 6517 )
+
+[node name="DialogueBox" parent="Becbec Follower3" instance=ExtResource( 6 )]
+mood = "Custom"
+custom_message_list = [ "You cannot Catch Pedro ", "Give up Silang", "Men! Protect Pedro at all cost!" ]
+
+[node name="Allied Soldier" parent="." instance=ExtResource( 3 )]
+position = Vector2( 7263, 6374 )
+is_fight = false
+
+[node name="AnimationPlayer" parent="Allied Soldier" index="3"]
+anims/down = SubResource( 1 )
+anims/left = SubResource( 2 )
+anims/right = SubResource( 3 )
+anims/storyfade_in = SubResource( 4 )
+anims/up = SubResource( 5 )
+
+[node name="DialogueBox" parent="Allied Soldier" instance=ExtResource( 6 )]
+mood = "Custom"
+custom_message_list = [ "Sir Cariño is in Cabugao" ]
+
+[editable path="Silang Force"]
+[editable path="Silang Force2"]
+[editable path="Becbec Follower"]
+[editable path="Becbec Follower3"]
+[editable path="Allied Soldier"]

@@ -1,0 +1,546 @@
+[gd_scene load_steps=23 format=2]
+
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=2]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Blue.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Blue_Square.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_X.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Blue_TextInput.png" type="Texture" id=6]
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=7]
+[ext_resource path="res://assets/image/diego-icon1.png" type="Texture" id=8]
+[ext_resource path="res://interface/BackgroundUI.tscn" type="PackedScene" id=9]
+[ext_resource path="res://assets/image/Perlas.png" type="Texture" id=10]
+[ext_resource path="res://assets/image/lib/Other Frames Sample/Frame11.png" type="Texture" id=11]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Blue_Square.png" type="Texture" id=12]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Rounded.png" type="Texture" id=13]
+[ext_resource path="res://interface/Player_Profile.gd" type="Script" id=14]
+
+[sub_resource type="DynamicFont" id=1]
+size = 40
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 29
+outline_size = 1
+outline_color = Color( 0.117647, 0.113725, 0.105882, 1 )
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 27
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 21
+outline_size = 1
+outline_color = Color( 0.745117, 0.726926, 0.726926, 1 )
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 23
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 23
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 25
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=10]
+size = 23
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 1 )
+
+[node name="Player Profile" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 14 )
+
+[node name="BackgroundUI" parent="." instance=ExtResource( 9 )]
+theme_name = "Forest"
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -490.0
+margin_top = -295.0
+margin_right = 490.0
+margin_bottom = 295.0
+rect_min_size = Vector2( 980, 580 )
+
+[node name="TextureRect2" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -485.0
+margin_top = -290.0
+margin_right = 485.0
+margin_bottom = 290.0
+rect_min_size = Vector2( 970, 580 )
+texture = ExtResource( 12 )
+expand = true
+
+[node name="btnclose" type="Button" parent="NinePatchRect"]
+anchor_left = 1.0
+anchor_right = 1.0
+margin_left = -55.0
+margin_top = -14.0
+margin_bottom = -131.0
+rect_min_size = Vector2( 55, 55 )
+theme = ExtResource( 7 )
+icon_align = 1
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/btnclose"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 15.0
+margin_bottom = 15.0
+texture = ExtResource( 5 )
+expand = true
+flip_h = true
+
+[node name="banner" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -250.0
+margin_top = -50.0
+margin_right = 250.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 500, 100 )
+rect_pivot_offset = Vector2( -577, 72 )
+texture = ExtResource( 3 )
+expand = true
+
+[node name="Label" type="Label" parent="NinePatchRect/banner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -450.0
+margin_top = -33.0
+margin_right = 450.0
+margin_bottom = 24.5
+rect_min_size = Vector2( 30, 20 )
+custom_fonts/font = SubResource( 1 )
+text = "Player Profile"
+align = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -450.0
+margin_right = 450.0
+margin_bottom = 300.0
+rect_min_size = Vector2( 900, 300 )
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/VBoxContainer"]
+margin_right = 900.0
+margin_bottom = 50.0
+rect_min_size = Vector2( 30, 50 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer"]
+margin_top = 54.0
+margin_right = 900.0
+margin_bottom = 204.0
+rect_min_size = Vector2( 870, 150 )
+texture = ExtResource( 4 )
+expand = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/VBoxContainer/TextureRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -450.0
+margin_top = -75.0
+margin_right = 450.0
+margin_bottom = 75.0
+rect_min_size = Vector2( 800, 100 )
+
+[node name="MarginContainer2" type="MarginContainer" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer"]
+margin_right = 90.0
+margin_bottom = 150.0
+rect_min_size = Vector2( 90, 70 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer"]
+margin_left = 94.0
+margin_right = 94.0
+margin_bottom = 150.0
+texture = ExtResource( 13 )
+expand = true
+
+[node name="profileframe" type="TextureRect" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/TextureRect"]
+self_modulate = Color( 0.776471, 0.643137, 0.356863, 1 )
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -50.0
+margin_top = -50.0
+margin_right = 50.0
+margin_bottom = 50.0
+rect_min_size = Vector2( 100, 100 )
+texture = ExtResource( 11 )
+expand = true
+stretch_mode = 7
+
+[node name="picture" type="TextureRect" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/TextureRect/profileframe"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -40.0
+margin_top = -40.0
+margin_right = 40.0
+margin_bottom = 40.0
+rect_min_size = Vector2( 80, 80 )
+texture = ExtResource( 8 )
+expand = true
+stretch_mode = 7
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer"]
+margin_left = 98.0
+margin_right = 158.0
+margin_bottom = 150.0
+rect_min_size = Vector2( 60, 20 )
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer"]
+margin_left = 162.0
+margin_right = 662.0
+margin_bottom = 150.0
+rect_min_size = Vector2( 400, 150 )
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/HBoxContainer2"]
+margin_right = 500.0
+margin_bottom = 150.0
+rect_min_size = Vector2( 500, 130 )
+alignment = 1
+
+[node name="player_name" type="Label" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/HBoxContainer2/VBoxContainer"]
+margin_top = 21.0
+margin_right = 500.0
+margin_bottom = 57.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 2 )
+text = "Player Name"
+
+[node name="player_email" type="Label" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/HBoxContainer2/VBoxContainer"]
+self_modulate = Color( 0.894118, 0.894118, 0.894118, 1 )
+margin_top = 61.0
+margin_right = 500.0
+margin_bottom = 95.0
+rect_min_size = Vector2( 300, 20 )
+custom_fonts/font = SubResource( 3 )
+text = "playername@gmail.com"
+
+[node name="perlas" type="HBoxContainer" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/HBoxContainer2/VBoxContainer"]
+margin_top = 99.0
+margin_right = 73.0
+margin_bottom = 129.0
+rect_min_size = Vector2( 0, 30 )
+size_flags_horizontal = 0
+size_flags_vertical = 4
+
+[node name="perlas" type="TextureRect" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/HBoxContainer2/VBoxContainer/perlas"]
+margin_right = 25.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 25, 25 )
+texture = ExtResource( 10 )
+expand = true
+stretch_mode = 6
+
+[node name="perlas_amount" type="Label" parent="NinePatchRect/VBoxContainer/TextureRect/HBoxContainer/HBoxContainer2/VBoxContainer/perlas"]
+margin_left = 29.0
+margin_top = 2.0
+margin_right = 73.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 4 )
+text = "1000"
+valign = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -450.0
+margin_top = -135.0
+margin_right = 450.0
+margin_bottom = 186.0
+
+[node name="TextureButton" type="TextureButton" parent="NinePatchRect"]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+margin_right = 900.0
+margin_bottom = 50.0
+rect_min_size = Vector2( 30, 50 )
+rect_pivot_offset = Vector2( 193, 141 )
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+margin_left = 355.0
+margin_top = 283.0
+margin_right = 1245.0
+margin_bottom = 483.0
+rect_min_size = Vector2( 100, 200 )
+rect_pivot_offset = Vector2( 193, 87 )
+texture = ExtResource( 4 )
+expand = true
+
+[node name="completed story label" type="Label" parent="TextureRect2"]
+margin_left = 60.0
+margin_top = 38.0
+margin_right = 236.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 40, 10 )
+rect_pivot_offset = Vector2( 126, 15 )
+custom_fonts/font = SubResource( 5 )
+text = "Completed Story"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="skins_lbl" type="Label" parent="TextureRect2"]
+anchor_left = -0.058427
+anchor_right = -0.058427
+margin_left = 115.0
+margin_top = 83.0
+margin_right = 168.0
+margin_bottom = 112.0
+rect_min_size = Vector2( 20, 10 )
+custom_fonts/font = SubResource( 8 )
+text = "Skins"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ginto" type="Label" parent="TextureRect2"]
+anchor_left = -0.329545
+anchor_top = 1.86207
+anchor_right = -0.329545
+anchor_bottom = 1.86207
+margin_left = 355.295
+margin_top = -242.414
+margin_right = 531.295
+margin_bottom = -213.414
+rect_min_size = Vector2( 40, 10 )
+custom_fonts/font = SubResource( 5 )
+text = "Ginto"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="characters_label" type="Label" parent="TextureRect2"]
+anchor_left = -0.238866
+anchor_top = 2.31914
+anchor_right = -0.200664
+anchor_bottom = 2.31914
+margin_left = 652.591
+margin_top = -430.828
+margin_right = 828.591
+margin_bottom = -401.828
+rect_min_size = Vector2( 40, 10 )
+custom_fonts/font = SubResource( 5 )
+text = "Character Unlocked"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="list_characters" type="Label" parent="TextureRect2"]
+anchor_left = -0.105752
+anchor_top = -1.46487
+anchor_right = -0.105752
+anchor_bottom = -1.46487
+margin_left = 781.119
+margin_top = 325.973
+margin_right = 803.119
+margin_bottom = 354.973
+rect_min_size = Vector2( 20, 10 )
+custom_fonts/font = SubResource( 8 )
+text = "10"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="number_comp_story" type="Label" parent="TextureRect2"]
+anchor_left = -0.0101124
+anchor_right = -0.0101124
+margin_left = 260.0
+margin_top = 36.0
+margin_right = 280.0
+margin_bottom = 67.0
+rect_min_size = Vector2( 20, 30 )
+custom_fonts/font = SubResource( 7 )
+text = "4"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="no_ginto" type="Label" parent="TextureRect2"]
+anchor_left = -0.293092
+anchor_top = -0.177825
+anchor_right = -0.293092
+anchor_bottom = -0.177825
+margin_left = 509.852
+margin_top = 165.565
+margin_right = 531.852
+margin_bottom = 194.565
+rect_min_size = Vector2( 20, 10 )
+custom_fonts/font = SubResource( 8 )
+text = "10"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="no_skins" type="Label" parent="TextureRect2"]
+anchor_left = -0.00674157
+anchor_top = -0.015
+anchor_right = -0.00674157
+anchor_bottom = -0.015
+margin_left = 255.0
+margin_top = 83.0
+margin_right = 277.0
+margin_bottom = 112.0
+rect_min_size = Vector2( 20, 10 )
+custom_fonts/font = SubResource( 8 )
+text = "10"
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="MarginContainer3" type="MarginContainer" parent="."]
+margin_top = 258.0
+margin_right = 900.0
+margin_bottom = 268.0
+rect_min_size = Vector2( 30, 10 )
+rect_pivot_offset = Vector2( 193, -117 )
+
+[node name="TextureRect" type="TextureRect" parent="."]
+margin_left = 352.0
+margin_top = 507.0
+margin_right = 1252.0
+margin_bottom = 607.0
+rect_min_size = Vector2( 500, 100 )
+rect_pivot_offset = Vector2( 193, -131 )
+texture = ExtResource( 6 )
+expand = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -250.0
+margin_top = -32.0
+margin_right = 250.0
+margin_bottom = 32.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="TextureRect/VBoxContainer"]
+margin_right = 500.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 500, 0 )
+alignment = 1
+
+[node name="wins_lbl" type="Label" parent="TextureRect/VBoxContainer/HBoxContainer6"]
+margin_left = 82.0
+margin_right = 133.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 40, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Wins"
+
+[node name="MarginContainer" type="MarginContainer" parent="TextureRect/VBoxContainer/HBoxContainer6"]
+margin_left = 137.0
+margin_right = 187.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 50, 10 )
+
+[node name="losses_lbl" type="Label" parent="TextureRect/VBoxContainer/HBoxContainer6"]
+margin_left = 191.0
+margin_right = 262.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 40, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Losses"
+
+[node name="MarginContainer2" type="MarginContainer" parent="TextureRect/VBoxContainer/HBoxContainer6"]
+margin_left = 266.0
+margin_right = 316.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 50, 10 )
+
+[node name="win_rate_lbl" type="Label" parent="TextureRect/VBoxContainer/HBoxContainer6"]
+margin_left = 320.0
+margin_right = 414.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 40, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Win Rate"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/VBoxContainer/HBoxContainer6"]
+margin_left = 418.0
+margin_right = 418.0
+margin_bottom = 30.0
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="TextureRect/VBoxContainer"]
+margin_top = 34.0
+margin_right = 500.0
+margin_bottom = 64.0
+rect_min_size = Vector2( 500, 0 )
+alignment = 1
+
+[node name="no_wins_lbl" type="Label" parent="TextureRect/VBoxContainer/HBoxContainer5"]
+margin_left = 98.0
+margin_right = 138.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 40, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "100"
+
+[node name="MarginContainer" type="MarginContainer" parent="TextureRect/VBoxContainer/HBoxContainer5"]
+margin_left = 142.0
+margin_right = 217.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 75, 10 )
+
+[node name="no_losses_lbl" type="Label" parent="TextureRect/VBoxContainer/HBoxContainer5"]
+margin_left = 221.0
+margin_right = 261.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 40, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "70"
+
+[node name="MarginContainer2" type="MarginContainer" parent="TextureRect/VBoxContainer/HBoxContainer5"]
+margin_left = 265.0
+margin_right = 355.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 90, 10 )
+
+[node name="no_win_rate_lbl" type="Label" parent="TextureRect/VBoxContainer/HBoxContainer5"]
+margin_left = 359.0
+margin_right = 402.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 40, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "55%"
+
+[connection signal="pressed" from="NinePatchRect/btnclose" to="." method="_on_btnclose_pressed"]

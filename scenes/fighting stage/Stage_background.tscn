@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://scenes/fighting stage/Stage_background.gd" type="Script" id=1]
+[ext_resource path="res://tilemap/abra_river_background.tres" type="Texture" id=2]
+[ext_resource path="res://assets/image/Background Image/Stage BG/Abra River/Abra River foreground.png" type="Texture" id=3]
+[ext_resource path="res://tilemap/rice_fields.tres" type="Texture" id=4]
+
+[node name="Stage_background" type="Node2D"]
+script = ExtResource( 1 )
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+follow_viewport_enable = true
+
+[node name="Layer1" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2( 0, 0 )
+
+[node name="ground" type="Sprite" parent="ParallaxBackground/Layer1"]
+position = Vector2( 825, 368 )
+scale = Vector2( 1.34812, 1.20833 )
+texture = ExtResource( 4 )
+
+[node name="Layer3" type="ParallaxLayer" parent="ParallaxBackground"]
+visible = false
+motion_scale = Vector2( 0.5, 1 )
+
+[node name="background" type="Sprite" parent="ParallaxBackground/Layer3"]
+position = Vector2( 3, -268 )
+scale = Vector2( 1.56687, 1.46944 )
+texture = ExtResource( 2 )
+centered = false
+
+[node name="Layer2" type="ParallaxLayer" parent="ParallaxBackground"]
+visible = false
+
+[node name="foreground" type="Sprite" parent="ParallaxBackground/Layer2"]
+position = Vector2( -1, -265 )
+scale = Vector2( 1.56687, 1.46944 )
+texture = ExtResource( 3 )
+centered = false

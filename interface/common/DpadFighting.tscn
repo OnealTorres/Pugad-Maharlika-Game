@@ -1,0 +1,272 @@
+[gd_scene load_steps=26 format=2]
+
+[ext_resource path="res://assets/image/controller/gdb-playstation-2.png" type="Texture" id=1]
+[ext_resource path="res://interface/common/DpadFighting.gd" type="Script" id=2]
+[ext_resource path="res://assets/image/character/FIGHTERICONS.png" type="Texture" id=3]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://assets/image/character/button_frames.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/controller/dpad/dpadFull_switch_B_dark.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/controller/dpad/dpadFull_switch_B_light.png" type="Texture" id=7]
+
+[sub_resource type="AtlasTexture" id=42]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 21, 5, 159, 160 )
+
+[sub_resource type="AtlasTexture" id=43]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 16, -3, 164, 170 )
+
+[sub_resource type="AtlasTexture" id=28]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 35, 1202, 516.959, 511 )
+
+[sub_resource type="AtlasTexture" id=29]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 646, 1250, 435, 449 )
+
+[sub_resource type="AtlasTexture" id=30]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 8, -3, 480, 500 )
+
+[sub_resource type="AtlasTexture" id=31]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 530, 37, 435, 416 )
+
+[sub_resource type="AtlasTexture" id=32]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 35, 1930, 483, 476 )
+
+[sub_resource type="AtlasTexture" id=33]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 1196, 1976, 419, 397 )
+
+[sub_resource type="DynamicFont" id=41]
+size = 250
+font_data = ExtResource( 4 )
+
+[sub_resource type="AtlasTexture" id=34]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 610, 1973, 436, 395 )
+
+[sub_resource type="AtlasTexture" id=35]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 33, 667, 421, 426 )
+
+[sub_resource type="AtlasTexture" id=36]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 553, 605, 517, 536 )
+
+[sub_resource type="AtlasTexture" id=37]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 1154, 653, 428, 430 )
+
+[sub_resource type="AtlasTexture" id=38]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 1651, 749, 268, 271 )
+
+[sub_resource type="AtlasTexture" id=14]
+atlas = ExtResource( 1 )
+region = Rect2( 120, 312, 16, 16 )
+
+[sub_resource type="ConvexPolygonShape2D" id=19]
+points = PoolVector2Array( 10, 6.6, 5, 6.6, 3, -5, 12, -5 )
+
+[sub_resource type="CircleShape2D" id=39]
+
+[sub_resource type="CircleShape2D" id=40]
+
+[node name="DpadFighting" type="Node2D"]
+position = Vector2( 196, 547 )
+scale = Vector2( 10, 10 )
+z_index = 100
+script = ExtResource( 2 )
+
+[node name="skillframe" type="Sprite" parent="."]
+position = Vector2( 108.778, -9.67999 )
+scale = Vector2( 0.084, 0.084 )
+texture = SubResource( 42 )
+
+[node name="ultframe" type="Sprite" parent="."]
+position = Vector2( 124.283, -15.08 )
+scale = Vector2( 0.084, 0.084 )
+texture = SubResource( 42 )
+
+[node name="blockframe" type="Sprite" parent="."]
+position = Vector2( 105.16, 5.60004 )
+scale = Vector2( 0.08, 0.08 )
+texture = SubResource( 42 )
+
+[node name="attackframe" type="Sprite" parent="."]
+position = Vector2( 122.5, 0.699829 )
+scale = Vector2( 0.095, 0.095 )
+texture = SubResource( 43 )
+
+[node name="attack" type="Sprite" parent="."]
+position = Vector2( 122.84, 1.10486 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 28 )
+
+[node name="attack_pressed" type="Sprite" parent="."]
+visible = false
+position = Vector2( 122.74, 1.10486 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 29 )
+
+[node name="block" type="Sprite" parent="."]
+position = Vector2( 105.26, 5.63989 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 30 )
+
+[node name="block_pressed" type="Sprite" parent="."]
+visible = false
+position = Vector2( 105.26, 5.54004 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 31 )
+
+[node name="skill" type="Sprite" parent="."]
+position = Vector2( 108.878, -9.73999 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 32 )
+
+[node name="skill_cooldown" type="Sprite" parent="."]
+visible = false
+position = Vector2( 108.979, -9.57007 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 33 )
+
+[node name="skill_cooldown_text" type="Label" parent="skill_cooldown"]
+anchor_left = 0.134
+anchor_top = 0.099
+anchor_right = 0.895
+anchor_bottom = 0.91
+margin_left = -232.813
+margin_top = -292.636
+margin_right = -198.672
+margin_bottom = -129.603
+custom_fonts/font = SubResource( 41 )
+text = "5"
+align = 1
+valign = 1
+
+[node name="skill_pressed" type="Sprite" parent="."]
+visible = false
+position = Vector2( 108.818, -9.71509 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 34 )
+
+[node name="ultimate_unavailable" type="Sprite" parent="."]
+modulate = Color( 0.564706, 0.313726, 0.482353, 0.631373 )
+position = Vector2( 124.5, -15.0001 )
+scale = Vector2( 0.0254485, 0.0254597 )
+texture = SubResource( 35 )
+
+[node name="ultimate_available" type="Sprite" parent="."]
+visible = false
+position = Vector2( 124.4, -15.0001 )
+scale = Vector2( 0.027, 0.027 )
+texture = SubResource( 36 )
+
+[node name="ultimate_pressed" type="Sprite" parent="."]
+visible = false
+position = Vector2( 124.4, -15.1 )
+scale = Vector2( 0.0242776, 0.0236973 )
+texture = SubResource( 37 )
+
+[node name="ultimate_used" type="Sprite" parent="."]
+visible = false
+position = Vector2( 124.3, -15 )
+scale = Vector2( 0.022, 0.022 )
+texture = SubResource( 38 )
+
+[node name="center" type="Sprite" parent="."]
+position = Vector2( 6.6, -5.1 )
+scale = Vector2( 0.099, 0.099 )
+texture = ExtResource( 7 )
+
+[node name="center3" type="Sprite" parent="."]
+visible = false
+position = Vector2( 6.6, -5.1 )
+scale = Vector2( 1.1, 1.1 )
+texture = SubResource( 14 )
+
+[node name="down" type="Sprite" parent="."]
+visible = false
+position = Vector2( 6.59999, -5.5 )
+scale = Vector2( 0.09, 0.09 )
+texture = ExtResource( 6 )
+
+[node name="Node2D" type="Node2D" parent="."]
+scale = Vector2( 1.5, 1.5 )
+
+[node name="Up" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( -7.6, -18.5333 )
+shape = SubResource( 19 )
+passby_press = true
+
+[node name="Right" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 19.5333, -15.4 )
+rotation = 1.5708
+shape = SubResource( 19 )
+passby_press = true
+
+[node name="Left" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( -10.8, 8.46666 )
+rotation = -1.5708
+shape = SubResource( 19 )
+passby_press = true
+
+[node name="Down" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 16.4, 11.8667 )
+rotation = 3.14159
+shape = SubResource( 19 )
+passby_press = true
+
+[node name="Block" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 66.64, 0.266678 )
+scale = Vector2( 0.35, 0.35 )
+shape = SubResource( 39 )
+
+[node name="Skill" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 69.052, -9.98666 )
+scale = Vector2( 0.35, 0.35 )
+shape = SubResource( 39 )
+
+[node name="Attack" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 78.2, -3 )
+scale = Vector2( 0.37, 0.37 )
+shape = SubResource( 40 )
+
+[node name="Ultimate" type="TouchScreenButton" parent="Node2D"]
+position = Vector2( 79.2553, -13.7867 )
+scale = Vector2( 0.37, 0.37 )
+shape = SubResource( 40 )
+
+[connection signal="pressed" from="Node2D/Up" to="." method="_on_Up_pressed"]
+[connection signal="released" from="Node2D/Up" to="." method="_on_Up_released"]
+[connection signal="pressed" from="Node2D/Right" to="." method="_on_Right_pressed"]
+[connection signal="released" from="Node2D/Right" to="." method="_on_Right_released"]
+[connection signal="pressed" from="Node2D/Left" to="." method="_on_Left_pressed"]
+[connection signal="released" from="Node2D/Left" to="." method="_on_Left_released"]
+[connection signal="pressed" from="Node2D/Down" to="." method="_on_Down_pressed"]
+[connection signal="released" from="Node2D/Down" to="." method="_on_Down_released"]
+[connection signal="pressed" from="Node2D/Block" to="." method="_on_Block_pressed"]
+[connection signal="released" from="Node2D/Block" to="." method="_on_Block_released"]
+[connection signal="pressed" from="Node2D/Skill" to="." method="_on_Skill_pressed"]
+[connection signal="released" from="Node2D/Skill" to="." method="_on_Skill_released"]
+[connection signal="pressed" from="Node2D/Attack" to="." method="_on_Attack_pressed"]
+[connection signal="released" from="Node2D/Attack" to="." method="_on_Attack_released"]
+[connection signal="pressed" from="Node2D/Ultimate" to="." method="_on_Ultimate_pressed"]
+[connection signal="released" from="Node2D/Ultimate" to="." method="_on_Ultimate_released"]

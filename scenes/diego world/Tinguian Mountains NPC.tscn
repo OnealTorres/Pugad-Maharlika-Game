@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://npc/story/TingguianWarrior.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/FilipinoArcher.tscn" type="PackedScene" id=4]
+
+[node name="Tinguian Mountains NPC" type="YSort"]
+
+[node name="Tingguan Warrior" parent="." instance=ExtResource( 2 )]
+position = Vector2( 12424, 6769 )
+
+[node name="Filipino Archer" parent="." instance=ExtResource( 4 )]
+position = Vector2( 12100, 7252 )
+
+[node name="Filipino Archer2" parent="." instance=ExtResource( 4 )]
+position = Vector2( 12664, 6774 )
+
+[node name="CommonNPC" parent="." instance=ExtResource( 3 )]
+position = Vector2( 12184, 6508 )
+type = "Tinguan Tribemen"
+mood = "Cool"
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 12689, 6501 )
+type = "Tinguan Tribemen"
+mood = "Prideful"
+moving_duration = 0
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 3 )]
+position = Vector2( 12402, 6981 )
+type = "Tinguan Tribemen"
+mood = "Friendly"
+moving_duration = 0

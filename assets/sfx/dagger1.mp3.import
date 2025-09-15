@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/dagger1.mp3-e722354ea83e31566dc5077754662f08.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/dagger1.mp3"
+dest_files=[ "res://.import/dagger1.mp3-e722354ea83e31566dc5077754662f08.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,680 @@
+[gd_scene load_steps=42 format=2]
+
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Blue_Square.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/ButtonsIcons/IconButton_Large_Red_Circle.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_X.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/ButtonsIcons/IconButton_Large_Background_Circle.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Blue.png" type="Texture" id=6]
+[ext_resource path="res://interface/common/ConfirmationDialog.tscn" type="PackedScene" id=7]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Globe.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Write.png" type="Texture" id=9]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Star.png" type="Texture" id=10]
+[ext_resource path="res://assets/fonts/roboto/Roboto-Bold.ttf" type="DynamicFontData" id=11]
+[ext_resource path="res://assets/fonts/roboto/Roboto-Medium.ttf" type="DynamicFontData" id=12]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Award.png" type="Texture" id=13]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Small_Green_Round.png" type="Texture" id=14]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Small_ROund.png" type="Texture" id=15]
+[ext_resource path="res://interface/Quest_list.gd" type="Script" id=16]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Square.png" type="Texture" id=17]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Small_Orange_Square.png" type="Texture" id=18]
+
+[sub_resource type="StyleBoxEmpty" id=2]
+
+[sub_resource type="StyleBoxEmpty" id=3]
+
+[sub_resource type="StyleBoxEmpty" id=4]
+
+[sub_resource type="StyleBoxEmpty" id=5]
+
+[sub_resource type="StyleBoxEmpty" id=6]
+
+[sub_resource type="Theme" id=7]
+VScrollBar/styles/grabber = SubResource( 2 )
+VScrollBar/styles/grabber_highlight = SubResource( 3 )
+VScrollBar/styles/grabber_pressed = SubResource( 4 )
+VScrollBar/styles/scroll = SubResource( 5 )
+VScrollBar/styles/scroll_focus = SubResource( 6 )
+
+[sub_resource type="DynamicFont" id=10]
+size = 21
+extra_spacing_space = 4
+font_data = ExtResource( 11 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 21
+use_filter = true
+font_data = ExtResource( 12 )
+
+[sub_resource type="StyleBoxEmpty" id=13]
+
+[sub_resource type="StyleBoxEmpty" id=14]
+
+[sub_resource type="StyleBoxEmpty" id=15]
+
+[sub_resource type="StyleBoxEmpty" id=16]
+
+[sub_resource type="StyleBoxEmpty" id=17]
+
+[sub_resource type="StyleBoxEmpty" id=18]
+
+[sub_resource type="StyleBoxEmpty" id=19]
+
+[sub_resource type="StyleBoxEmpty" id=20]
+
+[sub_resource type="StyleBoxEmpty" id=21]
+
+[sub_resource type="StyleBoxEmpty" id=22]
+
+[sub_resource type="Theme" id=23]
+HScrollBar/styles/grabber = SubResource( 13 )
+HScrollBar/styles/grabber_highlight = SubResource( 14 )
+HScrollBar/styles/grabber_pressed = SubResource( 15 )
+HScrollBar/styles/scroll = SubResource( 16 )
+HScrollBar/styles/scroll_focus = SubResource( 17 )
+VScrollBar/styles/grabber = SubResource( 18 )
+VScrollBar/styles/grabber_highlight = SubResource( 19 )
+VScrollBar/styles/grabber_pressed = SubResource( 20 )
+VScrollBar/styles/scroll = SubResource( 21 )
+VScrollBar/styles/scroll_focus = SubResource( 22 )
+
+[sub_resource type="DynamicFont" id=11]
+font_data = ExtResource( 11 )
+
+[sub_resource type="DynamicFont" id=1]
+size = 34
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 20
+use_filter = true
+font_data = ExtResource( 11 )
+
+[sub_resource type="DynamicFont" id=12]
+use_filter = true
+font_data = ExtResource( 11 )
+
+[node name="Quest_list" type="Control"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -468.5
+margin_top = -326.5
+margin_right = 468.5
+margin_bottom = 326.5
+rect_pivot_offset = Vector2( -518, -170 )
+script = ExtResource( 16 )
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="content" type="NinePatchRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -450.0
+margin_top = -300.0
+margin_right = 450.0
+margin_bottom = 300.0
+texture = ExtResource( 2 )
+patch_margin_left = 65
+patch_margin_top = 61
+patch_margin_right = 66
+patch_margin_bottom = 73
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="details_cont" type="NinePatchRect" parent="NinePatchRect/content"]
+self_modulate = Color( 0.8, 0.45098, 0.45098, 1 )
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+margin_left = -632.0
+margin_top = -300.0
+margin_right = -1.0
+margin_bottom = 296.0
+rect_min_size = Vector2( 300, 500 )
+rect_pivot_offset = Vector2( 414, 150 )
+texture = ExtResource( 2 )
+
+[node name="ScrollContainer" type="ScrollContainer" parent="NinePatchRect/content/details_cont"]
+anchor_left = 0.022
+anchor_top = 0.962
+anchor_right = 0.022
+anchor_bottom = 0.962
+margin_left = -258.882
+margin_top = -346.352
+margin_right = -18.882
+margin_bottom = 3.64801
+rect_min_size = Vector2( 240, 350 )
+rect_pivot_offset = Vector2( -156, 30 )
+mouse_filter = 1
+theme = SubResource( 7 )
+scroll_horizontal_enabled = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect/content/details_cont/ScrollContainer"]
+margin_right = 240.0
+margin_bottom = 350.0
+rect_min_size = Vector2( 240, 350 )
+mouse_filter = 2
+
+[node name="btnquest1" type="TextureButton" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer"]
+margin_right = 240.0
+margin_bottom = 50.0
+rect_min_size = Vector2( 227, 50 )
+rect_pivot_offset = Vector2( 220, 64 )
+mouse_filter = 1
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 17 )
+expand = true
+
+[node name="lblquest1" type="Label" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest1"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -15.0
+margin_right = 100.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Quest 1"
+align = 1
+valign = 1
+
+[node name="btnquest2" type="TextureButton" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer"]
+margin_top = 54.0
+margin_right = 240.0
+margin_bottom = 104.0
+rect_min_size = Vector2( 227, 50 )
+mouse_filter = 1
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 17 )
+expand = true
+
+[node name="lblquest2" type="Label" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest2"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -15.0
+margin_right = 100.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Quest 2"
+align = 1
+valign = 1
+
+[node name="btnquest3" type="TextureButton" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer"]
+margin_top = 108.0
+margin_right = 240.0
+margin_bottom = 158.0
+rect_min_size = Vector2( 227, 50 )
+mouse_filter = 1
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 17 )
+expand = true
+
+[node name="lblquest3" type="Label" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest3"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -15.0
+margin_right = 100.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Quest 3"
+align = 1
+valign = 1
+
+[node name="btnquest4" type="TextureButton" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer"]
+margin_top = 162.0
+margin_right = 240.0
+margin_bottom = 212.0
+rect_min_size = Vector2( 227, 50 )
+mouse_filter = 1
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 17 )
+expand = true
+
+[node name="lblquest4" type="Label" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest4"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -15.0
+margin_right = 100.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Quest 4"
+align = 1
+valign = 1
+
+[node name="btnquest5" type="TextureButton" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer"]
+margin_top = 216.0
+margin_right = 240.0
+margin_bottom = 266.0
+rect_min_size = Vector2( 227, 50 )
+mouse_filter = 1
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 17 )
+expand = true
+
+[node name="lblquest5" type="Label" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest5"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -15.0
+margin_right = 100.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Quest 5"
+align = 1
+valign = 1
+
+[node name="btnquest6" type="TextureButton" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer"]
+margin_top = 270.0
+margin_right = 240.0
+margin_bottom = 320.0
+rect_min_size = Vector2( 227, 50 )
+mouse_filter = 1
+texture_normal = ExtResource( 18 )
+texture_pressed = ExtResource( 17 )
+expand = true
+
+[node name="lblquest6" type="Label" parent="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest6"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -100.0
+margin_top = -15.0
+margin_right = 100.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 200, 30 )
+custom_fonts/font = SubResource( 10 )
+text = "Quest 6
+"
+align = 1
+valign = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/content/details_cont"]
+margin_left = 41.0
+margin_top = 65.0
+margin_right = 441.0
+margin_bottom = 95.0
+rect_min_size = Vector2( 400, 30 )
+
+[node name="lbltitle" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer"]
+margin_top = 2.0
+margin_right = 52.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 9 )
+text = "Title: "
+align = 1
+
+[node name="storytitle" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer"]
+margin_left = 56.0
+margin_top = 2.0
+margin_right = 165.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 9 )
+text = "(Story Title)"
+align = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="NinePatchRect/content/details_cont"]
+margin_left = 44.0
+margin_top = 92.0
+margin_right = 444.0
+margin_bottom = 122.0
+rect_min_size = Vector2( 400, 30 )
+
+[node name="lbllocation" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer2"]
+margin_top = 2.0
+margin_right = 87.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 9 )
+text = "Location:"
+align = 1
+
+[node name="storylocation" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer2"]
+margin_left = 91.0
+margin_top = 2.0
+margin_right = 240.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 9 )
+text = "(Story Location)"
+align = 1
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="NinePatchRect/content/details_cont"]
+margin_left = 43.0
+margin_top = 141.0
+margin_right = 593.0
+margin_bottom = 291.0
+rect_min_size = Vector2( 400, 150 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect/content/details_cont/HBoxContainer3"]
+margin_right = 550.0
+margin_bottom = 150.0
+
+[node name="lbldescription" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer3/VBoxContainer"]
+margin_right = 550.0
+margin_bottom = 26.0
+custom_fonts/font = SubResource( 9 )
+text = "Description:"
+
+[node name="storydescription" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer3/VBoxContainer"]
+margin_top = 30.0
+margin_right = 550.0
+margin_bottom = 130.0
+rect_min_size = Vector2( 550, 100 )
+custom_fonts/font = SubResource( 9 )
+text = "(Story Description)"
+autowrap = true
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="NinePatchRect/content/details_cont"]
+margin_left = 43.0
+margin_top = 265.0
+margin_right = 593.0
+margin_bottom = 390.0
+rect_min_size = Vector2( 400, 100 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect/content/details_cont/HBoxContainer5"]
+margin_right = 550.0
+margin_bottom = 130.0
+
+[node name="lblobjectives" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer5/VBoxContainer"]
+margin_right = 550.0
+margin_bottom = 26.0
+custom_fonts/font = SubResource( 9 )
+text = "Objectives:"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="NinePatchRect/content/details_cont/HBoxContainer5/VBoxContainer"]
+margin_top = 30.0
+margin_right = 550.0
+margin_bottom = 130.0
+rect_min_size = Vector2( 550, 100 )
+theme = SubResource( 23 )
+
+[node name="storyobjectives" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer5/VBoxContainer/ScrollContainer"]
+margin_right = 550.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 550, 100 )
+custom_fonts/font = SubResource( 9 )
+text = "(Story Objectives)"
+autowrap = true
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="NinePatchRect/content/details_cont"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -200.0
+margin_top = 117.0
+margin_right = 200.0
+margin_bottom = 147.0
+rect_min_size = Vector2( 400, 30 )
+alignment = 1
+
+[node name="lblreward" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer4"]
+margin_left = 74.0
+margin_top = 2.0
+margin_right = 155.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 9 )
+text = "Reward: "
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/content/details_cont/HBoxContainer4"]
+margin_left = 159.0
+margin_right = 189.0
+margin_bottom = 30.0
+rect_min_size = Vector2( 30, 0 )
+texture = ExtResource( 13 )
+expand = true
+
+[node name="storyreward" type="Label" parent="NinePatchRect/content/details_cont/HBoxContainer4"]
+margin_left = 193.0
+margin_top = 2.0
+margin_right = 325.0
+margin_bottom = 28.0
+custom_fonts/font = SubResource( 9 )
+text = "(Story reward)"
+align = 1
+
+[node name="accept_btn" type="TextureButton" parent="NinePatchRect/content/details_cont"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -58.0
+margin_top = -89.0
+margin_right = 42.0
+margin_bottom = -49.0
+rect_min_size = Vector2( 100, 40 )
+texture_normal = ExtResource( 14 )
+texture_pressed = ExtResource( 15 )
+expand = true
+
+[node name="Label" type="Label" parent="NinePatchRect/content/details_cont/accept_btn"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -25.0
+margin_top = -9.5
+margin_right = 25.0
+margin_bottom = 9.5
+custom_fonts/font = SubResource( 11 )
+text = "Accept "
+align = 1
+
+[node name="title" type="NinePatchRect" parent="NinePatchRect/content"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = 2.0
+margin_top = -23.0
+margin_right = 252.0
+margin_bottom = 57.0
+rect_min_size = Vector2( 250, 80 )
+texture = ExtResource( 6 )
+
+[node name="Label" type="Label" parent="NinePatchRect/content/title"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -97.0
+margin_top = 9.0
+margin_right = 92.0
+margin_bottom = 52.0
+custom_fonts/font = SubResource( 1 )
+text = "Details"
+align = 1
+uppercase = true
+
+[node name="quest_tags" type="NinePatchRect" parent="NinePatchRect/content"]
+margin_top = 35.0
+margin_right = 290.0
+margin_bottom = 235.0
+rect_min_size = Vector2( 290, 200 )
+rect_pivot_offset = Vector2( -282, 200 )
+
+[node name="title2" type="NinePatchRect" parent="NinePatchRect/content/quest_tags"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -100.0
+margin_top = -46.0
+margin_right = 100.0
+margin_bottom = 4.0
+rect_min_size = Vector2( 200, 50 )
+texture = ExtResource( 6 )
+
+[node name="Label" type="Label" parent="NinePatchRect/content/quest_tags/title2"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -82.0
+margin_top = 3.0
+margin_right = 82.0
+margin_bottom = 37.0
+custom_fonts/font = SubResource( 8 )
+text = "Quest List"
+align = 1
+valign = 1
+uppercase = true
+
+[node name="available_btn" type="TextureButton" parent="NinePatchRect/content/quest_tags"]
+margin_left = 27.0
+margin_top = 29.0
+margin_right = 227.0
+margin_bottom = 69.0
+rect_min_size = Vector2( 240, 0 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/content/quest_tags/available_btn"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_top = 2.0
+margin_right = -200.0
+margin_bottom = 2.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 9 )
+expand = true
+
+[node name="lblavailable_quest" type="Label" parent="NinePatchRect/content/quest_tags/available_btn"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -58.0
+margin_top = -7.0
+margin_right = 58.0
+margin_bottom = 7.0
+custom_fonts/font = SubResource( 12 )
+text = "Available Quest"
+align = 1
+valign = 1
+uppercase = true
+
+[node name="completed_btn" type="TextureButton" parent="NinePatchRect/content/quest_tags"]
+margin_left = 27.0
+margin_top = 82.0
+margin_right = 267.0
+margin_bottom = 122.0
+rect_min_size = Vector2( 200, 40 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/content/quest_tags/completed_btn"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_top = 2.0
+margin_right = -200.0
+margin_bottom = 2.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 10 )
+expand = true
+
+[node name="lblcompleted_quest" type="Label" parent="NinePatchRect/content/quest_tags/completed_btn"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -61.5
+margin_top = -7.0
+margin_right = 61.5
+margin_bottom = 7.0
+custom_fonts/font = SubResource( 12 )
+text = "Completed Quest"
+align = 1
+valign = 1
+uppercase = true
+
+[node name="all_btn" type="TextureButton" parent="NinePatchRect/content/quest_tags"]
+anchor_top = 1.0
+anchor_bottom = 1.0
+margin_left = 28.0
+margin_top = -63.0
+margin_right = 67.0
+margin_bottom = -28.0
+rect_min_size = Vector2( 240, 40 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/content/quest_tags/all_btn"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_top = 2.0
+margin_right = -200.0
+margin_bottom = 2.0
+rect_min_size = Vector2( 40, 40 )
+texture = ExtResource( 8 )
+expand = true
+
+[node name="lblall_quest" type="Label" parent="NinePatchRect/content/quest_tags/all_btn"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -58.0
+margin_top = -7.0
+margin_right = 58.0
+margin_bottom = 7.0
+custom_fonts/font = SubResource( 12 )
+text = "All Quest"
+align = 1
+valign = 1
+uppercase = true
+
+[node name="btnclose" type="TextureButton" parent="NinePatchRect"]
+anchor_left = 1.0
+anchor_right = 1.0
+margin_left = -57.0
+margin_bottom = 60.0
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 5 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/btnclose"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -15.0
+margin_top = -15.0
+margin_right = 15.0
+margin_bottom = 15.0
+texture = ExtResource( 4 )
+expand = true
+
+[node name="ConfirmationDialog" parent="NinePatchRect" instance=ExtResource( 7 )]
+
+[node name="title" parent="NinePatchRect/ConfirmationDialog/NinePatchRect" index="1"]
+margin_top = 169.0
+margin_bottom = 239.0
+
+[connection signal="pressed" from="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest1" to="." method="_on_btnquest1_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest2" to="." method="_on_btnquest2_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest3" to="." method="_on_btnquest3_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest4" to="." method="_on_btnquest4_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest5" to="." method="_on_btnquest5_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/details_cont/ScrollContainer/VBoxContainer/btnquest6" to="." method="_on_btnquest6_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/details_cont/accept_btn" to="." method="_on_accept_btn_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/quest_tags/available_btn" to="." method="_on_available_btn_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/quest_tags/completed_btn" to="." method="_on_completed_btn_pressed"]
+[connection signal="pressed" from="NinePatchRect/content/quest_tags/all_btn" to="." method="_on_all_btn_pressed"]
+[connection signal="pressed" from="NinePatchRect/btnclose" to="." method="_on_btnclose_pressed"]
+
+[editable path="NinePatchRect/ConfirmationDialog"]

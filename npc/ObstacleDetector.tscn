@@ -1,0 +1,70 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://npc/ObstacleDetector.gd" type="Script" id=1]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 5, 2 )
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 5, 2 )
+
+[sub_resource type="RectangleShape2D" id=3]
+extents = Vector2( 2, 3 )
+
+[sub_resource type="RectangleShape2D" id=4]
+extents = Vector2( 2, 3 )
+
+[node name="ObstacleDetector" type="Node2D"]
+script = ExtResource( 1 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="AreaUP" type="Area2D" parent="."]
+position = Vector2( 0, 1 )
+collision_layer = 16
+collision_mask = 16
+
+[node name="detector" type="CollisionShape2D" parent="AreaUP"]
+modulate = Color( 0.745098, 0.717647, 0, 1 )
+position = Vector2( 0, -5 )
+shape = SubResource( 1 )
+
+[node name="AreaDOWN" type="Area2D" parent="."]
+position = Vector2( 0, -2 )
+collision_layer = 16
+collision_mask = 16
+
+[node name="detector" type="CollisionShape2D" parent="AreaDOWN"]
+modulate = Color( 0.745098, 0.717647, 0, 1 )
+position = Vector2( 0, 13 )
+shape = SubResource( 2 )
+
+[node name="AreaLEFT" type="Area2D" parent="."]
+position = Vector2( 3, 0 )
+collision_layer = 16
+collision_mask = 16
+
+[node name="detector" type="CollisionShape2D" parent="AreaLEFT"]
+modulate = Color( 0.745098, 0.717647, 0, 1 )
+position = Vector2( -11, 3 )
+shape = SubResource( 3 )
+
+[node name="AreaRIGHT" type="Area2D" parent="."]
+position = Vector2( -3, 0 )
+collision_layer = 16
+collision_mask = 16
+
+[node name="detector" type="CollisionShape2D" parent="AreaRIGHT"]
+modulate = Color( 0.745098, 0.717647, 0, 1 )
+position = Vector2( 11, 3 )
+shape = SubResource( 4 )
+
+[connection signal="body_entered" from="AreaUP" to="." method="_on_AreaUP_body_entered"]
+[connection signal="body_exited" from="AreaUP" to="." method="_on_AreaUP_body_exited"]
+[connection signal="body_entered" from="AreaDOWN" to="." method="_on_AreaDOWN_body_entered"]
+[connection signal="body_exited" from="AreaDOWN" to="." method="_on_AreaDOWN_body_exited"]
+[connection signal="body_entered" from="AreaLEFT" to="." method="_on_AreaLEFT_body_entered"]
+[connection signal="body_exited" from="AreaLEFT" to="." method="_on_AreaLEFT_body_exited"]
+[connection signal="body_entered" from="AreaRIGHT" to="." method="_on_AreaRIGHT_body_entered"]
+[connection signal="body_exited" from="AreaRIGHT" to="." method="_on_AreaRIGHT_body_exited"]

@@ -1,0 +1,73 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://npc/story/SebastianAndaya.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/LtFlores.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/Diego Silang.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=6]
+[ext_resource path="res://npc/story/NicolasCariño.tscn" type="PackedScene" id=7]
+
+
+[node name="Quest 1 Inside" type="YSort"]
+script = ExtResource( 6 )
+is_endable = false
+
+[node name="Position2D" type="Position2D" parent="."]
+position = Vector2( 473, 913 )
+scale = Vector2( 4, 4 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( 2756, 653 )
+
+[node name="Sebastian Andaya" parent="." instance=ExtResource( 1 )]
+position = Vector2( 2977, 452 )
+is_fight = false
+stage = "stage1"
+record_pos = false
+
+[node name="DialogueBox" parent="Sebastian Andaya" index="0"]
+mood = "Custom"
+custom_message_list = [ "We have to go Gabriela !", "Diego is Defeated ", "We need to find a Kalesa", "Head to Abra" ]
+
+[node name="SilangForce" parent="." instance=ExtResource( 2 )]
+position = Vector2( 449, 602 )
+is_fight = false
+face_direction = "left"
+record_pos = false
+
+[node name="SilangForce2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 534, 594 )
+is_fight = false
+face_direction = "right"
+record_pos = false
+
+[node name="SilangForce3" parent="." instance=ExtResource( 2 )]
+position = Vector2( 2390, 461 )
+is_fight = false
+
+[node name="Lt Flores" parent="." instance=ExtResource( 3 )]
+position = Vector2( 498, 522 )
+is_fight = false
+
+[node name="DialogueBox" parent="Lt Flores" instance=ExtResource( 5 )]
+mood = "Custom"
+custom_message_list = [ "They are here!", "Find Kalesa and go to Abra" ]
+
+[node name="Diego Silang" parent="." instance=ExtResource( 4 )]
+position = Vector2( 2687, 712 )
+stage = "stage1"
+
+[node name="Nicolas Cariño" parent="." instance=ExtResource( 7 )]
+position = Vector2( 354, 870 )
+is_fight = false
+face_direction = "left"
+
+[node name="DialogueBox" parent="Nicolas Cariño" instance=ExtResource( 5 )]
+mood = "Custom"
+custom_message_list = [ "Go Check Talk to Diego upstairs", "Get ready", "Pedro and Miguel got away" ]
+
+[editable path="Sebastian Andaya"]
+[editable path="SilangForce3"]
+[editable path="Lt Flores"]
+[editable path="Nicolas Cariño"]

@@ -1,0 +1,171 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Rounded.png" type="Texture" id=1]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Round.png" type="Texture" id=4]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=6]
+[ext_resource path="res://assets/fonts/labelfonts.tres" type="DynamicFont" id=7]
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=8]
+[ext_resource path="res://interface/Login.gd" type="Script" id=9]
+
+[sub_resource type="DynamicFont" id=1]
+size = 25
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 6 )
+
+[node name="LoginScreen" type="Control"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -800.0
+margin_top = -360.0
+margin_right = 800.0
+margin_bottom = 360.0
+script = ExtResource( 9 )
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.0
+margin_top = -220.5
+margin_right = 202.0
+margin_bottom = 220.5
+rect_min_size = Vector2( 404, 441 )
+texture = ExtResource( 1 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -125.0
+margin_top = -30.0
+margin_right = 125.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 250, 60 )
+texture = ExtResource( 2 )
+expand = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 40.0
+margin_top = -14.0
+margin_right = -40.0
+margin_bottom = -45.0
+rect_min_size = Vector2( 324, 410 )
+
+[node name="lbltitle" type="Label" parent="NinePatchRect/VBoxContainer"]
+margin_left = 66.0
+margin_right = 257.0
+margin_bottom = 31.0
+size_flags_horizontal = 4
+custom_fonts/font = SubResource( 1 )
+text = "Pugad Maharlika"
+align = 1
+valign = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/VBoxContainer"]
+margin_top = 35.0
+margin_right = 324.0
+margin_bottom = 95.0
+rect_min_size = Vector2( 0, 60 )
+
+[node name="lblemail" type="Label" parent="NinePatchRect/VBoxContainer"]
+margin_top = 99.0
+margin_right = 324.0
+margin_bottom = 125.0
+theme = ExtResource( 8 )
+text = "Email"
+
+[node name="txtemail" type="LineEdit" parent="NinePatchRect/VBoxContainer"]
+margin_top = 129.0
+margin_right = 324.0
+margin_bottom = 159.0
+rect_min_size = Vector2( 324, 30 )
+theme = ExtResource( 8 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+
+[node name="lblpassword" type="Label" parent="NinePatchRect/VBoxContainer"]
+margin_top = 163.0
+margin_right = 324.0
+margin_bottom = 189.0
+theme = ExtResource( 8 )
+custom_fonts/font = ExtResource( 7 )
+text = "Password"
+
+[node name="txtpassword" type="LineEdit" parent="NinePatchRect/VBoxContainer"]
+margin_top = 193.0
+margin_right = 324.0
+margin_bottom = 223.0
+rect_min_size = Vector2( 324, 30 )
+theme = ExtResource( 8 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+secret = true
+
+[node name="MarginContainer2" type="MarginContainer" parent="NinePatchRect/VBoxContainer"]
+margin_top = 227.0
+margin_right = 324.0
+margin_bottom = 277.0
+rect_min_size = Vector2( 0, 50 )
+
+[node name="btnlogin" type="TextureButton" parent="NinePatchRect/VBoxContainer"]
+margin_left = 62.0
+margin_top = 281.0
+margin_right = 262.0
+margin_bottom = 336.0
+rect_min_size = Vector2( 200, 55 )
+size_flags_horizontal = 4
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 4 )
+expand = true
+
+[node name="txtlogin" type="Label" parent="NinePatchRect/VBoxContainer/btnlogin"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -24.5
+margin_top = -12.5
+margin_right = 24.5
+margin_bottom = 12.5
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+theme = ExtResource( 8 )
+custom_fonts/font = ExtResource( 7 )
+text = "Login"
+align = 1
+valign = 1
+
+[node name="btncreateaccount" type="TextureButton" parent="NinePatchRect/VBoxContainer"]
+margin_left = 62.0
+margin_top = 340.0
+margin_right = 262.0
+margin_bottom = 395.0
+rect_min_size = Vector2( 200, 55 )
+size_flags_horizontal = 4
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 4 )
+expand = true
+
+[node name="txtcreateaccount" type="Label" parent="NinePatchRect/VBoxContainer/btncreateaccount"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -78.5
+margin_top = -14.0
+margin_right = 78.5
+margin_bottom = 14.0
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+theme = ExtResource( 8 )
+custom_fonts/font = ExtResource( 7 )
+text = "Create Account"
+align = 1
+valign = 1
+
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/btnlogin" to="." method="_on_btnlogin_pressed"]
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/btncreateaccount" to="." method="_on_btncreateaccount_pressed"]

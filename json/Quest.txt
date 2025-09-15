@@ -1,0 +1,193 @@
+{
+  "story1": {
+    "1": {
+      "title": "The First Engagement",
+      "location": "Santo Domingo",
+      "description": "Defeat the Loyalist Forces near Santo Domingo.",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+          "Filipino Elites": 3
+        }
+      },
+      "reward": "1400",
+      "stage": "stage2"
+    },
+    "2": {
+      "title": "Ransoming the Clergy",
+      "location": "Loag",
+      "description": "Capture and ransom the Clergy and Principalia from the northern Province and recruit troops.",
+      "objectives": {
+        "type": "Search",
+        "enemies": {
+          "Bystander": 2,
+          "Fishermen": 1,
+          "Town Person": 2,
+          "Spanish Priest": 1,
+	  "Becbec Follower": 1,
+          "Filipino Elites": 1
+        }
+      },
+      "reward": "1500",
+      "stage": "stage7"
+    },
+    "3": {
+      "title": "The Battle for Vigan",
+      "location": "Vigan",
+      "description": "Defend against the Loyalist forces and capture Vigan.",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+          "Silang Force": 3,
+	  "Captain Brereton": 1,
+          "Filipino Elites": 3,
+          "Spaniards": 2
+        }
+      },
+      "reward": "1850",
+      "stage": "stage3"
+    },
+    "4": {
+      "title": "The Siege of Bantay",
+      "location": "Bantay",
+      "description": "Siege and capture the fortified convent of Bantay.",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+	  "Silang Force": 1,	
+          "Spaniards": 2,
+          "Filipino Elites": 1, 	
+        }
+      },
+      "reward": "1200",
+      "stage": "stage5"
+    },
+    "5": {
+      "title": "Stabilization of Ilocos",
+      "location": "Santa Lucia",
+      "description": "Search for the Missing Messenger and Get the message, Last seen on Santa Lucia.",
+      "objectives": {
+        "type": "Search",
+        "enemies": {
+          "Don Diego Aldais": 1
+        }
+      },
+      "reward": "900",
+      "stage": " "
+    },
+    "6": {
+      "title": "The Plot and Assassination",
+      "location": "Bantay",
+      "description": "Survive the assassination plot orchestrated by the Clergy.",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+          "GabrielaSilang": 1,
+          "Sebastian Andaya": 1,
+	  "PedroBecbec": 1,
+          "Miguel Vicos y Mendoza": 1,
+        }
+      },
+      "reward": "1200",
+      "stage": "stage1"
+    }
+  },
+  "story2": {
+    "1": {
+      "title": "Escape the Attack",
+      "location": "Bantay",
+      "description": "Escape using Kalesa and gather support to rebuild Silang’s army. Go to Pidigan Abra without alerting the enemies",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+          "Diego Silang" : 1,	
+	  "Sebastian Andaya" : 1,
+	  "Nicolas Cariño": 1,
+          "Kalesa": 1,
+          "Tingguan Warrior": 1
+        }
+      },
+      "reward": "850",
+      "stage": "stage3"
+    },
+    "2": {
+      "title": "Surprise Attack in Santa",
+      "location": "Santa",
+      "description": "Recruit Tinguan Warriors at The Mountain Execute a surprise attack on Pedro Becbec and his followers. Meet Cariño at Cabugao",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+          "Tingguan Warrior": 1,
+          "Filipino Archer": 2,
+          "Silang Force": 2,
+	  "Nicolas Cariño": 1,
+          "BecbecFollower": 3
+        }
+      },
+      "reward": "1650",
+      "stage": "stage11"
+    },
+    "3": {
+      "title": "Defense of Cabugao",
+      "location": "Cabugao",
+      "description": "Defend the revolutionary fortress in Cabugao. Escape to Abra",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+	  "Silang Force": 2,
+	  "Nicolas Cariño": 1,
+          "Spaniards": 5
+        }
+      },
+      "reward": "1700",
+      "stage": "stage6"
+    },
+    "4": {
+      "title": "Battle of Vigan",
+      "location": "Vigan",
+      "description": "Lead an attack on Vigan and deal with an ambush.",
+      "objectives": {
+        "type": "Fighting",
+        "enemies": {
+	  "Silang Force": 2,
+	  "Filipino Archer":1,
+	  "Tribe Leader": 1,
+          "FilipinoElites": 3,
+          "Spaniards": 4
+        }
+      },
+      "reward": "2500",
+      "stage": "stage3"
+    },
+    "5": {
+      "title": "Final Stand in Abra",
+      "location": "Abra Mountains",
+      "description": "Evade captivity and survive the final Spanish assault.",
+      "objectives": {
+        "type": "Escape",
+        "enemies": {
+	  "Manuel Urrutia": 1,
+          "Spaniards": 3,
+          "Filipino Elites": 3
+        }
+      },
+      "reward": "1650",
+      "stage": "stage9"
+    },
+    "6": {
+      "title": "Memento Mori",
+      "location": "Vigan",
+      "description": "Witness the final moments of Gabriela Silang.",
+      "objectives": {
+        "type": "Locate",
+        "enemies": {
+          "Filipino Elites": 1,
+	  "Spaniards": 1,
+	  "Manuel Arza": 1,
+        }
+      },
+      "reward": "750",
+      "stage": " "
+    }
+  }
+}

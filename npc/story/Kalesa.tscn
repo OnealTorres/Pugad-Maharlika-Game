@@ -1,0 +1,167 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://assets/image/character/roam/kalesa.png" type="Texture" id=1]
+[ext_resource path="res://npc/NPC.gd" type="Script" id=2]
+[ext_resource path="res://npc/PlayerDetector.tscn" type="PackedScene" id=3]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 32.875, 12.25 )
+
+[sub_resource type="Animation" id=2]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "fade_in"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.9 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 0, 0, 0, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=6]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[node name="Kalesa" type="StaticBody2D"]
+scale = Vector2( 4, 4 )
+script = ExtResource( 2 )
+
+[node name="Sprite" type="Sprite" parent="."]
+texture = ExtResource( 1 )
+
+[node name="body" type="CollisionShape2D" parent="."]
+position = Vector2( -2.375, 3.25 )
+shape = SubResource( 1 )
+
+[node name="PlayerDetector" parent="." instance=ExtResource( 3 )]
+position = Vector2( -15, 2.5 )
+
+[node name="AreaUP" parent="PlayerDetector" index="0"]
+position = Vector2( 0.25, 9.75 )
+
+[node name="detector" parent="PlayerDetector/AreaUP" index="0"]
+position = Vector2( 0, -18 )
+
+[node name="Position2D" parent="PlayerDetector/AreaUP" index="1"]
+position = Vector2( 0, -21 )
+
+[node name="AreaDOWN" parent="PlayerDetector" index="1"]
+position = Vector2( 0, -5.25 )
+
+[node name="detector" parent="PlayerDetector/AreaDOWN" index="0"]
+position = Vector2( 0, 21.25 )
+
+[node name="Position2D" parent="PlayerDetector/AreaDOWN" index="1"]
+position = Vector2( 0, 25.25 )
+
+[node name="AreaLEFT" parent="PlayerDetector" index="2"]
+position = Vector2( 14.25, 0.25 )
+
+[node name="detector" parent="PlayerDetector/AreaLEFT" index="0"]
+position = Vector2( -26.6667, 3 )
+
+[node name="Position2D" parent="PlayerDetector/AreaLEFT" index="1"]
+position = Vector2( -30.6667, 3 )
+
+[node name="AreaRIGHT" parent="PlayerDetector" index="3"]
+position = Vector2( -2.75, 1.25 )
+
+[node name="detector" parent="PlayerDetector/AreaRIGHT" index="0"]
+position = Vector2( 26.1667, 3 )
+
+[node name="Position2D" parent="PlayerDetector/AreaRIGHT" index="1"]
+position = Vector2( 30.1667, 3 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+root_node = NodePath("../Sprite")
+anims/down = SubResource( 2 )
+anims/left = SubResource( 3 )
+anims/right = SubResource( 4 )
+anims/storyfade_in = SubResource( 5 )
+anims/up = SubResource( 6 )
+
+[editable path="PlayerDetector"]

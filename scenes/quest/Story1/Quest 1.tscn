@@ -1,0 +1,119 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/BishopUstariz.tscn" type="PackedScene" id=4]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=5]
+
+[node name="Quest 1" type="YSort"]
+position = Vector2( 1, 1644 )
+script = ExtResource( 5 )
+stage = "stage2"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( 149, 329 )
+
+[node name="Spaniard Guard" parent="." instance=ExtResource( 2 )]
+position = Vector2( 398, 534 )
+collision_layer = 4
+collision_mask = 4
+player_pos = "up"
+stage = "stage2"
+
+[node name="Sprite" parent="Spaniard Guard" index="0"]
+flip_h = false
+frame = 2
+
+[node name="Bishop Ustariz" parent="." instance=ExtResource( 4 )]
+position = Vector2( 281, 534 )
+collision_layer = 4
+collision_mask = 4
+
+[node name="Sprite" parent="Bishop Ustariz" index="0"]
+frame = 1
+
+[node name="Spanish Soldier2" parent="." instance=ExtResource( 3 )]
+position = Vector2( -2, 453 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+player_pos = "up"
+stage = "stage2"
+
+[node name="Sprite" parent="Spanish Soldier2" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Spanish Soldier2" instance=ExtResource( 1 )]
+character_name = "Filipino Elites"
+mood = "Custom"
+custom_message_list = [ "Surrender Now!", "You are a servant of the King!", "Don't taint the name of the church...", "The Bishop wants you defeated", "You are denounce to the authorities" ]
+
+[node name="Spanish Soldier" parent="." instance=ExtResource( 3 )]
+position = Vector2( 174, 474 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+player_pos = "left"
+stage = "stage2"
+
+[node name="Sprite" parent="Spanish Soldier" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Spanish Soldier" instance=ExtResource( 1 )]
+character_name = "Filipino Elites"
+mood = "Custom"
+custom_message_list = [ "Surrender Now!", "You are a servant of the King!", "Don't taint the name of the church...", "The Bishop wants you defeated", "You are denounce to the authorities" ]
+
+[node name="Filipino Elites3" parent="." instance=ExtResource( 3 )]
+position = Vector2( 22, 248 )
+collision_layer = 4
+collision_mask = 4
+player_pos = "up"
+stage = "stage1"
+
+[node name="Sprite" parent="Filipino Elites3" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Filipino Elites3" instance=ExtResource( 1 )]
+character_name = "Filipino Elites"
+mood = "Custom"
+custom_message_list = [ "Surrender Now!", "You are a servant of the King!", "Don't taint the name of the church...", "The Bishop wants you defeated", "You are denounce to the authorities" ]
+
+[node name="Filipino Elites" parent="." instance=ExtResource( 3 )]
+position = Vector2( -78, 213 )
+collision_layer = 4
+collision_mask = 4
+player_pos = "up"
+stage = "stage1"
+
+[node name="Sprite" parent="Filipino Elites" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Filipino Elites" instance=ExtResource( 1 )]
+character_name = "Filipino Elites"
+mood = "Custom"
+custom_message_list = [ "Surrender Now!", "You are a servant of the King!", "Don't taint the name of the church...", "The Bishop wants you defeated", "You are denounce to the authorities" ]
+
+[node name="Filipino Elites2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 146, 211 )
+collision_layer = 4
+collision_mask = 4
+player_pos = "up"
+stage = "stage2"
+
+[node name="Sprite" parent="Filipino Elites2" index="0"]
+frame = 1
+
+[node name="DialogueBox" parent="Filipino Elites2" instance=ExtResource( 1 )]
+character_name = "Filipino Elites"
+mood = "Custom"
+custom_message_list = [ "Surrender Now!", "You are a servant of the King!", "Don't taint the name of the church...", "The Bishop wants you defeated", "You are denounce to the authorities" ]
+
+[editable path="Spaniard Guard"]
+[editable path="Bishop Ustariz"]
+[editable path="Spanish Soldier2"]
+[editable path="Spanish Soldier"]
+[editable path="Filipino Elites3"]
+[editable path="Filipino Elites"]
+[editable path="Filipino Elites2"]

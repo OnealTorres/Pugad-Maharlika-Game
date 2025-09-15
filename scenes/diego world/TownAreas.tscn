@@ -1,0 +1,88 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://scenes/diego world/common/TownArea.tscn" type="PackedScene" id=2]
+
+[sub_resource type="RectangleShape2D" id=171]
+extents = Vector2( 1305.5, 1025 )
+
+[node name="TownAreas" type="Node2D"]
+
+[node name="Santo Domingo" parent="." instance=ExtResource( 2 )]
+position = Vector2( -1275, -802 )
+town_name = "Santo Domingo"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Santo Domingo"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Cabugao" parent="." instance=ExtResource( 2 )]
+position = Vector2( 2696, -752 )
+town_name = "Cabugao"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cabugao"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Laoag" parent="." instance=ExtResource( 2 )]
+position = Vector2( 216, -3836 )
+town_name = "Laoag"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Laoag"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Vigan" parent="." instance=ExtResource( 2 )]
+position = Vector2( 50, 2678 )
+town_name = "Vigan"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vigan"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Bantay" parent="." instance=ExtResource( 2 )]
+position = Vector2( 3605, 2060 )
+town_name = "Bantay"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bantay"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Santa" parent="." instance=ExtResource( 2 )]
+position = Vector2( 3859, 5635 )
+town_name = "Santa"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Santa"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Pidigan" parent="." instance=ExtResource( 2 )]
+position = Vector2( 8068, 6073 )
+town_name = "Pidigan"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pidigan"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Tinguian Mountain" parent="." instance=ExtResource( 2 )]
+position = Vector2( 11546, 5450 )
+town_name = "Tinguian Mountains"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tinguian Mountain"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="San Esteban" parent="." instance=ExtResource( 2 )]
+position = Vector2( 5448, 8842 )
+town_name = "San Esteban"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="San Esteban"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )
+
+[node name="Santa Lucia" parent="." instance=ExtResource( 2 )]
+position = Vector2( 8712, 8867 )
+town_name = "Santa Lucia"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Santa Lucia"]
+position = Vector2( 1295.5, 1015 )
+shape = SubResource( 171 )

@@ -1,0 +1,94 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://test/generic/bg_1/bg_1_layer_2.png" type="Texture" id=2]
+[ext_resource path="res://interface/BackgroundUI.gd" type="Script" id=3]
+[ext_resource path="res://test/generic/bg_1/bg_1_layer_1.png" type="Texture" id=7]
+
+[node name="BackgroundUI" type="ParallaxBackground"]
+script = ExtResource( 3 )
+theme_name = "Mountain"
+ground = 1.0
+enable_theme = true
+
+[node name="sky" type="ParallaxLayer" parent="."]
+position = Vector2( 3, 3 )
+motion_scale = Vector2( 0.06, 1 )
+motion_mirroring = Vector2( 1600, 0 )
+
+[node name="Sprite" type="Sprite" parent="sky"]
+centered = false
+region_enabled = true
+region_rect = Rect2( 0, 0, 1600, 720 )
+
+[node name="darkcloud" type="ParallaxLayer" parent="."]
+position = Vector2( 3, 3 )
+motion_scale = Vector2( 0.08, 1 )
+motion_mirroring = Vector2( 1600, 0 )
+
+[node name="Sprite" type="Sprite" parent="darkcloud"]
+centered = false
+region_enabled = true
+region_rect = Rect2( 0, 0, 1600, 720 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="cloud" type="ParallaxLayer" parent="."]
+position = Vector2( 3, 3 )
+motion_scale = Vector2( 0.1, 1 )
+motion_mirroring = Vector2( 1600, 0 )
+
+[node name="Sprite" type="Sprite" parent="cloud"]
+centered = false
+region_enabled = true
+region_rect = Rect2( 0, 0, 1600, 720 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="tree" type="ParallaxLayer" parent="."]
+position = Vector2( 3, 3 )
+motion_scale = Vector2( 0.3, 1 )
+motion_mirroring = Vector2( 1600, 0 )
+
+[node name="Sprite" type="Sprite" parent="tree"]
+centered = false
+region_rect = Rect2( 0, 0, 1600, 720 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="ground" type="ParallaxLayer" parent="."]
+position = Vector2( 3, 3 )
+motion_scale = Vector2( 0.5, 1 )
+motion_mirroring = Vector2( 1600, 0 )
+
+[node name="Sprite" type="Sprite" parent="ground"]
+centered = false
+region_rect = Rect2( 0, 0, 1600, 720 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="TextureRect" type="TextureRect" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( 1210, 596 )
+texture = ExtResource( 2 )
+expand = true
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+visible = false
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -764.0
+margin_top = -364.0
+margin_right = 836.0
+margin_bottom = 356.0
+rect_pivot_offset = Vector2( 1210, 596 )
+texture = ExtResource( 7 )
+expand = true
+stretch_mode = 3

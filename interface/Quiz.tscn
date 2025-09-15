@@ -1,0 +1,1154 @@
+[gd_scene load_steps=67 format=2]
+
+[ext_resource path="res://assets/image/lib/Book/open/5.png" type="Texture" id=1]
+[ext_resource path="res://assets/image/lib/Book/open/1.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/Book/open/4.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/Book/open/2.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/Book/open/3.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/Book/navigate/17.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/Book/navigate/11.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/Book/navigate/18.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/lib/Book/navigate/14.png" type="Texture" id=9]
+[ext_resource path="res://assets/image/lib/Book/navigate/12.png" type="Texture" id=10]
+[ext_resource path="res://assets/image/lib/Book/navigate/16.png" type="Texture" id=11]
+[ext_resource path="res://assets/image/lib/Book/navigate/13.png" type="Texture" id=12]
+[ext_resource path="res://assets/image/lib/Book/navigate/15.png" type="Texture" id=13]
+[ext_resource path="res://assets/image/lib/Book/navigate/6.png" type="Texture" id=14]
+[ext_resource path="res://assets/image/lib/Book/navigate/8.png" type="Texture" id=15]
+[ext_resource path="res://assets/image/lib/Book/navigate/9.png" type="Texture" id=16]
+[ext_resource path="res://assets/image/lib/Book/navigate/7.png" type="Texture" id=17]
+[ext_resource path="res://assets/image/lib/Book/navigate/4.png" type="Texture" id=18]
+[ext_resource path="res://assets/image/lib/Book/navigate/2.png" type="Texture" id=19]
+[ext_resource path="res://assets/image/lib/Book/navigate/3.png" type="Texture" id=20]
+[ext_resource path="res://assets/image/lib/Book/navigate/1.png" type="Texture" id=21]
+[ext_resource path="res://assets/image/lib/Book/navigate/5.png" type="Texture" id=22]
+[ext_resource path="res://assets/fonts/static/Fredoka-Light.ttf" type="DynamicFontData" id=23]
+[ext_resource path="res://interface/Quiz.gd" type="Script" id=24]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_ArrowLeft.png" type="Texture" id=25]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_ArrowUp_1.png" type="Texture" id=26]
+[ext_resource path="res://assets/image/lib/Book/navigate/10.png" type="Texture" id=27]
+[ext_resource path="res://interface/common/OptionContainer.gd" type="Script" id=28]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Check.png" type="Texture" id=29]
+[ext_resource path="res://interface/common/ConfirmationDialog.tscn" type="PackedScene" id=30]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Background_OnOffBackground.png" type="Texture" id=31]
+[ext_resource path="res://assets/fonts/static/Fredoka-Regular.ttf" type="DynamicFontData" id=32]
+[ext_resource path="res://assets/image/lib/HourGlass/9.png" type="Texture" id=33]
+[ext_resource path="res://assets/image/lib/HourGlass/8.png" type="Texture" id=34]
+[ext_resource path="res://assets/image/lib/HourGlass/7.png" type="Texture" id=35]
+[ext_resource path="res://assets/image/lib/HourGlass/10.png" type="Texture" id=36]
+[ext_resource path="res://assets/image/lib/HourGlass/1.png" type="Texture" id=37]
+[ext_resource path="res://assets/image/lib/HourGlass/3.png" type="Texture" id=38]
+[ext_resource path="res://assets/image/lib/HourGlass/4.png" type="Texture" id=39]
+[ext_resource path="res://assets/image/lib/HourGlass/5.png" type="Texture" id=40]
+[ext_resource path="res://assets/image/lib/HourGlass/6.png" type="Texture" id=41]
+[ext_resource path="res://assets/image/lib/HourGlass/2.png" type="Texture" id=42]
+[ext_resource path="res://interface/common/SummaryContainer.tscn" type="PackedScene" id=43]
+[ext_resource path="res://interface/BackgroundUI.tscn" type="PackedScene" id=44]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Radio_Uncheck.png" type="Texture" id=45]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Radio_Check.png" type="Texture" id=46]
+
+[sub_resource type="SpriteFrames" id=1]
+animations = [ {
+"frames": [ ExtResource( 2 ), ExtResource( 4 ), ExtResource( 5 ), ExtResource( 3 ), ExtResource( 1 ) ],
+"loop": true,
+"name": "open",
+"speed": 5.0
+} ]
+
+[sub_resource type="SpriteFrames" id=11]
+animations = [ {
+"frames": [ ExtResource( 21 ), ExtResource( 19 ), ExtResource( 20 ), ExtResource( 18 ), ExtResource( 22 ), ExtResource( 14 ), ExtResource( 17 ), ExtResource( 15 ), ExtResource( 16 ) ],
+"loop": true,
+"name": "back",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 16 ), ExtResource( 27 ), ExtResource( 7 ), ExtResource( 10 ), ExtResource( 12 ), ExtResource( 9 ), ExtResource( 13 ), ExtResource( 11 ), ExtResource( 6 ), ExtResource( 8 ) ],
+"loop": true,
+"name": "next",
+"speed": 5.0
+} ]
+
+[sub_resource type="DynamicFont" id=15]
+size = 30
+font_data = ExtResource( 32 )
+
+[sub_resource type="SpriteFrames" id=13]
+animations = [ {
+"frames": [ ExtResource( 39 ), ExtResource( 40 ), ExtResource( 41 ), ExtResource( 35 ) ],
+"loop": true,
+"name": "drip",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 34 ), ExtResource( 33 ), ExtResource( 36 ) ],
+"loop": true,
+"name": "empty",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 37 ), ExtResource( 42 ), ExtResource( 38 ) ],
+"loop": true,
+"name": "start",
+"speed": 5.0
+} ]
+
+[sub_resource type="Animation" id=16]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("TimerContainer/hourglass:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ "start" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("TimerContainer/hourglass:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("TimerContainer/hourglass:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ true ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("TimerContainer/hourglass:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 0.3, 0.3 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("TimerContainer/hourglass:rotation_degrees")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.0 ]
+}
+
+[sub_resource type="Animation" id=17]
+resource_name = "drip"
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("TimerContainer/hourglass:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "drip" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("TimerContainer/hourglass:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.2, 0.4, 0.6 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2, 3 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("TimerContainer/hourglass:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.4, 0.9 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.3, 0.3 ), Vector2( 0.37, 0.37 ), Vector2( 0.3, 0.3 ) ]
+}
+
+[sub_resource type="Animation" id=18]
+resource_name = "empty"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("TimerContainer/hourglass:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "empty" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("TimerContainer/hourglass:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.2, 0.4 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("TimerContainer/hourglass:rotation_degrees")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0.6, 1.4 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 180.0 ]
+}
+
+[sub_resource type="Animation" id=19]
+resource_name = "start"
+tracks/0/type = "value"
+tracks/0/path = NodePath("TimerContainer/hourglass:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "start" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("TimerContainer/hourglass:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.2, 0.4 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("TimerContainer/hourglass:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=2]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("NinePatchRect/AnimatedSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("NinePatchRect/AnimatedSprite:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ "open" ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("NinePatchRect/ContentContainer:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ false ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("NinePatchRect/ContentContainer:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("NinePatchRect/AnimatedSprite:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ false ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("NinePatchRect/AnimatedSprite2:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ false ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("NinePatchRect/AnimatedSprite2:animation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ "next" ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("NinePatchRect/AnimatedSprite2:frame")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("NinePatchRect/TimerContainer:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ false ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("NinePatchRect/TimerContainer:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0.52549 ) ]
+}
+tracks/10/type = "value"
+tracks/10/path = NodePath("NinePatchRect/SummaryContainer:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ false ]
+}
+tracks/11/type = "value"
+tracks/11/path = NodePath("NinePatchRect/SummaryContainer:rect_scale")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/12/type = "value"
+tracks/12/path = NodePath("NinePatchRect/SummaryContainer:rect_position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 600, 60 ) ]
+}
+
+[sub_resource type="Animation" id=12]
+resource_name = "back"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("NinePatchRect/AnimatedSprite2:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "back" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("NinePatchRect/AnimatedSprite2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("NinePatchRect/AnimatedSprite:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("NinePatchRect/AnimatedSprite2:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2, 3, 4, 5, 6, 7, 8 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("NinePatchRect/ContentContainer:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 1, 1.2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=21]
+resource_name = "close"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("NinePatchRect/AnimatedSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.2, 0.4, 0.6, 0.8, 1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2, 3, 4 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("NinePatchRect/AnimatedSprite:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "open" ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("NinePatchRect/ContentContainer:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 1, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("NinePatchRect/ContentContainer:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 1.1, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("NinePatchRect/AnimatedSprite:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.2, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 1,
+"values": [ false, true, true ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("NinePatchRect/AnimatedSprite2:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 2 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, false ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("NinePatchRect/TimerContainer:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("NinePatchRect/TimerContainer:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 1, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0.654902 ) ]
+}
+
+[sub_resource type="Animation" id=10]
+resource_name = "next"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("NinePatchRect/AnimatedSprite:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("NinePatchRect/AnimatedSprite2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("NinePatchRect/AnimatedSprite2:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0.1 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "next" ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("NinePatchRect/AnimatedSprite2:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("NinePatchRect/ContentContainer:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("NinePatchRect/ContentContainer:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0, 1.1, 1.3 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "open"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("NinePatchRect/AnimatedSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.2, 0.4, 0.6, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 1,
+"values": [ 0, 1, 2, 3, 4 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("NinePatchRect/AnimatedSprite:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "open" ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("NinePatchRect/ContentContainer:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 1, 1.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("NinePatchRect/ContentContainer:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 1.1, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("NinePatchRect/AnimatedSprite:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("NinePatchRect/AnimatedSprite2:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("NinePatchRect/TimerContainer:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0, 1 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ false, true ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("NinePatchRect/TimerContainer:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 1, 1.5 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0.654902 ) ]
+}
+
+[sub_resource type="Animation" id=22]
+resource_name = "summary_show"
+tracks/0/type = "value"
+tracks/0/path = NodePath("NinePatchRect/SummaryContainer:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0.4 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("NinePatchRect/SummaryContainer:rect_scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0.4, 0.6, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ), Vector2( 1.1, 1.1 ), Vector2( 1, 1 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("NinePatchRect/SummaryContainer:rect_position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0.4, 0.6, 0.8 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 550, 90 ), Vector2( 530, 90 ), Vector2( 550, 90 ) ]
+}
+
+[sub_resource type="DynamicFont" id=5]
+size = 40
+use_filter = true
+font_data = ExtResource( 23 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 22
+use_filter = true
+font_data = ExtResource( 23 )
+
+[sub_resource type="Theme" id=23]
+CheckBox/icons/radio_unchecked = null
+
+[sub_resource type="DynamicFont" id=7]
+size = 15
+use_filter = true
+font_data = ExtResource( 23 )
+
+[sub_resource type="ButtonGroup" id=8]
+
+[sub_resource type="DynamicFont" id=20]
+size = 22
+use_filter = true
+font_data = ExtResource( 23 )
+
+[node name="Quiz" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 24 )
+
+[node name="BackgroundUI" parent="." instance=ExtResource( 44 )]
+stationary = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="NinePatchRect"]
+visible = false
+position = Vector2( 798, 334 )
+scale = Vector2( 1.9, 1.9 )
+frames = SubResource( 1 )
+animation = "open"
+
+[node name="AnimatedSprite2" type="AnimatedSprite" parent="NinePatchRect"]
+visible = false
+position = Vector2( 797.75, 334.875 )
+scale = Vector2( 2.55, 2.55 )
+frames = SubResource( 11 )
+animation = "next"
+
+[node name="TimerContainer" type="NinePatchRect" parent="NinePatchRect"]
+visible = false
+modulate = Color( 1, 1, 1, 0.52549 )
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -125.0
+margin_top = 28.0
+margin_right = 125.0
+margin_bottom = 98.0
+
+[node name="timerBg" type="TextureRect" parent="NinePatchRect/TimerContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 31 )
+expand = true
+
+[node name="lbltime" type="Label" parent="NinePatchRect/TimerContainer"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -43.0
+margin_top = 17.0
+margin_right = 98.0
+margin_bottom = 55.0
+custom_fonts/font = SubResource( 15 )
+text = "10:00"
+align = 1
+
+[node name="hourglass" type="AnimatedSprite" parent="NinePatchRect/TimerContainer"]
+position = Vector2( 73, 36 )
+scale = Vector2( 0.3, 0.3 )
+frames = SubResource( 13 )
+animation = "start"
+
+[node name="hourglass_animation" type="AnimationPlayer" parent="NinePatchRect/TimerContainer"]
+root_node = NodePath("../..")
+autoplay = "RESET"
+anims/RESET = SubResource( 16 )
+anims/drip = SubResource( 17 )
+anims/empty = SubResource( 18 )
+anims/start = SubResource( 19 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NinePatchRect"]
+root_node = NodePath("../..")
+autoplay = "open"
+reset_on_save = false
+anims/RESET = SubResource( 2 )
+anims/back = SubResource( 12 )
+anims/close = SubResource( 21 )
+anims/next = SubResource( 10 )
+anims/open = SubResource( 4 )
+anims/summary_show = SubResource( 22 )
+
+[node name="ContentContainer" type="NinePatchRect" parent="NinePatchRect"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -400.0
+margin_top = -210.0
+margin_right = 400.0
+margin_bottom = 210.0
+rect_pivot_offset = Vector2( -227, 61 )
+
+[node name="left" type="VBoxContainer" parent="NinePatchRect/ContentContainer"]
+margin_left = -29.0
+margin_right = 371.0
+margin_bottom = 500.0
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/ContentContainer/left"]
+margin_top = 225.0
+margin_right = 400.0
+margin_bottom = 274.0
+alignment = 1
+
+[node name="lblnumtxt" type="Label" parent="NinePatchRect/ContentContainer/left/HBoxContainer"]
+margin_left = 100.0
+margin_right = 271.0
+margin_bottom = 49.0
+size_flags_vertical = 1
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 5 )
+text = "Question "
+align = 1
+valign = 1
+
+[node name="lblnumber" type="Label" parent="NinePatchRect/ContentContainer/left/HBoxContainer"]
+margin_left = 275.0
+margin_right = 299.0
+margin_bottom = 49.0
+rect_pivot_offset = Vector2( 849, 103 )
+size_flags_vertical = 1
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 5 )
+text = "0"
+valign = 1
+
+[node name="right" type="VBoxContainer" parent="NinePatchRect/ContentContainer"]
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+margin_left = -373.0
+margin_top = -209.0
+margin_right = 17.0
+margin_bottom = 291.0
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/ContentContainer/right"]
+margin_right = 390.0
+margin_bottom = 50.0
+rect_min_size = Vector2( 0, 50 )
+
+[node name="lblquestion" type="Label" parent="NinePatchRect/ContentContainer/right"]
+margin_top = 54.0
+margin_right = 390.0
+margin_bottom = 82.0
+rect_min_size = Vector2( 340, 0 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 6 )
+text = "Question?"
+valign = 1
+autowrap = true
+
+[node name="MarginContainer2" type="MarginContainer" parent="NinePatchRect/ContentContainer/right"]
+margin_top = 86.0
+margin_right = 390.0
+margin_bottom = 106.0
+rect_min_size = Vector2( 0, 20 )
+
+[node name="OptionContainer" type="VBoxContainer" parent="NinePatchRect/ContentContainer/right"]
+margin_top = 110.0
+margin_right = 390.0
+margin_bottom = 282.0
+script = ExtResource( 28 )
+
+[node name="HBox1" type="HBoxContainer" parent="NinePatchRect/ContentContainer/right/OptionContainer"]
+margin_right = 390.0
+margin_bottom = 40.0
+
+[node name="Option1" type="CheckBox" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox1"]
+margin_right = 40.0
+margin_bottom = 40.0
+theme = SubResource( 23 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 7 )
+custom_icons/radio_checked = ExtResource( 46 )
+custom_icons/radio_unchecked = ExtResource( 45 )
+group = SubResource( 8 )
+expand_icon = true
+
+[node name="lbltext" type="Label" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox1"]
+margin_left = 44.0
+margin_top = 6.0
+margin_right = 390.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 20 )
+autowrap = true
+
+[node name="HBox2" type="HBoxContainer" parent="NinePatchRect/ContentContainer/right/OptionContainer"]
+margin_top = 44.0
+margin_right = 390.0
+margin_bottom = 84.0
+
+[node name="Option2" type="CheckBox" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox2"]
+margin_right = 40.0
+margin_bottom = 40.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 7 )
+custom_icons/radio_checked = ExtResource( 46 )
+custom_icons/radio_unchecked = ExtResource( 45 )
+group = SubResource( 8 )
+
+[node name="lbltext" type="Label" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox2"]
+margin_left = 44.0
+margin_top = 6.0
+margin_right = 390.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 20 )
+autowrap = true
+
+[node name="HBox3" type="HBoxContainer" parent="NinePatchRect/ContentContainer/right/OptionContainer"]
+margin_top = 88.0
+margin_right = 390.0
+margin_bottom = 128.0
+
+[node name="Option3" type="CheckBox" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox3"]
+margin_right = 40.0
+margin_bottom = 40.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 7 )
+custom_icons/radio_checked = ExtResource( 46 )
+custom_icons/radio_unchecked = ExtResource( 45 )
+group = SubResource( 8 )
+
+[node name="lbltext" type="Label" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox3"]
+margin_left = 44.0
+margin_top = 6.0
+margin_right = 390.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 20 )
+autowrap = true
+
+[node name="HBox4" type="HBoxContainer" parent="NinePatchRect/ContentContainer/right/OptionContainer"]
+margin_top = 132.0
+margin_right = 390.0
+margin_bottom = 172.0
+
+[node name="Option4" type="CheckBox" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox4"]
+margin_right = 40.0
+margin_bottom = 40.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 7 )
+custom_icons/radio_checked = ExtResource( 46 )
+custom_icons/radio_unchecked = ExtResource( 45 )
+group = SubResource( 8 )
+
+[node name="lbltext" type="Label" parent="NinePatchRect/ContentContainer/right/OptionContainer/HBox4"]
+margin_left = 44.0
+margin_top = 6.0
+margin_right = 390.0
+margin_bottom = 34.0
+size_flags_horizontal = 3
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 20 )
+autowrap = true
+
+[node name="btnback" type="TextureButton" parent="NinePatchRect/ContentContainer"]
+margin_left = -19.0
+margin_top = 415.0
+margin_right = 51.0
+margin_bottom = 475.0
+rect_min_size = Vector2( 40, 30 )
+texture_normal = ExtResource( 25 )
+expand = true
+
+[node name="btnnext" type="TextureButton" parent="NinePatchRect/ContentContainer"]
+margin_left = 750.0
+margin_top = 415.0
+margin_right = 820.0
+margin_bottom = 475.0
+rect_min_size = Vector2( 70, 60 )
+texture_normal = ExtResource( 26 )
+expand = true
+
+[node name="btncomplete" type="TextureButton" parent="NinePatchRect/ContentContainer"]
+visible = false
+modulate = Color( 0.184314, 0.87451, 0, 1 )
+margin_left = 750.0
+margin_top = 415.0
+margin_right = 820.0
+margin_bottom = 475.0
+rect_min_size = Vector2( 70, 60 )
+texture_normal = ExtResource( 29 )
+expand = true
+
+[node name="Timer" type="Timer" parent="NinePatchRect/ContentContainer"]
+autostart = true
+
+[node name="ConfirmationDialog" parent="NinePatchRect" instance=ExtResource( 30 )]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -800.0
+margin_top = -360.0
+margin_right = 800.0
+margin_bottom = 360.0
+
+[node name="SummaryContainer" parent="NinePatchRect" instance=ExtResource( 43 )]
+margin_left = -260.0
+margin_right = 240.0
+rect_scale = Vector2( 1.05, 1.05 )
+
+[connection signal="animation_finished" from="NinePatchRect/TimerContainer/hourglass_animation" to="." method="_on_hourglass_animation_animation_finished"]
+[connection signal="animation_finished" from="NinePatchRect/AnimationPlayer" to="." method="_on_AnimationPlayer_animation_finished"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/right/OptionContainer/HBox1/Option1" to="NinePatchRect/ContentContainer/right/OptionContainer" method="_on_Option1_pressed"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/right/OptionContainer/HBox2/Option2" to="NinePatchRect/ContentContainer/right/OptionContainer" method="_on_Option2_pressed"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/right/OptionContainer/HBox3/Option3" to="NinePatchRect/ContentContainer/right/OptionContainer" method="_on_Option3_pressed"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/right/OptionContainer/HBox4/Option4" to="NinePatchRect/ContentContainer/right/OptionContainer" method="_on_Option4_pressed"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/btnback" to="." method="_on_btnback_pressed"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/btnnext" to="." method="_on_btnnext_pressed"]
+[connection signal="pressed" from="NinePatchRect/ContentContainer/btncomplete" to="." method="_on_btncomplete_pressed"]
+[connection signal="timeout" from="NinePatchRect/ContentContainer/Timer" to="." method="_on_Timer_timeout"]

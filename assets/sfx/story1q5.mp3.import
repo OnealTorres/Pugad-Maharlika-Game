@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/story1q5.mp3-13bfb32ebfd3f3ee20052337a9874e3a.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/story1q5.mp3"
+dest_files=[ "res://.import/story1q5.mp3-13bfb32ebfd3f3ee20052337a9874e3a.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

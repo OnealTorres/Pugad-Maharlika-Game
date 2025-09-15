@@ -1,0 +1,63 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=3]
+
+[node name="Loag NPC" type="YSort"]
+
+[node name="CommonNPC" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1873, -3055 )
+type = "Tinguan Tribemen"
+mood = "Friendly"
+npc_face = "down"
+moving_duration = 0
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1729, -3587 )
+type = "Manong"
+mood = "Love"
+npc_face = "left side"
+moving_duration = 0
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1628, -3584 )
+type = "Manang"
+mood = "Friendly"
+npc_face = "right side"
+moving_duration = 0
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1277, -2961 )
+collision_layer = 2
+type = "Totoy"
+mood = "Cool"
+npc_face = "right side"
+
+[node name="CommonNPC5" parent="." instance=ExtResource( 3 )]
+position = Vector2( 1855, -2273 )
+collision_layer = 2
+collision_mask = 3
+mood = "Friendly"
+npc_face = "right side"
+
+[node name="CommonNPC6" parent="." instance=ExtResource( 3 )]
+position = Vector2( 635, -2140 )
+collision_layer = 2
+collision_mask = 3
+type = "Lola"
+mood = "Greedy"
+npc_face = "left side"
+moving_duration = 0
+
+[node name="CommonNPC7" parent="." instance=ExtResource( 3 )]
+pause_mode = 1
+physics_interpolation_mode = 1
+position = Vector2( 1511, -2961 )
+collision_layer = 2
+collision_mask = 2
+type = "Nene"
+mood = "Prideful"
+npc_face = "right side"
+
+[node name="Silang Force" parent="." instance=ExtResource( 2 )]
+position = Vector2( 1004, -3038 )

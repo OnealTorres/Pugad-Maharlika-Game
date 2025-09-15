@@ -1,0 +1,352 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=1]
+[ext_resource path="res://assets/image/diego-icon1.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/Bars/orange/Meter_bar.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/jungle pixel art.jpg" type="Texture" id=4]
+[ext_resource path="res://assets/image/lib/Other Frames Sample/Frame13.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/Perlas.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Mail.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_FLag.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Settings.png" type="Texture" id=9]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=10]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=11]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Square.png" type="Texture" id=12]
+[ext_resource path="res://assets/image/Battle AI.png" type="Texture" id=13]
+[ext_resource path="res://interface/Menu.gd" type="Script" id=14]
+[ext_resource path="res://assets/image/Gabriela AI.png" type="Texture" id=15]
+
+[sub_resource type="DynamicFont" id=1]
+size = 23
+outline_size = 1
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 10 )
+
+[node name="Menu" type="Control"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -800.0
+margin_top = -360.0
+margin_right = 800.0
+margin_bottom = 360.0
+script = ExtResource( 14 )
+
+[node name="bgimg" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 4 )
+expand = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NinePatchRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/VBoxContainer"]
+margin_right = 1600.0
+margin_bottom = 100.0
+
+[node name="btnprofile" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer"]
+margin_right = 400.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 400, 100 )
+
+[node name="frame" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile"]
+self_modulate = Color( 1, 0.643137, 0.286275, 1 )
+anchor_top = 0.5
+anchor_bottom = 0.5
+margin_left = 7.0
+margin_top = -41.0
+margin_right = 57.0
+rect_min_size = Vector2( 80, 80 )
+texture = ExtResource( 5 )
+expand = true
+
+[node name="image" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile/frame"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -32.5
+margin_top = -32.5
+margin_right = 32.5
+margin_bottom = 32.5
+rect_min_size = Vector2( 65, 65 )
+rect_pivot_offset = Vector2( 1, 0 )
+texture = ExtResource( 2 )
+expand = true
+stretch_mode = 7
+
+[node name="name&currency banner" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile"]
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+margin_left = -315.0
+margin_top = -50.0
+margin_bottom = 55.0
+rect_min_size = Vector2( 300, 114 )
+texture = ExtResource( 3 )
+expand = true
+
+[node name="lblname" type="Label" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile/name&currency banner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -150.0
+margin_top = -34.0
+margin_right = 150.0
+margin_bottom = 12.5
+rect_min_size = Vector2( 300, 20 )
+theme = ExtResource( 1 )
+text = "Player Name"
+align = 1
+valign = 1
+autowrap = true
+
+[node name="btncurrecy" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile/name&currency banner"]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -180.0
+margin_top = -30.0
+rect_min_size = Vector2( 180, 30 )
+
+[node name="perlasicon" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile/name&currency banner/btncurrecy"]
+anchor_top = 0.5
+anchor_bottom = 0.5
+margin_left = 20.0
+margin_top = -10.0
+margin_right = 20.0
+margin_bottom = 10.0
+rect_min_size = Vector2( 20, 20 )
+texture = ExtResource( 6 )
+expand = true
+
+[node name="lblperlas" type="Label" parent="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile/name&currency banner/btncurrecy"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -50.0
+margin_top = -15.5
+margin_right = 50.0
+margin_bottom = 15.5
+rect_min_size = Vector2( 100, 30 )
+theme = ExtResource( 1 )
+text = "1000"
+align = 1
+valign = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/VBoxContainer/HBoxContainer"]
+margin_left = 404.0
+margin_right = 1204.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 800, 0 )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="NinePatchRect/VBoxContainer/HBoxContainer"]
+margin_left = 1208.0
+margin_right = 1516.0
+margin_bottom = 100.0
+
+[node name="btnnotification" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer"]
+margin_right = 100.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 100, 50 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer/btnnotification"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -30.0
+margin_top = -25.0
+margin_right = 30.0
+margin_bottom = 25.0
+rect_min_size = Vector2( 60, 50 )
+texture = ExtResource( 7 )
+expand = true
+
+[node name="btnfeedback" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer"]
+show_behind_parent = true
+margin_left = 104.0
+margin_right = 204.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 100, 100 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer/btnfeedback"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -25.0
+margin_top = -25.0
+margin_right = 25.0
+margin_bottom = 25.0
+rect_min_size = Vector2( 50, 50 )
+texture = ExtResource( 8 )
+expand = true
+
+[node name="btnsettings" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer"]
+margin_left = 208.0
+margin_right = 308.0
+margin_bottom = 100.0
+rect_min_size = Vector2( 100, 100 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer/btnsettings"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -25.0
+margin_top = -25.0
+margin_right = 25.0
+margin_bottom = 25.0
+rect_min_size = Vector2( 50, 50 )
+texture = ExtResource( 9 )
+expand = true
+stretch_mode = 6
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="NinePatchRect/VBoxContainer"]
+margin_top = 104.0
+margin_right = 1600.0
+margin_bottom = 604.0
+alignment = 1
+
+[node name="btnstory" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer2"]
+margin_left = 446.0
+margin_right = 746.0
+margin_bottom = 500.0
+rect_min_size = Vector2( 300, 500 )
+
+[node name="box" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnstory"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -150.0
+margin_right = 150.0
+margin_bottom = 300.0
+rect_min_size = Vector2( 300, 480 )
+texture = ExtResource( 12 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnstory/box"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -140.0
+margin_top = -225.0
+margin_right = 140.0
+margin_bottom = 225.0
+rect_min_size = Vector2( 280, 450 )
+texture = ExtResource( 13 )
+expand = true
+
+[node name="banner" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnstory"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -100.0
+margin_top = -80.0
+margin_right = 100.0
+rect_min_size = Vector2( 200, 80 )
+texture = ExtResource( 11 )
+expand = true
+
+[node name="Label" type="Label" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnstory/banner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -65.0
+margin_top = -18.5
+margin_right = 65.0
+margin_bottom = 18.5
+rect_min_size = Vector2( 130, 30 )
+custom_fonts/font = SubResource( 1 )
+text = "Kuwento"
+align = 1
+valign = 3
+autowrap = true
+clip_text = true
+uppercase = true
+
+[node name="MarginContainer" type="MarginContainer" parent="NinePatchRect/VBoxContainer/HBoxContainer2"]
+margin_left = 750.0
+margin_right = 850.0
+margin_bottom = 500.0
+rect_min_size = Vector2( 100, 0 )
+
+[node name="btnarcade" type="TextureButton" parent="NinePatchRect/VBoxContainer/HBoxContainer2"]
+margin_left = 854.0
+margin_right = 1154.0
+margin_bottom = 500.0
+rect_min_size = Vector2( 300, 500 )
+
+[node name="box" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnarcade"]
+modulate = Color( 0.976471, 0.956863, 0.909804, 1 )
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -150.0
+margin_right = 150.0
+margin_bottom = 300.0
+rect_min_size = Vector2( 300, 480 )
+texture = ExtResource( 12 )
+expand = true
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnarcade/box"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -140.0
+margin_top = -225.0
+margin_right = 140.0
+margin_bottom = 225.0
+rect_min_size = Vector2( 280, 450 )
+texture = ExtResource( 15 )
+expand = true
+
+[node name="banner" type="TextureRect" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnarcade"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -100.0
+margin_top = -80.0
+margin_right = 100.0
+rect_min_size = Vector2( 200, 80 )
+texture = ExtResource( 11 )
+expand = true
+
+[node name="Label" type="Label" parent="NinePatchRect/VBoxContainer/HBoxContainer2/btnarcade/banner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -45.0
+margin_top = -22.0
+margin_right = 45.0
+margin_bottom = 15.0
+rect_min_size = Vector2( 90, 30 )
+custom_colors/font_color = Color( 1, 0.988235, 0.988235, 1 )
+custom_fonts/font = SubResource( 1 )
+text = "ARCADE"
+align = 1
+valign = 3
+autowrap = true
+clip_text = true
+
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile" to="." method="_on_btnprofile_pressed"]
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/HBoxContainer/btnprofile/name&currency banner/btncurrecy" to="." method="_on_btn_currecy_pressed"]
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/HBoxContainer/HBoxContainer/btnnotification" to="." method="_on_btnnotification_pressed"]
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/HBoxContainer2/btnstory" to="." method="_on_btnstory_pressed"]
+[connection signal="pressed" from="NinePatchRect/VBoxContainer/HBoxContainer2/btnarcade" to="." method="_on_btnarcade_pressed"]

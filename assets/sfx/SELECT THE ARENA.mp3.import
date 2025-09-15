@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/SELECT THE ARENA.mp3-6f925b2983e56abf19cf191089c1b9fe.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/SELECT THE ARENA.mp3"
+dest_files=[ "res://.import/SELECT THE ARENA.mp3-6f925b2983e56abf19cf191089c1b9fe.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

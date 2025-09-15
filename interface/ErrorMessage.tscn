@@ -1,0 +1,108 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://assets/themes/uitheme.tres" type="Theme" id=1]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Round.png" type="Texture" id=2]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=3]
+[ext_resource path="res://interface/ErrorMessage.gd" type="Script" id=4]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=5]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Orange_Rounded.png" type="Texture" id=7]
+
+[sub_resource type="DynamicFont" id=1]
+size = 25
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 5 )
+
+[node name="ErrorMessage" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 4 )
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -202.0
+margin_top = -220.5
+margin_right = 202.0
+margin_bottom = 29.5
+rect_min_size = Vector2( 404, 250 )
+texture = ExtResource( 7 )
+
+[node name="TextureRect" type="TextureRect" parent="NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -125.0
+margin_top = -30.0
+margin_right = 125.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 250, 60 )
+texture = ExtResource( 6 )
+expand = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="NinePatchRect"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 404, 0 )
+rect_pivot_offset = Vector2( -488, 45.5 )
+
+[node name="lbltitle" type="Label" parent="NinePatchRect/NinePatchRect"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -95.5
+margin_top = -12.0
+margin_right = 95.5
+margin_bottom = 19.0
+size_flags_horizontal = 4
+custom_fonts/font = SubResource( 1 )
+text = "Error Found!"
+align = 1
+valign = 1
+
+[node name="lblerrormsg" type="Label" parent="NinePatchRect/NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -81.0
+margin_top = -54.5
+margin_right = 119.0
+margin_bottom = -24.5
+rect_min_size = Vector2( 200, 0 )
+theme = ExtResource( 1 )
+text = "(Error Message)"
+autowrap = true
+
+[node name="btnclose" type="TextureButton" parent="NinePatchRect/NinePatchRect"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -50.0
+margin_top = -74.0
+margin_right = 50.0
+margin_bottom = -24.0
+rect_min_size = Vector2( 100, 50 )
+size_flags_horizontal = 4
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 2 )
+expand = true
+
+[node name="txtclose" type="Label" parent="NinePatchRect/NinePatchRect/btnclose"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -84.0
+margin_top = -15.5
+margin_right = 86.0
+margin_bottom = 14.5
+rect_scale = Vector2( 1, 0.994027 )
+size_flags_vertical = 0
+theme = ExtResource( 1 )
+text = "Close"
+align = 1
+valign = 1
+
+[connection signal="pressed" from="NinePatchRect/NinePatchRect/btnclose" to="." method="_on_btnclose_pressed"]

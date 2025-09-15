@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://npc/story/DonDiegoAldais.tscn" type="PackedScene" id=1]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=2]
+
+
+[node name="Quest 5 Inside" type="YSort"]
+script = ExtResource( 2 )
+stage = "stage6"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( 453, -257 )
+
+[node name="Don Diego Aldais" parent="." instance=ExtResource( 1 )]
+position = Vector2( 442, -309 )
+is_fight = false
+
+[editable path="Don Diego Aldais"]

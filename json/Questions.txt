@@ -1,0 +1,377 @@
+{
+  "story1": {
+"1": {
+      "question": "Where did Diego Silang decisively defeat Bishop Ustariz's forces?",
+      "answer": "Santo Domingo",
+      "choices": ["Santo Domingo", "Vigan", "Bantay", "Laoag"]
+    },
+    "2": {
+      "question": "What action did Diego Silang take against the clergy and principalia in Laoag?",
+      "answer": "Held them for ransom",
+      "choices": ["Held them for ransom", "Released them", "Executed them", "Sent them to Manila"]
+    },
+    "3": {
+      "question": "Who sent supplies and brass cannons to Diego Silang during the Battle for Vigan?",
+      "answer": "Captain Brereton",
+      "choices": ["Captain Brereton", "Bishop Ustariz", "Don Diego Aldais", "Miguel Vicos"]
+    },
+    "4": {
+      "question": "What was captured by Silang's forces during the Siege of Bantay?",
+      "answer": "Arms, supplies, and banners",
+      "choices": [
+        "Arms, supplies, and banners",
+        "Clergy members",
+        "Cavalry horses",
+        "Gold and silver"
+      ]
+    },
+    "5": {
+      "question": "What did Silang allow the clergy to do during the Siege of Bantay?",
+      "answer": "Receive visitors and supplies",
+      "choices": [
+        "Receive visitors and supplies",
+        "Escape to Manila",
+        "Hold secret meetings",
+        "Recruit new troops"
+      ]
+    },
+    "6": {
+      "question": "Who betrayed Diego Silang and assassinated him?",
+      "answer": "Miguel Vicos",
+      "choices": ["Miguel Vicos", "Captain Becbec", "Bishop Ustariz", "Don Diego Aldais"]
+    },
+    "7": {
+      "question": "What mistake did Diego Silang make regarding his captives during the Battle for Vigan?",
+      "answer": "He did not send them to Manila",
+      "choices": [
+        "He did not send them to Manila",
+        "He executed them",
+        "He released them too early",
+        "He allowed them to escape"
+      ]
+    },
+    "8": {
+      "question": "What location served as a fortified refuge for Bishop Ustariz during the Battle for Vigan?",
+      "answer": "Convent of Bantay",
+      "choices": ["Convent of Bantay", "Vigan Cathedral", "Fort Ilocos", "Santa Lucia"]
+    },
+    "9": {
+      "question": "What key role did Lieutenant Flores play during the Battle for Vigan?",
+      "answer": "Infiltrated Vigan",
+      "choices": [
+        "Infiltrated Vigan",
+        "Led the cavalry charge",
+        "Betrayed Silang",
+        "Negotiated with the Spanish"
+      ]
+    },
+    "10": {
+      "question": "What reward was offered for Diego Silang's capture by Anda?",
+      "answer": "A large sum of money",
+      "choices": [
+        "A large sum of money",
+        "Amnesty for rebels",
+        "Land in Manila",
+        "A military promotion"
+      ]
+    },
+    "11": {
+      "question": "In 'The First Engagement,' what forces did Silang primarily defeat?",
+      "answer": "Filipino Elites",
+      "choices": [
+        "Filipino Elites",
+        "Spanish Priests",
+        "Fishermen",
+        "Town Persons"
+      ]
+    },
+    "12": {
+      "question": "What was the main goal of 'Ransoming the Clergy'?",
+      "answer": "Capture and ransom the clergy and principalia",
+      "choices": [
+        "Capture and ransom the clergy and principalia",
+        "Free the captives",
+        "Destroy the convent",
+        "Recruit Spanish soldiers"
+      ]
+    },
+    "13": {
+      "question": "What key battle objective was accomplished in 'The Battle for Vigan'?",
+      "answer": "Capture Vigan",
+      "choices": [
+        "Capture Vigan",
+        "Destroy Bantay Convent",
+        "Defeat Anda",
+        "Ransom the clergy"
+      ]
+    },
+    "14": {
+      "question": "Who was the enemy in 'Stabilization of Ilocos'?",
+      "answer": "Don Diego Aldais",
+      "choices": [
+        "Don Diego Aldais",
+        "Captain Brereton",
+        "Miguel Vicos",
+        "Bishop Ustariz"
+      ]
+    },
+    "15": {
+      "question": "What was the main challenge in 'The Siege of Bantay'?",
+      "answer": "Capture the fortified convent",
+      "choices": [
+        "Capture the fortified convent",
+        "Rebuild the army",
+        "Negotiate with Anda",
+        "Recruit more allies"
+      ]
+    },
+    "16": {
+      "question": "Who joined Miguel Vicos in the assassination of Diego Silang?",
+      "answer": "Captain Pedro Becbec",
+      "choices": [
+        "Captain Pedro Becbec",
+        "Bishop Ustariz",
+        "Sebastian Andaya",
+        "Don Diego Aldais"
+      ]
+    },
+    "17": {
+      "question": "Where was the Missing Messenger last seen in 'Stabilization of Ilocos'?",
+      "answer": "Santa Lucia",
+      "choices": ["Santa Lucia", "Bantay", "Vigan", "Santo Domingo"]
+    },
+    "18": {
+      "question": "Who raised a loyalist army to confront Diego Silang near Santo Domingo?",
+      "answer": "Bishop Ustariz",
+      "choices": [
+        "Bishop Ustariz",
+        "Captain Brereton",
+        "Don Diego Aldais",
+        "Captain Cristobal"
+      ]
+    },
+    "19": {
+      "question": "What motivated Miguel Vicos to assassinate Diego Silang?",
+      "answer": "Pressure from the clergy",
+      "choices": [
+        "Pressure from the clergy",
+        "A personal grudge",
+        "Loyalty to Anda",
+        "Jealousy of Gabriela Silang"
+      ]
+    },
+    "20": {
+      "question": "How did Diego Silang respond to Zaballa's surrender in San Esteban?",
+      "answer": "Spared his life",
+      "choices": [
+        "Spared his life",
+        "Executed him",
+        "Imprisoned him",
+        "Sent him to Anda"
+      ]
+    },
+        "21": {
+      "question": "What was the fortified convent in Bantay used for during the siege?",
+      "answer": "A refuge for the Bishop and his followers",
+      "choices": [
+        "A refuge for the Bishop and his followers",
+        "A storage for weapons",
+        "A treasury for ransoms",
+        "A recruiting station for Silang's forces"
+      ]
+    },
+    "22": {
+      "question": "What did Diego Silang demand from the clergy and principalia in Laoag?",
+      "answer": "Ransoms",
+      "choices": [
+        "Ransoms",
+        "Weapons",
+        "Recruitment support",
+        "Food supplies"
+      ]
+    },
+    "23": {
+      "question": "Who betrayed Diego Silang under the clergy's influence?",
+      "answer": "Miguel Vicos",
+      "choices": [
+        "Miguel Vicos",
+        "Pedro Becbec",
+        "Sebastian Andaya",
+        "Don Diego Aldais"
+      ]
+    },
+    "24": {
+      "question": "Which English governor appointed Silang as governor of Ilocos?",
+      "answer": "Captain Brereton",
+      "choices": [
+        "Captain Brereton",
+        "Bishop Ustariz",
+        "Captain Cristobal",
+        "Anda"
+      ]
+    },
+    "25": {
+      "question": "What city did Diego Silang capture after the Battle for Vigan?",
+      "answer": "Vigan",
+      "choices": [
+        "Vigan",
+        "Bantay",
+        "Santa Lucia",
+        "Santo Domingo"
+      ]
+    },
+    "26": {
+      "question": "Why did the holding of ransoms by Silang inflame the Ilocanos of the north?",
+      "answer": "They were angered by the targeting of clergy and principalia",
+      "choices": [
+        "They were angered by the targeting of clergy and principalia",
+        "They did not receive their share of the funds",
+        "They opposed Silang's rebellion",
+        "They were allied with the Spanish forces"
+      ]
+    },
+    "27": {
+      "question": "What advice did Captain Brereton give Silang in their alliance?",
+      "answer": "Send captured Spaniards and clergy to Manila",
+      "choices": [
+        "Send captured Spaniards and clergy to Manila",
+        "Capture the fortified convent of Bantay",
+        "Recruit more troops from Laoag",
+        "Attack Vigan immediately"
+      ]
+    },
+    "28": {
+      "question": "What happened to Diego Silang after he was shot by Miguel Vicos?",
+      "answer": "He died in Gabriela Silang's arms",
+      "choices": [
+        "He died in Gabriela Silang's arms",
+        "He was taken captive by the clergy",
+        "He escaped to another province",
+        "He continued to lead his forces"
+      ]
+    },
+    "29": {
+      "question": "What did the Bishop and his followers do after Silang entered Vigan?",
+      "answer": "They escaped to the fortified convent of Bantay",
+      "choices": [
+        "They escaped to the fortified convent of Bantay",
+        "They surrendered to Silang",
+        "They rallied more forces",
+        "They fled to Manila"
+      ]
+    },
+    "30": {
+      "question": "What reward did Anda offer for Diego Silang’s capture?",
+      "answer": "A significant bounty",
+      "choices": [
+        "A significant bounty",
+        "An alliance with Spanish forces",
+        "A pardon for all rebels",
+        "Land grants for the loyalists"
+      ]
+    },
+    "31": {
+      "question": "In which location was a messenger last seen during the 'Stabilization of Ilocos' quest?",
+      "answer": "Santa Lucia",
+      "choices": [
+        "Santa Lucia",
+        "Bantay",
+        "Santo Domingo",
+        "Vigan"
+      ]
+    },
+    "32": {
+      "question": "What mistake did Silang make regarding the captives sent to Manila?",
+      "answer": "He did not send them to Manila",
+      "choices": [
+        "He did not send them to Manila",
+        "He sent them without ransom",
+        "He executed them before sending",
+        "He allowed them to escape"
+      ]
+    },
+    "33": {
+      "question": "Who was responsible for issuing an interdiction letter against Diego Silang?",
+      "answer": "Anda",
+      "choices": [
+        "Anda",
+        "Captain Brereton",
+        "Don Diego Aldais",
+        "Bishop Ustariz"
+      ]
+    },
+    "34": {
+      "question": "What was Miguel Vicos's emotional state when first asked to assassinate Silang?",
+      "answer": "Horrified",
+      "choices": [
+        "Horrified",
+        "Excited",
+        "Indifferent",
+        "Reluctant but willing"
+      ]
+    },
+    "35": {
+      "question": "What action led to Don Diego Aldais's capture by Silang’s forces?",
+      "answer": "Carrying an interdiction letter from Anda",
+      "choices": [
+        "Carrying an interdiction letter from Anda",
+        "Attempting to recruit troops",
+        "Hiding supplies for the Spanish",
+        "Surrendering at San Esteban"
+      ]
+    },
+    "36": {
+      "question": "What did Silang prioritize for his best soldiers after the Siege of Bantay?",
+      "answer": "Equipping and instructing them",
+      "choices": [
+        "Equipping and instructing them",
+        "Sending them to Manila",
+        "Using them to collect ransoms",
+        "Assigning them as messengers"
+      ]
+    },
+    "37": {
+      "question": "Who infiltrated Vigan and caused panic among the loyalist troops?",
+      "answer": "Silang's lieutenant, Flores",
+      "choices": [
+        "Silang's lieutenant, Flores",
+        "Pedro Becbec",
+        "Sebastian Andaya",
+        "Don Diego Aldais"
+      ]
+    },
+    "38": {
+      "question": "What caused the loyalist forces to flee during the Battle for Vigan?",
+      "answer": "Panic after Flores infiltrated the city",
+      "choices": [
+        "Panic after Flores infiltrated the city",
+        "Heavy losses in combat",
+        "The arrival of British reinforcements",
+        "A lack of supplies"
+      ]
+    },
+    "39": {
+      "question": "What did Silang’s forces capture during the Siege of Bantay?",
+      "answer": "Arms, supplies, and banners",
+      "choices": [
+        "Arms, supplies, and banners",
+        "Gold, food, and letters",
+        "Recruits, weapons, and horses",
+        "Ransom funds, documents, and ships"
+      ]
+    },
+    "40": {
+      "question": "What major event occurred on May 28, 1763?",
+      "answer": "Silang was assassinated by Miguel Vicos",
+      "choices": [
+        "Silang was assassinated by Miguel Vicos",
+        "The Siege of Bantay ended",
+        "The Battle for Vigan began",
+        "Silang declared Ilocos independent"
+      ]
+    }
+  },
+  "story2": {
+    "1": { "question": "", "answer": "" }
+  }
+}

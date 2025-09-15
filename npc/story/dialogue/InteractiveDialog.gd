@@ -1,0 +1,18 @@
+extends Control
+
+
+# Declare member variables here. Examples:
+# var a = 2
+# var b = "text"
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	visible = false
+
+
+func _pop_up():
+	$AnimationPlayer.play("pop up")
+
+func _pop_out():
+	$AnimationPlayer.play("pop out")

@@ -1,0 +1,35 @@
+[gd_scene format=2]
+
+[node name="Positions" type="Node2D"]
+
+[node name="Santo Domingo" type="Position2D" parent="."]
+position = Vector2( 27, -202 )
+scale = Vector2( 1.2, 1.2 )
+
+[node name="Laoag" type="Position2D" parent="."]
+position = Vector2( 1433, -2917 )
+scale = Vector2( 1.2, 1.2 )
+
+[node name="Cabugao" type="Position2D" parent="."]
+position = Vector2( 4132, -207 )
+
+[node name="Vigan" type="Position2D" parent="."]
+position = Vector2( 673, 3903 )
+
+[node name="Bantay" type="Position2D" parent="."]
+position = Vector2( 4126, 2881 )
+
+[node name="Santa" type="Position2D" parent="."]
+position = Vector2( 5145, 6746 )
+
+[node name="San Esteban" type="Position2D" parent="."]
+position = Vector2( 6767, 9828 )
+
+[node name="Pidigan" type="Position2D" parent="."]
+position = Vector2( 9373, 7005 )
+
+[node name="Santa Lucia" type="Position2D" parent="."]
+position = Vector2( 10135, 10053 )
+
+[node name="Tinguian Mountains" type="Position2D" parent="."]
+position = Vector2( 12553, 6997 )

@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/BecbecFollower.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=5]
+
+[node name="Vigan NPC" type="YSort"]
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 5 )]
+position = Vector2( 326, 3291 )
+type = "Manang"
+
+[node name="Principalia" parent="." instance=ExtResource( 3 )]
+position = Vector2( 2485, 3807 )
+
+[node name="CommonNPC" parent="." instance=ExtResource( 5 )]
+position = Vector2( 217, 3214 )
+type = "Manong"
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 5 )]
+position = Vector2( 501, 3169 )
+type = "Lola"
+moving_duration = 0
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 5 )]
+position = Vector2( 2335, 3253 )
+
+[node name="CommonNPC8" parent="." instance=ExtResource( 5 )]
+position = Vector2( 2272, 3886 )
+type = "Totoy2"
+
+[node name="CommonNPC9" parent="." instance=ExtResource( 5 )]
+position = Vector2( 1503, 4599 )
+type = "Manang"
+
+[node name="Vigan Guardia" parent="." instance=ExtResource( 2 )]
+position = Vector2( 2192, 4553 )
+
+[node name="Vigan Guardia2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 2123, 4551 )

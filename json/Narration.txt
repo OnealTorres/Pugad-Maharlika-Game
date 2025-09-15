@@ -1,0 +1,54 @@
+{
+  "story1": {
+    "1": {
+      "title": "The First Engagement",
+      "text": "Diego Silang found himself reluctantly thrust into leadership due to the reactionary policies of the clergy and government. As he emerged as the leader of the kailanes, the mestizos denounced him to the authorities, making him a marked man. Bishop Ustariz raised a loyalist force from Vigan, Santa Catalina, San Vicente, and Bantay, which boasted a fortified stone convent and massive masonry church. These forces were sent to crush Silang. Near Santo Domingo, about ten miles from Vigan, Silang decisively defeated this army. The Spanish historians accused Silang of treachery, claiming he attacked during a parley, but this was likely an attempt to cover the cowardice of the Bishop's forces."
+    },
+    "2": {
+      "title": "Ransoming the Clergy",
+      "text": "Following his victory, Bishop Ustariz sought reinforcements from Laoag, where parish priests were recruiting troops. Silang sent irregulars along the coast to capture clergy and the principalia, holding them for ransoms. These funds were collected by a treasurer, and active recruiting bolstered Silang's forces. However, the holding of ransoms inflamed the Ilocanos of the north, particularly in Laoag, leading to future conflicts as Botargas and Captain Cristobal of Paoay turned against Silang."
+    },
+    "3": {
+      "title": "The Battle for Vigan",
+      "text": "Captain Brereton, the English naval governor of Cavite, sent Silang a letter appointing him governor of Ilocos for the British, along with supplies and brass cannon. He advised Silang to send captured Spaniards and clergy to Manila and seize their estates to equip his army. Silang accepted the alliance but did not send the captives to Manila, a mistake that would cost him. Loyalist forces from the north joined those in Vigan, they marched out of Vigan to confront Silang. Initially, Silang's forces wavered, but he rallied them, replacing cowardly officers with trustworthy leaders. His lieutenant, Flores, infiltrated Vigan, causing the loyalist troops to panic and flee. Silang entered the city victoriously, while the Bishop and his followers escaped to the fortified convent of Bantay, where Silang besieged them."
+    },
+    "4": {
+      "title": "The Siege of Bantay",
+      "text": "Silang's victory in Vigan led to a siege on the fortified convent of Bantay, where the Bishop and his followers had taken refuge. Silang besieged the convent with his growing force, capturing arms, supplies, and banners from the defeated royal forces. The remnants of the loyalists fled, spreading news of their defeat, which caused many parishes to rally under Silang's banner. The convent of Bantay surrendered to Silang, but he allowed the Spaniards and clergy there the freedom to receive visitors and supplies, leading to further plotting against him. Silang’s forces grew, and he appointed officers to equip and instruct the best soldiers, anticipating the real struggle ahead."
+    },
+    "5": {
+      "title": "Stabilization of Ilocos",
+      "text": "As Silang's forces increased, the Spanish authorities, including Anda in Bulacan, sought to eliminate him. Anda offered a reward for Silang’s capture and commissioned clergy to excommunicate him. Don Diego Aldais, a mestizo, was captured by Silang’s forces while carrying an interdiction letter from Anda. Meanwhile, Zaballa, a provocateur, was besieged in San Esteban and attempted to surrender to Silang, who spared his life despite the protest of his followers. Life in Ilocos began to stabilize under Silang’s rule, with no major reprisals or robberies occurring during his tenure. However, the convent of Bantay became a hotbed of conspiracy."
+    },
+    "6": {
+      "title": "The Plot and Assassination",
+      "text": "Miguel Vicos, once a close friend of Silang, was summoned to the convent in Bantay by Bishop Ustariz and persuaded by the friars to assassinate Silang. Initially horrified, Vicos eventually agreed after being reminded of the favors he had received from the Church and Spain. He confessed, took Holy Communion, and received the episcopal blessing before setting out on his mission. On May 28, 1763, Vicos and Captain Pedro Becbec entered Silang’s camp under the pretext of urgent business. They found Silang inspecting cannon mounts and, during their conversation, Vicos shot Silang in the back. Silang fell, calling out to his wife Gabriela before dying in her arms."
+    }
+  },
+  "story2": {
+    "1": {
+      "title": "Escape the Attack",
+      "text": "Gabriela, having escaped assassination, swore to avenge the death of her husband. Rallying troops under the leadership of Nicolas Cariño and other trusted aides of Diego, she withdrew to Pidigan, Abra, her mother's town, in search of support from Tinguian mountain warriors."
+    },
+    "2": {
+      "title": "Surprise Attack in Santa",
+      "text": "Gabriela, was able to organize a force that made a dramatic surprise attack against Becbec and his followers in the town of Santa, putting her enemies to flight. Then she joined with Cariño's forces in the town of Cabugao, where a fortress for the revolutionary army was established."
+    },
+    "3": {
+      "title": "Defense of Cabugao",
+      "text": "The Spaniards soon had a force of 6,000 organized for a counterattack. In a battle employing firearms and bows and arrows, both sides fought with daring, but the Tinguian mountain warriors, unaccustomed to fighting in the plains, were scattered by the firefight, Cariño was hit by musketfire, and the revolutionary army had to retreat to the hills of Abra. On July 11, 1763, the Spaniards marched in victory back into Vigan."
+    },
+    "4": {
+      "title": "Battle of Vigan",
+      "text": "Gabriela reorganized a Tinguian force of 2,000 men, combined with the remnants of Cariño's defeated force, and headed toward Vigan, but the military advance did not remain secret for long.Father Millan commanded 300 archers to attack the flanks of Gabriela's troops while his main force waited in the town square. In the suburb of Bantay, Gabriela's army set fire to the houses of the town's elites and principales before advancing on the walled town. While enemy archers rained arrows on her army's flanks, her forces were hit from the front by cannon balls and musket fire, and the terrified survivors fled back to their camp in Abra."
+    },
+    "5": {
+      "title": "Final Stand in Abra",
+      "text": "Gabriela had no time to regroup her troops. On September 20, 1763, a Spanish force, led by Manuel Arza y Urrutia, pushed into the Abra hinterlands in search of her camp, offering rewards to other warrior tribes in the Cordilleras. After a prolonged pursuit through the mountains, Gabriela and 90 of her followers were captured."
+    },
+    "6": {
+      "title": "Gabriela's Capture and Execution",
+      "text": "She was returned to Vigan, where she suffered humiliation and psychological torture, forced to witness the flogging of hundreds of her suspected followers and the hanging of 90 more, before she herself climbed the scaffold to her execution. Her period of leadership had been brief, but her martyrdom and courage made her a lasting example to women of the Philippines."
+    }
+  }
+}

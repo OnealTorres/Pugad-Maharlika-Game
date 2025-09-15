@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/Horse_paint_brown_brownsaddled_smallsaddle_rearing.png-fe4dd4dccd53f9feff58a377d328892a.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://assets/image/Background Image/Stage BG/Horses/Full_Pack/Horse_Sprite_Rearing_Asset/Only_Horse/Horses_equiped_smallsaddle/Horse_paint_brown_brownsaddled_smallsaddle_rearing.png"
+dest_files=[ "res://.import/Horse_paint_brown_brownsaddled_smallsaddle_rearing.png-fe4dd4dccd53f9feff58a377d328892a.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0

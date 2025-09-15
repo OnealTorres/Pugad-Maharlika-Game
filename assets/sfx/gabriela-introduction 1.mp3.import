@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/gabriela-introduction 1.mp3-d13376f0b93ca6c43712ae6cb4cd1970.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/gabriela-introduction 1.mp3"
+dest_files=[ "res://.import/gabriela-introduction 1.mp3-d13376f0b93ca6c43712ae6cb4cd1970.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

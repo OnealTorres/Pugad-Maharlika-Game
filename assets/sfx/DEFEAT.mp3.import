@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/DEFEAT.mp3-938ff5586aec80e97b2745bd8d9aa294.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/DEFEAT.mp3"
+dest_files=[ "res://.import/DEFEAT.mp3-938ff5586aec80e97b2745bd8d9aa294.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

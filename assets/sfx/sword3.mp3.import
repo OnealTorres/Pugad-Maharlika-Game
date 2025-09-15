@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/sword3.mp3-cac9cec91690f80326b1630c796a53a8.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/sword3.mp3"
+dest_files=[ "res://.import/sword3.mp3-cac9cec91690f80326b1630c796a53a8.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

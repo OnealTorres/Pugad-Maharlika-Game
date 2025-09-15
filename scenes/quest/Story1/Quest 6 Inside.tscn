@@ -1,0 +1,70 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://npc/story/LtFlores.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/SebastianAndaya.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/PedroBecbec.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/MiguelVicos.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=6]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=7]
+[ext_resource path="res://npc/story/GabrielaSilang.tscn" type="PackedScene" id=8]
+
+
+[node name="Quest 6 Inside" type="YSort"]
+script = ExtResource( 6 )
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+position = Vector2( 533, 606 )
+scale = Vector2( 4, 4 )
+
+[node name="Allies" parent="." instance=ExtResource( 3 )]
+position = Vector2( 427, 708 )
+constant_linear_velocity = Vector2( 369, 544 )
+is_fight = false
+record_pos = false
+
+[node name="Allies2" parent="." instance=ExtResource( 3 )]
+position = Vector2( 538, 710 )
+is_fight = false
+record_pos = false
+
+[node name="Miguel Vicos" parent="." instance=ExtResource( 5 )]
+position = Vector2( 2788, 406 )
+stage = "stage1"
+record_pos = false
+
+[node name="Pedro Becbec" parent="." instance=ExtResource( 4 )]
+position = Vector2( 2842, 408 )
+stage = "stage1"
+record_pos = false
+
+[node name="Lieutenant Flores" parent="." instance=ExtResource( 1 )]
+position = Vector2( 354, 870 )
+is_fight = false
+record_pos = false
+
+[node name="DialogueBox" parent="Lieutenant Flores" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Pedro and Miguel are upstairs", "They Said they have news?" ]
+
+[node name="Gabriela Silang" parent="." instance=ExtResource( 8 )]
+position = Vector2( 365, 609 )
+is_fight = false
+record_pos = false
+
+[node name="DialogueBox" parent="Gabriela Silang" instance=ExtResource( 7 )]
+mood = "Custom"
+custom_message_list = [ "Just call me if you need anything", "Hope its good..." ]
+
+[node name="SebastianAndaya" parent="." instance=ExtResource( 2 )]
+position = Vector2( 459, 615 )
+record_pos = false
+
+[node name="DialogueBox" parent="SebastianAndaya" index="0"]
+mood = "Custom"
+custom_message_list = [ "Hope that news helps us", "Great Right!?" ]
+
+[editable path="Lieutenant Flores"]
+[editable path="Gabriela Silang"]
+[editable path="SebastianAndaya"]

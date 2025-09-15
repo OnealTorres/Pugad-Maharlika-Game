@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/VICTORY.mp3-fc7e444c9b5136ea92d38dd6cb7c0a76.mp3str"
+
+[deps]
+
+source_file="res://assets/sfx/VICTORY.mp3"
+dest_files=[ "res://.import/VICTORY.mp3-fc7e444c9b5136ea92d38dd6cb7c0a76.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

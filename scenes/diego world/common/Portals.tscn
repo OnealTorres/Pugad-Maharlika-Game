@@ -1,0 +1,69 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://scenes/world interior/common/Entrance.tscn" type="PackedScene" id=1]
+
+[node name="Portals" type="Node2D"]
+
+[node name="SantoDomingo" parent="." instance=ExtResource( 1 )]
+position = Vector2( 28, -308 )
+place = "Santo Domingo"
+
+[node name="Laoag1" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1143, -3057 )
+place = "Laoag"
+
+[node name="Laoag2" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1657, -3057 )
+place = "Laoag"
+
+[node name="Laoag3" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1143, -2543 )
+place = "Laoag"
+
+[node name="Laoag4" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1656, -2546 )
+place = "Laoag"
+
+[node name="Cabugao" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4126, -261 )
+place = "Cabugao"
+
+[node name="Vigan" parent="." instance=ExtResource( 1 )]
+position = Vector2( 672, 3851 )
+place = "Vigan"
+
+[node name="Bantay" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4126, 2842 )
+place = "Bantay"
+
+[node name="Santa" parent="." instance=ExtResource( 1 )]
+position = Vector2( 4968, 6667 )
+place = "Santa"
+
+[node name="Santa2" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5093, 6667 )
+place = "Santa"
+
+[node name="Santa3" parent="." instance=ExtResource( 1 )]
+position = Vector2( 5217, 6667 )
+place = "Santa"
+
+[node name="Pidigan" parent="." instance=ExtResource( 1 )]
+position = Vector2( 9373, 6970 )
+place = "Pidigan"
+
+[node name="SanEsteban" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6568, 10621 )
+place = "San Esteban"
+
+[node name="SanEsteban2" parent="." instance=ExtResource( 1 )]
+position = Vector2( 6695, 10621 )
+place = "San Esteban"
+
+[node name="SanEsteban3" parent="." instance=ExtResource( 1 )]
+position = Vector2( 10135, 10010 )
+place = "Santa Lucia"
+
+[node name="Tinguian" parent="." instance=ExtResource( 1 )]
+position = Vector2( 12600, 6474 )
+place = "Tinguian Mountains"

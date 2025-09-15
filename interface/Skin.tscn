@@ -1,0 +1,204 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://assets/fonts/static/Fredoka-Medium.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://interface/Skin.gd" type="Script" id=2]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Orange_Round.png" type="Texture" id=3]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Box_Blue_Square.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/character/models/default_diego.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_GreyOutline_Round.png" type="Texture" id=6]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Coin.png" type="Texture" id=7]
+[ext_resource path="res://assets/image/lib/ButtonsText/ButtonText_Large_Green_Round.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/lib/Icons/Icon_Small_Blank_Shop.png" type="Texture" id=9]
+[ext_resource path="res://assets/fonts/static/Fredoka-SemiBold.ttf" type="DynamicFontData" id=10]
+[ext_resource path="res://assets/image/lib/Exported Icons/Icon_Right.png" type="Texture" id=11]
+
+[sub_resource type="DynamicFont" id=1]
+size = 30
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 50
+use_filter = true
+font_data = ExtResource( 10 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 50
+use_filter = true
+font_data = ExtResource( 10 )
+
+[node name="Skin" type="Control"]
+margin_right = 400.0
+margin_bottom = 550.0
+rect_min_size = Vector2( 400, 550 )
+script = ExtResource( 2 )
+
+[node name="SkinContainer1" type="Control" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -200.0
+margin_top = -244.0
+margin_right = 200.0
+margin_bottom = 156.0
+rect_min_size = Vector2( 400, 400 )
+
+[node name="Skinframecontainer" type="Control" parent="SkinContainer1"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -150.0
+margin_top = -200.0
+margin_right = 150.0
+margin_bottom = 150.0
+rect_min_size = Vector2( 300, 400 )
+
+[node name="TextureRect3" type="TextureRect" parent="SkinContainer1/Skinframecontainer"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -200.0
+margin_top = -250.0
+margin_right = 200.0
+margin_bottom = 250.0
+rect_min_size = Vector2( 400, 500 )
+texture = ExtResource( 4 )
+expand = true
+
+[node name="imgskin" type="TextureRect" parent="SkinContainer1/Skinframecontainer"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -110.0
+margin_top = -29.0
+margin_right = 110.0
+margin_bottom = 371.0
+rect_min_size = Vector2( 220, 400 )
+texture = ExtResource( 5 )
+expand = true
+
+[node name="lblname" type="Label" parent="SkinContainer1"]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -95.5
+margin_top = -70.0
+margin_right = 95.5
+rect_min_size = Vector2( 191, 70 )
+custom_fonts/font = SubResource( 1 )
+text = "Skin name"
+align = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -202.0
+margin_top = -93.0
+margin_right = 202.0
+margin_bottom = -23.0
+alignment = 1
+
+[node name="btnequip" type="TextureButton" parent="HBoxContainer"]
+visible = false
+margin_right = 200.0
+margin_bottom = 70.0
+rect_min_size = Vector2( 200, 50 )
+texture_normal = ExtResource( 3 )
+texture_pressed = ExtResource( 6 )
+expand = true
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/btnequip"]
+anchor_top = 0.5
+anchor_bottom = 0.5
+margin_left = 30.0
+margin_top = -15.5
+margin_right = 60.0
+margin_bottom = 14.5
+rect_pivot_offset = Vector2( -306, -37.5 )
+texture = ExtResource( 11 )
+expand = true
+
+[node name="Label" type="Label" parent="HBoxContainer/btnequip"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -28.0
+margin_top = -15.0
+margin_right = 153.0
+margin_bottom = 46.0
+rect_scale = Vector2( 0.5, 0.5 )
+custom_fonts/font = SubResource( 4 )
+text = "EQUIP"
+align = 1
+
+[node name="btnbuy" type="TextureButton" parent="HBoxContainer"]
+margin_left = 102.0
+margin_right = 302.0
+margin_bottom = 70.0
+rect_min_size = Vector2( 200, 70 )
+texture_normal = ExtResource( 8 )
+texture_pressed = ExtResource( 6 )
+texture_disabled = ExtResource( 6 )
+expand = true
+
+[node name="Label2" type="Label" parent="HBoxContainer/btnbuy"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -42.0
+margin_top = -76.0
+margin_right = 139.0
+margin_bottom = -15.0
+rect_scale = Vector2( 0.5, 0.5 )
+custom_fonts/font = SubResource( 3 )
+text = "8000"
+align = 1
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/btnbuy"]
+anchor_top = 0.5
+anchor_bottom = 0.5
+margin_left = 30.0
+margin_top = -15.5
+margin_right = 65.0
+margin_bottom = 14.5
+rect_pivot_offset = Vector2( -306, -37.5 )
+texture = ExtResource( 9 )
+expand = true
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/btnbuy"]
+anchor_top = 0.5
+anchor_bottom = 0.5
+margin_left = 48.0
+margin_top = -70.0
+margin_right = 68.0
+margin_bottom = -50.0
+rect_pivot_offset = Vector2( -306, -37.5 )
+texture = ExtResource( 7 )
+expand = true
+
+[node name="Label" type="Label" parent="HBoxContainer/btnbuy"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -28.0
+margin_top = -15.0
+margin_right = 153.0
+margin_bottom = 46.0
+rect_scale = Vector2( 0.5, 0.5 )
+custom_fonts/font = SubResource( 4 )
+text = "BUY"
+align = 1
+
+[connection signal="pressed" from="HBoxContainer/btnequip" to="." method="_on_btnequip_pressed"]
+[connection signal="pressed" from="HBoxContainer/btnbuy" to="." method="_on_btnbuy_pressed"]

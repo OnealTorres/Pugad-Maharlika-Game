@@ -1,0 +1,52 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/PedroBecbec.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/Spaniards.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/BecbecFollower.tscn" type="PackedScene" id=5]
+[ext_resource path="res://npc/common/CommonNPC.tscn" type="PackedScene" id=6]
+
+[node name="Pidigan NPC" type="YSort"]
+
+[node name="CommonNPC" parent="." instance=ExtResource( 6 )]
+position = Vector2( 6198, 10666 )
+type = "Totoy"
+mood = "Cool"
+
+[node name="CommonNPC2" parent="." instance=ExtResource( 6 )]
+position = Vector2( 7165, 10086 )
+mood = "Friendly"
+
+[node name="CommonNPC3" parent="." instance=ExtResource( 6 )]
+position = Vector2( 6599, 8989 )
+type = "Lola"
+mood = "Greedy"
+
+[node name="CommonNPC4" parent="." instance=ExtResource( 6 )]
+position = Vector2( 6627, 9481 )
+type = "Manang"
+mood = "Cold"
+
+[node name="CommonNPC5" parent="." instance=ExtResource( 6 )]
+position = Vector2( 6546, 9878 )
+type = "Totoy"
+mood = "Friendly"
+moving_duration = 0
+
+[node name="CommonNPC6" parent="." instance=ExtResource( 6 )]
+position = Vector2( 6962, 9867 )
+type = "Totoy2"
+mood = "Impressed"
+moving_duration = 0
+
+[node name="Principalia" parent="." instance=ExtResource( 5 )]
+position = Vector2( 5133, 8877 )
+
+[node name="Filipino Elite" parent="." instance=ExtResource( 2 )]
+position = Vector2( 5672, 10552 )
+
+[node name="Pedro" parent="." instance=ExtResource( 3 )]
+position = Vector2( 6926, 10600 )
+
+[node name="Spanish Guard" parent="." instance=ExtResource( 4 )]
+position = Vector2( 6886, 8971 )

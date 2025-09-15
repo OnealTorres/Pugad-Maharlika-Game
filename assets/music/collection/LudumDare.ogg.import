@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/LudumDare.ogg-8c36882593b1334ff64f2de2276a6a02.oggstr"
+
+[deps]
+
+source_file="res://assets/music/collection/LudumDare.ogg"
+dest_files=[ "res://.import/LudumDare.ogg-8c36882593b1334ff64f2de2276a6a02.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

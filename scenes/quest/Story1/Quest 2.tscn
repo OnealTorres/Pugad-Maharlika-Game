@@ -1,0 +1,478 @@
+[gd_scene load_steps=23 format=2]
+
+[ext_resource path="res://npc/story/BecbecFollower.tscn" type="PackedScene" id=1]
+[ext_resource path="res://npc/story/SilangForce.tscn" type="PackedScene" id=2]
+[ext_resource path="res://npc/story/FilipinoElites.tscn" type="PackedScene" id=3]
+[ext_resource path="res://npc/story/dialogue/DialogueBox.tscn" type="PackedScene" id=4]
+[ext_resource path="res://npc/story/SpanishPriest.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/quest/story1/Quest.gd" type="Script" id=6]
+
+
+[sub_resource type="Animation" id=1]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=6]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=7]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=8]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="Animation" id=9]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=10]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=11]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=12]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[sub_resource type="Animation" id=13]
+resource_name = "down"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=14]
+resource_name = "left"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=15]
+resource_name = "right"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 2 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[sub_resource type="Animation" id=16]
+resource_name = "up"
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+
+[node name="Quest 2" type="YSort"]
+position = Vector2( 692, -3446 )
+script = ExtResource( 6 )
+stage = "stage7"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+position = Vector2( 485, 417 )
+scale = Vector2( 4, 4 )
+
+[node name="Becbec Follower" parent="." instance=ExtResource( 1 )]
+position = Vector2( 1095, 79 )
+collision_layer = 4
+collision_mask = 4
+
+[node name="DialogueBox" parent="Becbec Follower" instance=ExtResource( 4 )]
+mood = "Custom"
+custom_message_list = [ "What are you doing Silang!", "You won't get away from this!", "This is Treason!" ]
+
+[node name="DialogueBox" parent="Becbec Follower" instance=ExtResource( 4 )]
+mood = "Custom"
+custom_message_list = [ "What are you doing Silang!", "You won't get away from this!", "This is Treason!" ]
+
+[node name="Bystander" parent="." instance=ExtResource( 2 )]
+position = Vector2( 438, 1578 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+
+[node name="DialogueBox" parent="Bystander" instance=ExtResource( 4 )]
+character_name = "Bystander"
+mood = "Cool"
+
+[node name="Fishermen" parent="." instance=ExtResource( 2 )]
+position = Vector2( -61, 584 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+
+[node name="Sprite" parent="Fishermen" index="0"]
+flip_h = false
+frame = 2
+
+[node name="AnimationPlayer" parent="Fishermen" index="3"]
+anims/down = SubResource( 1 )
+anims/left = SubResource( 2 )
+anims/right = SubResource( 3 )
+anims/up = SubResource( 4 )
+
+[node name="DialogueBox" parent="Fishermen" instance=ExtResource( 4 )]
+character_name = "Bystander"
+mood = "Custom"
+custom_message_list = [ "...", "What are you sir doing?" ]
+
+[node name="Town Person" parent="." instance=ExtResource( 2 )]
+position = Vector2( 736, 685 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+
+[node name="AnimationPlayer" parent="Town Person" index="3"]
+anims/down = SubResource( 5 )
+anims/left = SubResource( 6 )
+anims/right = SubResource( 7 )
+anims/up = SubResource( 8 )
+
+[node name="DialogueBox" parent="Town Person" instance=ExtResource( 4 )]
+character_name = "Bystander"
+mood = "Cool"
+
+[node name="Bystander2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 610, -96 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+
+[node name="AnimationPlayer" parent="Bystander2" index="3"]
+anims/down = SubResource( 9 )
+anims/left = SubResource( 10 )
+anims/right = SubResource( 11 )
+anims/up = SubResource( 12 )
+
+[node name="DialogueBox" parent="Bystander2" instance=ExtResource( 4 )]
+character_name = "Bystander"
+mood = "Cool"
+
+[node name="Town Person2" parent="." instance=ExtResource( 2 )]
+position = Vector2( 0, -42 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+
+[node name="AnimationPlayer" parent="Town Person2" index="3"]
+anims/down = SubResource( 13 )
+anims/left = SubResource( 14 )
+anims/right = SubResource( 15 )
+anims/up = SubResource( 16 )
+
+[node name="DialogueBox" parent="Town Person2" instance=ExtResource( 4 )]
+character_name = "Bystander"
+mood = "Custom"
+custom_message_list = [ "There was someone who captures Clergy", "I belive that no one should be held hostage!" ]
+
+[node name="Spanish Priest" parent="." instance=ExtResource( 5 )]
+position = Vector2( 1149, 521 )
+collision_layer = 4
+collision_mask = 4
+is_fight = false
+
+[node name="DialogueBox" parent="Spanish Priest" instance=ExtResource( 4 )]
+character_name = "Priest"
+mood = "Custom"
+custom_message_list = [ "Malvado! Let go of me", "What is this? ", "Can we talk out of this?" ]
+
+[node name="Filipino Elites" parent="." instance=ExtResource( 3 )]
+position = Vector2( 519, 1389 )
+collision_layer = 4
+collision_mask = 4
+
+[node name="DialogueBox" parent="Filipino Elites" instance=ExtResource( 4 )]
+character_name = "Principalia of Loag"
+mood = "Custom"
+custom_message_list = [ "Do not touch me!", "I'll be sure your Kalianes will Regret this!", "Diego, por favor mi gente me necesita" ]
+
+[editable path="Becbec Follower"]
+[editable path="Bystander"]
+[editable path="Fishermen"]
+[editable path="Town Person"]
+[editable path="Bystander2"]
+[editable path="Town Person2"]
+[editable path="Spanish Priest"]
+[editable path="Filipino Elites"]

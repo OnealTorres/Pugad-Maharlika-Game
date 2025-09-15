@@ -1,0 +1,382 @@
+[gd_scene load_steps=30 format=2]
+
+[ext_resource path="res://scenes/fighting stage/Stage_background.tscn" type="PackedScene" id=1]
+[ext_resource path="res://scenes/fighting stage/fight stage.gd" type="Script" id=2]
+[ext_resource path="res://interface/common/DpadFighting.tscn" type="PackedScene" id=3]
+[ext_resource path="res://assets/image/character/fight/Transparent.png" type="Texture" id=4]
+[ext_resource path="res://assets/image/character/fight/Ready.png" type="Texture" id=5]
+[ext_resource path="res://assets/image/character/fight/FIGHT!.png" type="Texture" id=6]
+[ext_resource path="res://interface/Settings.tscn" type="PackedScene" id=7]
+[ext_resource path="res://assets/image/character/fight/VICTORY-10-17-2024.png" type="Texture" id=8]
+[ext_resource path="res://assets/image/character/fight/DEFEAT-10-17-2024 (1).png" type="Texture" id=9]
+[ext_resource path="res://interface/Retry.tscn" type="PackedScene" id=10]
+[ext_resource path="res://assets/fonts/static/Fredoka-Bold.ttf" type="DynamicFontData" id=11]
+[ext_resource path="res://assets/image/lib/BoxesBanners/Banner_Orange.png" type="Texture" id=12]
+
+[sub_resource type="AtlasTexture" id=19]
+flags = 4
+atlas = ExtResource( 9 )
+region = Rect2( 0, 0, 1024, 497 )
+
+[sub_resource type="AtlasTexture" id=9]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 0, 0, 256, 256 )
+
+[sub_resource type="AtlasTexture" id=10]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 256, 0, 256, 256 )
+
+[sub_resource type="AtlasTexture" id=11]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 512, 0, 256, 256 )
+
+[sub_resource type="AtlasTexture" id=12]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 768, 0, 256, 256 )
+
+[sub_resource type="AtlasTexture" id=14]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 0, 0, 1023, 421 )
+
+[sub_resource type="AtlasTexture" id=15]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 0, 0, 1024, 387 )
+
+[sub_resource type="AtlasTexture" id=20]
+flags = 4
+atlas = ExtResource( 8 )
+region = Rect2( 0, 0, 1024, 472 )
+
+[sub_resource type="SpriteFrames" id=8]
+animations = [ {
+"frames": [ SubResource( 19 ), SubResource( 19 ), SubResource( 19 ), SubResource( 19 ), SubResource( 19 ), SubResource( 19 ) ],
+"loop": true,
+"name": "Defeat",
+"speed": 10.0
+}, {
+"frames": [ SubResource( 9 ), SubResource( 10 ), SubResource( 11 ), SubResource( 12 ) ],
+"loop": true,
+"name": "Empty",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 14 ), SubResource( 14 ), SubResource( 14 ), SubResource( 14 ), SubResource( 14 ), SubResource( 14 ) ],
+"loop": false,
+"name": "FIGHT!",
+"speed": 10.0
+}, {
+"frames": [ SubResource( 15 ), SubResource( 15 ), SubResource( 15 ), SubResource( 15 ), SubResource( 15 ), SubResource( 15 ) ],
+"loop": false,
+"name": "Ready?",
+"speed": 10.0
+}, {
+"frames": [ SubResource( 20 ), SubResource( 20 ), SubResource( 20 ), SubResource( 20 ), SubResource( 20 ), SubResource( 20 ) ],
+"loop": true,
+"name": "Victory",
+"speed": 10.0
+} ]
+
+[sub_resource type="Animation" id=21]
+resource_name = "Defeat"
+length = 2.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "Defeat" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("AnimatedSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5, 1.5, 2.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("AnimatedSprite:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5, 2.5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9, 0.9 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=16]
+resource_name = "FIGHT!"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.7 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 1,
+"values": [ "Ready?", "FIGHT!" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("AnimatedSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.4, 0.7, 1.3, 1.5, 1.7, 2, 2.5, 3 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("AnimatedSprite:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0.4, 0.7, 1.5, 1.7, 2 ),
+"transitions": PoolRealArray( 1, 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9, 0.9 ), Vector2( 1, 1 ), Vector2( 1, 1 ), Vector2( 0.9, 0.9 ), Vector2( 1.1, 1.1 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("AnimatedSprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0.4, 0.7 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 814, 388 ), Vector2( 814, 388 ) ]
+}
+
+[sub_resource type="Animation" id=17]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ "FIGHT!" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("AnimatedSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("AnimatedSprite:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1, 1 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("AnimatedSprite:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 814, 388 ) ]
+}
+
+[sub_resource type="Animation" id=18]
+resource_name = "Ready?"
+
+[sub_resource type="Animation" id=22]
+resource_name = "Victory"
+length = 2.5
+tracks/0/type = "value"
+tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ "Victory" ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("AnimatedSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.5, 1.9, 2.5 ),
+"transitions": PoolRealArray( 1, 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("AnimatedSprite:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.5, 2.5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Vector2( 0.9, 0.9 ), Vector2( 1, 1 ), Vector2( 1, 1 ) ]
+}
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 1311, 27.375 )
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 15.25, 349.063 )
+
+[sub_resource type="DynamicFont" id=23]
+size = 60
+outline_size = 1
+outline_color = Color( 0, 0.00784314, 0.0745098, 1 )
+use_filter = true
+extra_spacing_top = -16
+font_data = ExtResource( 11 )
+
+[node name="Stage" type="Node2D"]
+script = ExtResource( 2 )
+
+[node name="DpadFighting" parent="." instance=ExtResource( 3 )]
+z_index = 60
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+position = Vector2( 814, 388 )
+z_index = 20
+frames = SubResource( 8 )
+animation = "FIGHT!"
+frame = 5
+playing = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+anims/Defeat = SubResource( 21 )
+anims/FIGHT! = SubResource( 16 )
+anims/RESET = SubResource( 17 )
+anims/Ready? = SubResource( 18 )
+anims/Victory = SubResource( 22 )
+
+[node name="Stage_background" parent="." instance=ExtResource( 1 )]
+position = Vector2( 805, 353 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2( 800, 360 )
+collision_layer = 513
+collision_mask = 513
+
+[node name="Ground" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2( 1, 349.625 )
+shape = SubResource( 1 )
+
+[node name="Left Wall" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2( -783, -23 )
+shape = SubResource( 2 )
+
+[node name="Right Wall" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2( 782, -23 )
+shape = SubResource( 2 )
+
+[node name="Player" type="Position2D" parent="."]
+position = Vector2( 456, 530 )
+scale = Vector2( 1.64, 1 )
+
+[node name="Player2" type="Position2D" parent="."]
+position = Vector2( 1115, 530 )
+
+[node name="Settings" parent="." instance=ExtResource( 7 )]
+
+[node name="Retry" parent="." instance=ExtResource( 10 )]
+visible = false
+position = Vector2( 18, -21 )
+z_index = 100
+
+[node name="Result" type="TextureRect" parent="Retry"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = 565.0
+margin_top = 142.0
+margin_right = 991.0
+margin_bottom = 262.0
+rect_min_size = Vector2( 0, 120 )
+texture = ExtResource( 12 )
+expand = true
+
+[node name="Defeat" type="Label" parent="Retry/Result"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -129.0
+margin_top = -46.5
+margin_right = 129.0
+margin_bottom = 44.5
+rect_scale = Vector2( 1, 0.961541 )
+custom_fonts/font = SubResource( 23 )
+text = "DEFEAT"
+align = 1
+valign = 1
+
+[node name="Victory" type="Label" parent="Retry/Result"]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -129.0
+margin_top = -47.5
+margin_right = 129.0
+margin_bottom = 43.5
+rect_scale = Vector2( 1, 0.961541 )
+custom_fonts/font = SubResource( 23 )
+text = "VICTORY"
+align = 1
+valign = 1
+
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_AnimationPlayer_animation_finished"]
